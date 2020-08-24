@@ -1,4 +1,3 @@
-# Consulting Teams 
 
 # Consulting Meetings
 * Mon 14 Sept
