@@ -4,7 +4,7 @@
 ### Team Alpha
 * Cameron LeBlanc
 * Wenting Luo
-* Yinwei Zhang
+* Shuyang Liu
 
 ### Team Omega
 * Nathan Aviles
@@ -21,7 +21,7 @@
 
 ### Team Omega
 * Zhou Chen
-* Shuyang Liu
+* Yinwei Zhang
 * Miranda Rintoul
 
 ***
