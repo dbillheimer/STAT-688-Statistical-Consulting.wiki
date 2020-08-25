@@ -1,11 +1,21 @@
 
 # Consulting Meetings
-* Mon 14 Sept
-* Tues 15 Sept
-* Thur 17 Sept
-* Mon 21 Sept
-* Tues 22 Sept
-* Thur 24 Sept
-* Mon 28 Sept
-* Tues 29 Sept
-* Thur 1 Oct
+* Thur 10 Sept - James, Chase, Xingyi
+
+***
+
+* Mon 14 Sept - Cameron, Wenting, Yinwei
+* Tues 15 Sept - Darcy, Chris, Haoliang
+* Thur 17 Sept - Tim, Riuyang
+
+***
+
+* Mon 21 Sept - Nathan, Kai, Shanshan
+* Tues 22 Sept - Zhou, Shuyang, Miranda
+* Thur 24 Sept - James, Chase, Xingyi
+
+***
+
+* Mon 28 Sept - Cameron, Wenting, Yinwei
+* Tues 29 Sept - Darcy, Chris, Haoliang
+* Thur 1 Oct - Tim, Riuyang
