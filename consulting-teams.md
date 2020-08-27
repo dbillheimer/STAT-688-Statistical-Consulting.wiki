@@ -29,7 +29,7 @@
 ## Thursday 1:00-2:00
 ### Team Alpha
 * Tim Caber
-* Riuyang Wu
+* Ruiyang Wu
 
 ### Team Omega
 * James Hollister
