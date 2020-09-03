@@ -5,7 +5,7 @@
 ***
 
 * Mon 14 Sept 3:00 - Cameron, Wenting, Shuyang
-* Tues 15 Sept 3:00 - Mike Kuhns - Darcy, Chris, Haoliang
+* Tues 15 Sept 3:00 - **Mike Kuhns** - Darcy, Chris, Haoliang
 * Thur 17 Sept 1:00 - Tim, Ruiyang
 
 ***
@@ -66,28 +66,16 @@
 
 * Mon 23 Nov 3:00 - Cameron, Wenting, Shuyang
 * Tues 24 Nov 3:00 - Darcy, Chris, Haoliang
-* Thur 26 Nov - 1:00 Tim, Ruiyang
+* Thur 26 Nov - 1:00 Thanksgiving
 
 ***
 
-* Mon 21 Sept 3:00 - Nathan, Kai, Shanshan
-* Tues 22 Sept 3:00 - Yinwei, Miranda
-* Thur 24 Sept 1:00 - James, Chase, Xingyi
+* Mon 30 Nov 3:00 - Nathan, Kai, Shanshan
+* Tues 1 Dec 3:00 - Yinwei, Miranda
+* Thur 2 Dec 1:00 - James, Chase, Xingyi
 
 ***
 
-* Mon 28 Sept 3:00 - Cameron, Wenting, Shuyang
-* Tues 29 Sept 3:00 - Darcy, Chris, Haoliang
-* Thur 1 Oct - 1:00 Tim, Ruiyang
-
-***
-
-* Mon 21 Sept 3:00 - Nathan, Kai, Shanshan
-* Tues 22 Sept 3:00 - Yinwei, Miranda
-* Thur 24 Sept 1:00 - James, Chase, Xingyi
-
-***
-
-* Mon 28 Sept 3:00 - Cameron, Wenting, Shuyang
-* Tues 29 Sept 3:00 - Darcy, Chris, Haoliang
-* Thur 1 Oct - 1:00 Tim, Ruiyang
+* Mon 7 Dec 3:00 - Cameron, Wenting, Shuyang
+* Tues 8 Dec 3:00 - Darcy, Chris, Haoliang
+* Thur 10 Dec - 1:00 Tim, Ruiyang
