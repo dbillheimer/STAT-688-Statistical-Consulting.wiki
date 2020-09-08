@@ -1,6 +1,6 @@
 
 # Consulting Meetings
-* Thur 10 Sept 1:00 - James, Chase, Xingyi
+* Thur 10 Sept 1:00 - **Karen Lesser** - James, Chase, Xingyi
 
 ***
 
