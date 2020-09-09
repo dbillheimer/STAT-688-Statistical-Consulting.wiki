@@ -20,7 +20,6 @@
 * Haoliang Shi
 
 ### Team Omega
-* Zhou Chen
 * Yinwei Zhang
 * Miranda Rintoul
 
