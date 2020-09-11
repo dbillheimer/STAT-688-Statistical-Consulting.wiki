@@ -6,12 +6,12 @@
 
 * Mon 14 Sept 3:00 - Cameron, Wenting, Shuyang
 * Tues 15 Sept 3:00 - **Mike Kuhns** - Darcy, Chris, Haoliang
-* Thur 17 Sept 1:00 - Tim, Ruiyang
+* Thur 17 Sept 1:00 - **Michael Wyman** - Tim, Ruiyang
 
 ***
 
 * Mon 21 Sept 3:00 - Nathan, Kai, Shanshan
-* Tues 22 Sept 3:00 - Yinwei, Miranda
+* Tues 22 Sept 3:00 - **Kikki Tulley** - Yinwei, Miranda
 * Thur 24 Sept 1:00 - James, Chase, Xingyi
 
 ***
