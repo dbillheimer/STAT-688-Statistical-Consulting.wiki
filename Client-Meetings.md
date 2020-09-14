@@ -4,13 +4,13 @@
 
 ***
 
-* Mon 14 Sept 3:00 - Cameron, Wenting, Shuyang
+* Mon 14 Sept 3:00 - **Dawson Fairbanks** - Cameron, Wenting, Shuyang
 * Tues 15 Sept 3:00 - **Mike Kuhns** - Darcy, Chris, Haoliang
 * Thur 17 Sept 1:00 - **Michael Wyman** - Tim, Ruiyang
 
 ***
 
-* Mon 21 Sept 3:00 - Nathan, Kai, Shanshan
+* Mon 21 Sept 3:00 - **Trevor McKellar** - Nathan, Kai, Shanshan
 * Tues 22 Sept 3:00 - **Kikki Tulley** - Yinwei, Miranda
 * Thur 24 Sept 1:00 - James, Chase, Xingyi
 
