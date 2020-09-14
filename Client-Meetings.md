@@ -6,7 +6,7 @@
 
 * Mon 14 Sept 3:00 - **Dawson Fairbanks** - Cameron, Wenting, Shuyang
 * Tues 15 Sept 3:00 - **Mike Kuhns** - Darcy, Chris, Haoliang
-* Thur 17 Sept 1:00 - **Michael Wyman** - Tim, Ruiyang
+* Thur 17 Sept 1:00 - **Michael Wyman** - Tim, Ruiyang, Anthony
 
 ***
 
