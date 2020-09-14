@@ -29,6 +29,7 @@
 ### Team Alpha
 * Tim Caber
 * Ruiyang Wu
+* Anthony Vicenti
 
 ### Team Omega
 * James Hollister
