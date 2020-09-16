@@ -12,25 +12,25 @@
 
 * Mon 21 Sept 3:00 - **Trevor McKellar** - Nathan, Kai, Shanshan
 * Tues 22 Sept 3:00 - **Kikki Tulley** - Yinwei, Miranda
-* Thur 24 Sept 1:00 - James, Chase, Xingyi
+* Thur 24 Sept 1:00 - **OPEN** - James, Chase, Xingyi
 
 ***
 
-* Mon 28 Sept 3:00 - Cameron, Wenting, Shuyang
-* Tues 29 Sept 3:00 - Darcy, Chris, Haoliang
-* Thur 1 Oct - 1:00 Tim, Ruiyang
+* Mon 28 Sept 3:00 - **Dawson??**Cameron, Wenting, Shuyang
+* Tues 29 Sept 3:00 - **Phil Harber** - Darcy, Chris, Haoliang
+* Thur 1 Oct - 1:00 - **OPEN ** - Tim, Ruiyang, Anthony
 
 ***
 
-* Mon 5 Oct 3:00 - Nathan, Kai, Shanshan
-* Tues 6 Oct 3:00 - Yinwei, Miranda
-* Thur 8 Oct 1:00 - James, Chase, Xingyi
+* Mon 5 Oct 3:00 - **OPEN ** - Nathan, Kai, Shanshan
+* Tues 6 Oct 3:00 -  **OPEN ** - Yinwei, Miranda
+* Thur 8 Oct 1:00 -  **OPEN ** - James, Chase, Xingyi
 
 ***
 
-* Mon 12 Oct 3:00 - Cameron, Wenting, Shuyang
-* Tues 13 Oct 3:00 - Darcy, Chris, Haoliang
-* Thur 15 Oct - 1:00 Tim, Ruiyang
+* Mon 12 Oct 3:00 -  **OPEN ** - Cameron, Wenting, Shuyang
+* Tues 13 Oct 3:00 -  **PH? ** - Darcy, Chris, Haoliang
+* Thur 15 Oct - 1:00  **OPEN ** - Tim, Ruiyang, Anthony
 
 ***
 
