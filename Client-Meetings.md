@@ -23,12 +23,12 @@
 ***
 
 * Mon 5 Oct 3:00 - **OPEN** - Nathan, Kai, Shanshan
-* Tues 6 Oct 3:00 -  **OPEN ** - Yinwei, Miranda
-* Thur 8 Oct 1:00 -  **OPEN ** - James, Chase, Xingyi
+* Tues 6 Oct 3:00 -  **OPEN** - Yinwei, Miranda
+* Thur 8 Oct 1:00 -  **OPEN** - James, Chase, Xingyi
 
 ***
 
-* Mon 12 Oct 3:00 -  **OPEN ** - Cameron, Wenting, Shuyang
+* Mon 12 Oct 3:00 -  **OPEN** - Cameron, Wenting, Shuyang
 * Tues 13 Oct 3:00 -  **PH?** - Darcy, Chris, Haoliang
 * Thur 15 Oct - 1:00  **OPEN** - Tim, Ruiyang, Anthony
 
