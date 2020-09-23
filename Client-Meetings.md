@@ -11,7 +11,7 @@
 ***
 
 * Mon 21 Sept 3:00 - **Trevor McKellar** - Nathan, Kai, Shanshan
-* Tues 22 Sept 3:00 - **Kikki Tulley** - Yinwei, Miranda (Phil Jones)
+* Tues 22 Sept 3:00 - **Nikki Tulley** - Yinwei, Miranda (Phil Jones)
 * Thur 24 Sept 1:00 - **Cyrus Smith** - James, Chase, Xingyi
 
 ***
