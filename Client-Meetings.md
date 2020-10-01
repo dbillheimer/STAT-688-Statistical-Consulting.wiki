@@ -23,7 +23,7 @@
 ***
 
 * Mon 5 Oct 3:00 - **Fathima Thasneem Doole** - Nathan, Kai, Shanshan
-* Tues 6 Oct 3:00 -  **OPEN** - Yinwei, Miranda
+* Tues 6 Oct 3:00 -  **Jocelyn Navarro** - Yinwei, Miranda
 * Thur 8 Oct 1:00 -  **OPEN** - James, Chase, Xingyi
 
 ***
