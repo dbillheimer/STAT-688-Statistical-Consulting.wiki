@@ -28,7 +28,7 @@
 
 ***
 
-* Mon 12 Oct 3:00 -  **OPEN** - Cameron, Wenting, Shuyang
+* Mon 12 Oct 3:00 -  **Mike Starrett** - Cameron, Wenting, Shuyang
 * Tues 13 Oct 3:00 -  **PH?** - Darcy, Chris, Haoliang
 * Thur 15 Oct - 1:00  **OPEN** - Tim, Ruiyang, Anthony
 
