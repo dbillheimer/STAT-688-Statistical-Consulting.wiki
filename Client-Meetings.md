@@ -30,7 +30,7 @@
 
 * Mon 12 Oct 3:00 -  **Mike Starrett** - Cameron, Wenting, Shuyang
 * Tues 13 Oct 3:00 -  **Phil Harber** - Darcy, Chris, Haoliang
-* Thur 15 Oct - 1:00  **OPEN** - Tim, Ruiyang, Anthony
+* Thur 15 Oct - 1:00  **Jenny Richards** - Tim, Ruiyang, Anthony
 
 ***
 
