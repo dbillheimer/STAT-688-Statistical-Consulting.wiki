@@ -11,7 +11,7 @@
 * 28 Oct - Reproducible Research - [Stodden, Baggerly and Coombes]
 * 4 Nov - "Small Data" Problems
 * 11 Nov - Likelihood Principle and Interim Analysis
-* 18 Nov - OPEN
+* 18 Nov - "To P, or not to P" 
 * 25 Nov - Special Catch-up session
 * 2 Dec - Predictive Inference
 
