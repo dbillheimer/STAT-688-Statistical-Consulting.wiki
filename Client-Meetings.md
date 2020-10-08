@@ -36,7 +36,7 @@
 
 * Mon 19 Oct 3:00 - **Erik Larsen** - Nathan, Kai, Shanshan
 * Tues 20 Oct 3:00 - **JI-soo Kim** - Yinwei, Miranda
-* Thur 22 Oct 1:00 - James, Chase, Xingyi
+* Thur 22 Oct 1:00 - **Ravi Palanivelu** - James, Chase, Xingyi
 
 ***
 
