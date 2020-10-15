@@ -35,7 +35,7 @@
 ***
 
 * Mon 19 Oct 3:00 - **Erik Larsen** - Nathan, Kai, Shanshan
-* Tues 20 Oct 3:00 - **Open** - Yinwei, Miranda
+* Tues 20 Oct 3:00 - **Alisa Huskey** - Yinwei, Miranda
 * Thur 22 Oct 1:00 - **Ravi Palanivelu** - James, Chase, Xingyi
 
 ***
