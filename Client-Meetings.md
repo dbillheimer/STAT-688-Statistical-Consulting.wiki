@@ -41,14 +41,14 @@
 ***
 
 * Mon 26 Oct 3:00 - Cameron, Wenting, Shuyang
-* Tues 27 Oct 3:00 - Darcy, Chris, Haoliang
-* Thur 29 Oct - 1:00 Tim, Ruiyang
+* Tues 27 Oct 3:00 - **HOLD** - Darcy, Chris, Haoliang
+* Thur 29 Oct - 1:00 - **Kevin Scott** -Tim, Ruiyang, Anthony
 
 ***
 
 * Mon 2 Nov 3:00 - Nathan, Kai, Shanshan
 * Tues 3 Nov 3:00 - Yinwei, Miranda
-* Thur 5 Nov 1:00 - James, Chase, Xingyi
+* Thur 5 Nov 1:00 - **XXX**- James, Chase, Xingyi
 
 ***
 
