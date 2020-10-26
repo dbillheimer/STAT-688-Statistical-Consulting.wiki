@@ -40,7 +40,7 @@
 
 ***
 
-* Mon 26 Oct 3:00 - Cameron, Wenting, Shuyang
+* Mon 26 Oct 3:00 - **XXX** - Cameron, Wenting, Shuyang
 * Tues 27 Oct 3:00 - **HOLD** - Darcy, Chris, Haoliang
 * Thur 29 Oct - 1:00 - **Kevin Scott** -Tim, Ruiyang, Anthony
 
