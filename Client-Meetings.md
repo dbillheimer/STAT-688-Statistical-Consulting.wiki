@@ -46,7 +46,7 @@
 
 ***
 
-* Mon 2 Nov 3:00 - Nathan, Kai, Shanshan
+* Mon 2 Nov 3:00 - **Aditi Deshpande** - Nathan, Kai, Shanshan
 * Tues 3 Nov 3:00 - Yinwei, Miranda
 * Thur 5 Nov 1:00 - **XXX**- James, Chase, Xingyi
 
