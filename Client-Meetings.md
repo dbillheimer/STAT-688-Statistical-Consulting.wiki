@@ -47,14 +47,14 @@
 ***
 
 * Mon 2 Nov 3:00 - **Aditi Deshpande** - Nathan, Kai, Shanshan
-* Tues 3 Nov 3:00 - Yinwei, Miranda
+* Tues 3 Nov 3:00 - XXX - Yinwei, Miranda
 * Thur 5 Nov 1:00 - **XXX**- James, Chase, Xingyi
 
 ***
 
-* Mon 9 Nov 3:00 - Cameron, Wenting, Shuyang
-* Tues 10 Nov 3:00 - Darcy, Chris, Haoliang
-* Thur 12 Nov - 1:00 Tim, Ruiyang
+* Mon 9 Nov 3:00 - XXX - Cameron, Wenting, Shuyang
+* Tues 10 Nov 3:00 - xxx - Darcy, Chris, Haoliang
+* Thur 12 Nov - 1:00 Tim, Ruiyang, Anthony
 
 ***
 
@@ -78,4 +78,4 @@
 
 * Mon 7 Dec 3:00 - Cameron, Wenting, Shuyang
 * Tues 8 Dec 3:00 - Darcy, Chris, Haoliang
-* Thur 10 Dec - 1:00 Tim, Ruiyang
+* Thur 10 Dec - 1:00 Tim, Ruiyang, Anthony
