@@ -53,13 +53,13 @@
 ***
 
 * Mon 9 Nov 3:00 - XXX - Cameron, Wenting, Shuyang
-* Tues 10 Nov 3:00 - xxx - Darcy, Chris, Haoliang
-* Thur 12 Nov - 1:00 Tim, Ruiyang, Anthony
+* Tues 10 Nov 3:00 - XXX - Darcy, Chris, Haoliang
+* Thur 12 Nov - 1:00 - XXX - Tim, Ruiyang, Anthony
 
 ***
 
 * Mon 16 Nov 3:00 - Nathan, Kai, Shanshan
-* Tues 17 Nov 3:00 - Yinwei, Miranda
+* Tues 17 Nov 3:00 - **Nico Lopez-Galvez** - Yinwei, Miranda
 * Thur 19 Nov 1:00 - James, Chase, Xingyi
 
 ***
