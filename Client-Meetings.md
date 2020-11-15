@@ -58,7 +58,7 @@
 
 ***
 
-* Mon 16 Nov 3:00 - Nathan, Kai, Shanshan
+* Mon 16 Nov 3:00 - **Ratnasri Mallipeddi** - Nathan, Kai, Shanshan
 * Tues 17 Nov 3:00 - **Nico Lopez-Galvez** - Yinwei, Miranda
 * Thur 19 Nov 1:00 - James, Chase, Xingyi
 
