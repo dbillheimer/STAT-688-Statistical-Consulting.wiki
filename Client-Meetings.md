@@ -64,7 +64,7 @@
 
 ***
 
-* Mon 23 Nov 3:00 - Cameron, Wenting, Shuyang
+* Mon 23 Nov 3:00 - **Danae Barker** - Cameron, Wenting, Shuyang
 * Tues 24 Nov 3:00 - Darcy, Chris, Haoliang
 * Thur 26 Nov - 1:00 Thanksgiving
 
