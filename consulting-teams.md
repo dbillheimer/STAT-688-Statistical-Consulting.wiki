@@ -2,36 +2,37 @@
 
 ## Monday 3:00-4:00
 ### Team Alpha
-* Cameron LeBlanc
-* Wenting Luo
-* Shuyang Liu
+* Stephen Beecher
+* James Smith
+* Rao Xiong
 
 ### Team Omega
-* Nathan Aviles
-* Kai Lindstedt
-* Shanshan Zhang
+* Elias Ramirez-Moreno
+* Alex Winchester
+* 
 
 ***
 
 ## Tuesday 3:00-4:00
 ### Team Alpha
-* Darcy Caldwell
-* Chris Cole
-* Haoliang Shi
+* Xi Chen
+* Habibor Rahman
+* Lang Wu
 
 ### Team Omega
-* Yinwei Zhang
-* Miranda Rintoul
+* Fenglian Pan
+* Abdu Shair
+*
 
 ***
 
 ## Thursday 1:00-2:00
 ### Team Alpha
-* Tim Caber
-* Ruiyang Wu
-* Anthony Vicenti
+* Nick Mercier
+* Wenbo Ouyang
+* 
 
 ### Team Omega
-* James Hollister
-* Chase Irwin
-* Xingyi Yang
+* Yufeng Li
+* Zhaoying Lu
+* 
