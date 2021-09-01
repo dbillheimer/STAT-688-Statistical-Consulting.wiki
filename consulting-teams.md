@@ -9,7 +9,7 @@
 ### Team Omega
 * Elias Ramirez-Moreno
 * Alex Winchester
-* 
+* Zhou Chen
 
 ***
 
@@ -30,7 +30,7 @@
 ### Team Alpha
 * Nick Mercier
 * Wenbo Ouyang
-* 
+*  Shannon Gutenkunst
 
 ### Team Omega
 * Yufeng Li
