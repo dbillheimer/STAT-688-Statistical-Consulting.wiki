@@ -1,18 +1,18 @@
 
 # Consulting Meetings
-* Thur 9 Sept 1:00 - **Karen Lesser** - James, Chase, Xingyi
+* Thur 9 Sept 1:00 - **Client 1** - Nick, Wenbo, Shannon
 
 ***
 
-* Mon 13 Sept 3:00 - **Dawson Fairbanks** - Cameron, Wenting, Shuyang
-* Tues 14 Sept 3:00 - **Mike Kuhns** - Darcy, Chris, Haoliang
-* Thur 16 Sept 1:00 - **Michael Wyman** - Tim, Ruiyang, Anthony
+* Mon 13 Sept 3:00 - **Client 2** - Stephen, James, Rao
+* Tues 14 Sept 3:00 - **Client 3** - Xi, Habibor, Lang
+* Thur 16 Sept 1:00 - **Client 4** - Yufeng, Zhaoying
 
 ***
 
-* Mon 20 Sept 3:00 - **Trevor McKellar** - Nathan, Kai, Shanshan
-* Tues 21 Sept 3:00 - **Nikki Tulley** - Yinwei, Miranda (Phil Jones)
-* Thur 23 Sept 1:00 - **Cyrus Smith** - James, Chase, Xingyi
+* Mon 20 Sept 3:00 - **Client 5** - Elias, Alex, Zhou
+* Tues 21 Sept 3:00 - **Client 6** - Fenglian, Abdu, Conrad
+* Thur 23 Sept 1:00 - **Client 7** - Nick, Wenbo, Shannon
 
 ***
 
@@ -22,15 +22,15 @@
 
 ***
 
-* Mon 4 Oct 3:00 - **Fathima Thasneem Doole** - 
-* Tues 5 Oct 3:00 -  **Jocelyn Navarro** - 
-* Thur 7 Oct 1:00 -  **Tania Larrinaga** - 
+* Mon 4 Oct 3:00 - **XXX** - 
+* Tues 5 Oct 3:00 -  **XXX** - 
+* Thur 7 Oct 1:00 -  **XXX** - 
 
 ***
 
-* Mon 11 Oct 3:00 -  **Mike Starrett** - 
-* Tues 12 Oct 3:00 -  **Ji-soo Kim** - 
-* Thur 14 Oct - 1:00  **Jenny Richards** - 
+* Mon 11 Oct 3:00 -  **XXX** - 
+* Tues 12 Oct 3:00 -  **XXX** - 
+* Thur 14 Oct - 1:00  **XXX** - 
 
 ***
 
