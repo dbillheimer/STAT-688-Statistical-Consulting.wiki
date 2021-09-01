@@ -22,7 +22,7 @@
 ### Team Omega
 * Fenglian Pan
 * Abdu Shair
-*
+* Conrad Slagle
 
 ***
 
