@@ -1,6 +1,6 @@
 
 # Consulting Meetings
-* Thur 9 Sept 1:00 - **Client 1** - Nick, Wenbo, Shannon
+* Thur 9 Sept 1:00 - **Frank vonHippel** - Nick, Wenbo, Shannon
 
 ***
 
