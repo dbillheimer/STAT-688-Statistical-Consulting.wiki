@@ -1,6 +1,6 @@
 
 # Consulting Meetings
-* Thur 9 Sept 1:00 - **Frank vonHippel** - Nick, Wenbo, Shannon
+* Thur 9 Sept 1:00 - **Frank vonHippel** - Wenbo, Shannon
 
 ***
 
@@ -11,8 +11,8 @@
 ***
 
 * Mon 20 Sept 3:00 - **Client 5** - Elias, Alex, Zhou
-* Tues 21 Sept 3:00 - **Client 6** - Fenglian, Abdu, Conrad
-* Thur 23 Sept 1:00 - **Client 7** - Nick, Wenbo, Shannon
+* Tues 21 Sept 3:00 - **Client 6** - Fenglian, Abdu, Nick
+* Thur 23 Sept 1:00 - **Client 7** - Wenbo, Shannon
 
 ***
 
