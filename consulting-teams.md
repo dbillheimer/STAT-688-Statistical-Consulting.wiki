@@ -22,13 +22,12 @@
 ### Team Omega
 * Fenglian Pan
 * Abdu Shair
-* Conrad Slagle
+* Nick Mercier
 
 ***
 
 ## Thursday 1:00-2:00
 ### Team Alpha
-* Nick Mercier
 * Wenbo Ouyang
 *  Shannon Gutenkunst
 
