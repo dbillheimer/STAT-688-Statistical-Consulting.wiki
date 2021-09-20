@@ -10,7 +10,7 @@
 
 ***
 
-* Mon 20 Sept 3:00 - **Aneta Kielar** - Elias, Alex, Zhou
+* Mon 20 Sept 3:00 - **Aneta Kielar** - Elias, Alex, Zhuo
 * Tues 21 Sept 3:00 - **Client 6** - Fenglian, Abdu, Nick
 * Thur 23 Sept 1:00 - **Melissa Moy** - Wenbo, Shannon
 
