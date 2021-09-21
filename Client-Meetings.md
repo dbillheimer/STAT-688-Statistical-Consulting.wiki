@@ -16,66 +16,66 @@
 
 ***
 
-* Mon 27 Sept 3:00 - **Sarah Pungitore** - 
-* Tues 28 Sept 3:00 - **XXX** - 
-* Thur 30 Sept - 1:00 - **Betty Glisky** - 
+* Mon 27 Sept 3:00 - **Sarah Pungitore** - Stephen, James, Rao
+* Tues 28 Sept 3:00 - **XXX** - Xi, Habibor, Lang
+* Thur 30 Sept - 1:00 - **Betty Glisky** - Yuefeng, Zhaoying
 
 ***
 
-* Mon 4 Oct 3:00 - **XXX** - 
-* Tues 5 Oct 3:00 -  **XXX** - 
-* Thur 7 Oct 1:00 -  **XXX** - 
+* Mon 4 Oct 3:00 - **XXX** - Elias, Alex, Zhuo
+* Tues 5 Oct 3:00 -  **XXX** - Fenglian, Abdu, Nick
+* Thur 7 Oct 1:00 -  **XXX** - Wenbo, Shannon
 
 ***
 
-* Mon 11 Oct 3:00 -  **XXX** - 
-* Tues 12 Oct 3:00 -  **XXX** - 
-* Thur 14 Oct - 1:00  **XXX** - 
+* Mon 11 Oct 3:00 -  **XXX** - Stephen, James, Rao
+* Tues 12 Oct 3:00 -  **XXX** - Xi, Habibor, Lang
+* Thur 14 Oct - 1:00  **XXX** - Yuefeng, Zhaoying
 
 ***
 
-* Mon 18 Oct 3:00 - **Erik Larsen** - 
-* Tues 19 Oct 3:00 - **Alisa Huskey** - 
-* Thur 21 Oct 1:00 - **Ravi Palanivelu** - 
+* Mon 18 Oct 3:00 - **Erik Larsen** - Elias, Alex, Zhuo
+* Tues 19 Oct 3:00 - **Alisa Huskey** - Fenglian, Abdu, Nick
+* Thur 21 Oct 1:00 - **Ravi Palanivelu** - Wenbo, Shannon
 
 ***
 
-* Mon 25 Oct 3:00 - **XXX** - 
-* Tues 26 Oct 3:00 - **HOLD** - 
-* Thur 28 Oct - 1:00 - **Kevin Scott** -
+* Mon 25 Oct 3:00 - **XXX** - Stephen, James, Rao
+* Tues 26 Oct 3:00 - **HOLD** - Xi, Habibor, Lang
+* Thur 28 Oct - 1:00 - **Kevin Scott** - Yuefeng, Zhaoying
 
 ***
 
-* Mon 1 Nov 3:00 - **Aditi Deshpande** - 
-* Tues 2 Nov 3:00 - XXX - 
-* Thur 4 Nov 1:00 - **XXX**- 
+* Mon 1 Nov 3:00 - **Aditi Deshpande** - Elias, Alex, Zhuo
+* Tues 2 Nov 3:00 - XXX - Fenglian, Abdu, Nick
+* Thur 4 Nov 1:00 - **XXX**- Wenbo, Shannon
 
 ***
 
-* Mon 8 Nov 3:00 - XXX - 
-* Tues 9 Nov 3:00 - XXX - 
-* Thur 11 Nov - 1:00 - XXX - 
+* Mon 8 Nov 3:00 - XXX - Stephen, James, Rao
+* Tues 9 Nov 3:00 - XXX - Xi, Habibor, Lang
+* Thur 11 Nov - 1:00 - XXX - Yuefeng, Zhaoying
 
 ***
 
-* Mon 15 Nov 3:00 - **Ratnasri Mallipeddi** - 
-* Tues 16 Nov 3:00 - **Nico Lopez-Galvez** - 
-* Thur 18 Nov 1:00 - 
+* Mon 15 Nov 3:00 - **Ratnasri Mallipeddi** - Elias, Alex, Zhuo
+* Tues 16 Nov 3:00 - **Nico Lopez-Galvez** - Fenglian, Abdu, Nick
+* Thur 18 Nov 1:00 - Wenbo, Shannon
 
 ***
 
-* Mon 22 Nov 3:00 - **Danae Barker** - 
-* Tues 23 Nov 3:00 - 
+* Mon 22 Nov 3:00 - **Danae Barker** - Stephen, James, Rao
+* Tues 23 Nov 3:00 - Xi, Habibor, Lang
 * Thur 25 Nov - 1:00 Thanksgiving
 
 ***
 
-* Mon 29 Nov 3:00 - 
-* Tues 30 Nov 3:00 - 
-* Thur 1 Dec 1:00 - 
+* Mon 29 Nov 3:00 - Elias, Alex, Zhuo
+* Tues 30 Nov 3:00 - Fenglian, Abdu, Nick
+* Thur 1 Dec 1:00 - Wenbo, Shannon
 
 ***
 
-* Mon 6 Dec 3:00 - 
-* Tues 7 Dec 3:00 - 
-* Thur 9 Dec - 1:00 
+* Mon 6 Dec 3:00 - Stephen, James, Rao
+* Tues 7 Dec 3:00 - Xi, Habibor, Lang
+* Thur 9 Dec - 1:00 - Yuefeng, Zhaoying
