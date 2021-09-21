@@ -16,7 +16,7 @@
 
 ***
 
-* Mon 27 Sept 3:00 - **XXX** - 
+* Mon 27 Sept 3:00 - **Sarah Pungitore** - 
 * Tues 28 Sept 3:00 - **XXX** - 
 * Thur 30 Sept - 1:00 - **Betty Glisky** - 
 
