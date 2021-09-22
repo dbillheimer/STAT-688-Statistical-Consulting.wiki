@@ -11,7 +11,7 @@
 ***
 
 * Mon 20 Sept 3:00 - **Aneta Kielar** - Elias, Alex, Zhuo
-* Tues 21 Sept 3:00 - **Client 6** - Fenglian, Abdu, Nick
+* Tues 21 Sept 3:00 - **XXX** - Fenglian, Abdu, Nick
 * Thur 23 Sept 1:00 - **Melissa Moy** - Wenbo, Shannon
 
 ***
@@ -34,19 +34,19 @@
 
 ***
 
-* Mon 18 Oct 3:00 - **Erik Larsen** - Elias, Alex, Zhuo
-* Tues 19 Oct 3:00 - **Alisa Huskey** - Fenglian, Abdu, Nick
-* Thur 21 Oct 1:00 - **Ravi Palanivelu** - Wenbo, Shannon
+* Mon 18 Oct 3:00 - **XXX** - Elias, Alex, Zhuo
+* Tues 19 Oct 3:00 - **XXX** - Fenglian, Abdu, Nick
+* Thur 21 Oct 1:00 - **XXX** - Wenbo, Shannon
 
 ***
 
 * Mon 25 Oct 3:00 - **XXX** - Stephen, James, Rao
-* Tues 26 Oct 3:00 - **HOLD** - Xi, Habibor, Lang
-* Thur 28 Oct - 1:00 - **Kevin Scott** - Yuefeng, Zhaoying
+* Tues 26 Oct 3:00 - **XXX** - Xi, Habibor, Lang
+* Thur 28 Oct - 1:00 - **XXX** - Yuefeng, Zhaoying
 
 ***
 
-* Mon 1 Nov 3:00 - **Aditi Deshpande** - Elias, Alex, Zhuo
+* Mon 1 Nov 3:00 - **XXX** - Elias, Alex, Zhuo
 * Tues 2 Nov 3:00 - XXX - Fenglian, Abdu, Nick
 * Thur 4 Nov 1:00 - **XXX**- Wenbo, Shannon
 
@@ -58,13 +58,13 @@
 
 ***
 
-* Mon 15 Nov 3:00 - **Ratnasri Mallipeddi** - Elias, Alex, Zhuo
-* Tues 16 Nov 3:00 - **Nico Lopez-Galvez** - Fenglian, Abdu, Nick
+* Mon 15 Nov 3:00 - **XXX** - Elias, Alex, Zhuo
+* Tues 16 Nov 3:00 - **XXX** - Fenglian, Abdu, Nick
 * Thur 18 Nov 1:00 - Wenbo, Shannon
 
 ***
 
-* Mon 22 Nov 3:00 - **Danae Barker** - Stephen, James, Rao
+* Mon 22 Nov 3:00 - **XXX** - Stephen, James, Rao
 * Tues 23 Nov 3:00 - Xi, Habibor, Lang
 * Thur 25 Nov - 1:00 Thanksgiving
 
