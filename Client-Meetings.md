@@ -11,8 +11,8 @@
 ***
 
 * Mon 20 Sept 3:00 - **Aneta Kielar** - Elias, Alex, Zhuo
-* Tues 21 Sept 3:00 - **XXX** - Fenglian, Abdu, Nick
-* Thur 23 Sept 1:00 - **Melissa Moy** - Wenbo, Shannon
+* Tues 21 Sept 3:00 - **XXX** - Fenglian, Abdu
+* Thur 23 Sept 1:00 - **Melissa Moy** - Wenbo, Shannon, Nick
 
 ***
 
@@ -23,8 +23,8 @@
 ***
 
 * Mon 4 Oct 3:00 - **XXX** - Elias, Alex, Zhuo
-* Tues 5 Oct 3:00 -  **XXX** - Fenglian, Abdu, Nick
-* Thur 7 Oct 1:00 -  **XXX** - Wenbo, Shannon
+* Tues 5 Oct 3:00 -  **XXX** - Fenglian, Abdu
+* Thur 7 Oct 1:00 -  **XXX** - Wenbo, Shannon, Nick
 
 ***
 
@@ -35,8 +35,8 @@
 ***
 
 * Mon 18 Oct 3:00 - **XXX** - Elias, Alex, Zhuo
-* Tues 19 Oct 3:00 - **XXX** - Fenglian, Abdu, Nick
-* Thur 21 Oct 1:00 - **XXX** - Wenbo, Shannon
+* Tues 19 Oct 3:00 - **XXX** - Fenglian, Abdu
+* Thur 21 Oct 1:00 - **XXX** - Wenbo, Shannon, Nick
 
 ***
 
@@ -47,8 +47,8 @@
 ***
 
 * Mon 1 Nov 3:00 - **XXX** - Elias, Alex, Zhuo
-* Tues 2 Nov 3:00 - XXX - Fenglian, Abdu, Nick
-* Thur 4 Nov 1:00 - **XXX**- Wenbo, Shannon
+* Tues 2 Nov 3:00 - XXX - Fenglian, Abdu
+* Thur 4 Nov 1:00 - **XXX**- Wenbo, Shannon, Nick
 
 ***
 
@@ -59,8 +59,8 @@
 ***
 
 * Mon 15 Nov 3:00 - **XXX** - Elias, Alex, Zhuo
-* Tues 16 Nov 3:00 - **XXX** - Fenglian, Abdu, Nick
-* Thur 18 Nov 1:00 - Wenbo, Shannon
+* Tues 16 Nov 3:00 - **XXX** - Fenglian, Abdu
+* Thur 18 Nov 1:00 - Wenbo, Shannon, Nick
 
 ***
 
@@ -71,8 +71,8 @@
 ***
 
 * Mon 29 Nov 3:00 - Elias, Alex, Zhuo
-* Tues 30 Nov 3:00 - Fenglian, Abdu, Nick
-* Thur 1 Dec 1:00 - Wenbo, Shannon
+* Tues 30 Nov 3:00 - Fenglian, Abdu
+* Thur 1 Dec 1:00 - Wenbo, Shannon, Nick
 
 ***
 
