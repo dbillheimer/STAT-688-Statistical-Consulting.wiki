@@ -36,7 +36,7 @@
 
 * Mon 18 Oct 3:00 - **XXX** - Elias, Alex, Zhuo
 * Tues 19 Oct 3:00 - **XXX** - Fenglian, Abdu
-* Thur 21 Oct 1:00 - **XXX** - Wenbo, Shannon, Nick
+* Thur 21 Oct 1:00 - **Melissa Moy** - Wenbo, Shannon, Nick
 
 ***
 
