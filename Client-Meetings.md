@@ -18,7 +18,7 @@
 
 * Mon 27 Sept 3:00 - **Sarah Pungitore** - Stephen, James, Rao
 * Tues 28 Sept 3:00 - **Maria (MB) Vasquez** - Xi, Habibor, Lang
-* Thur 30 Sept - 1:00 - **Betty Glisky** - Yuefeng, Zhaoying
+* Thur 30 Sept - 1:00 - **Betty Glisky & Matt Grilli** - Yuefeng, Zhaoying
 
 ***
 
