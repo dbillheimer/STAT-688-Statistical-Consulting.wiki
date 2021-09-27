@@ -23,7 +23,7 @@
 ***
 
 * Mon 4 Oct 3:00 - **XXX** - Elias, Alex, Zhuo
-* Tues 5 Oct 3:00 -  **XXX** - Fenglian, Abdu
+* Tues 5 Oct 3:00 -  **Rollie Grinder** - Fenglian, Abdu
 * Thur 7 Oct 1:00 -  **XXX** - Wenbo, Shannon, Nick
 
 ***
