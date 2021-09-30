@@ -28,7 +28,7 @@
 
 ***
 
-* Mon 11 Oct 3:00 -  **XXX** - Stephen, James, Rao
+* Mon 11 Oct 3:00 -  **Heidi Mettler** - Stephen, James, Rao
 * Tues 12 Oct 3:00 -  **XXX** - Xi, Habibor, Lang
 * Thur 14 Oct - 1:00  **XXX** - Yuefeng, Zhaoying
 
