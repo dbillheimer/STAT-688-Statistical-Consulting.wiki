@@ -30,11 +30,11 @@
 
 * Mon 11 Oct 3:00 -  **Heidi Mettler** - Stephen, James, Rao
 * Tues 12 Oct 3:00 -  **Jean-Paul Wiegand** - Xi, Habibor, Lang
-* Thur 14 Oct - 1:00  **XXX** - Yuefeng, Zhaoying
+* Thur 14 Oct 1:00  **XXX** - Yuefeng, Zhaoying
 
 ***
 
-* Mon 18 Oct 3:00 - **XXX** - Elias, Alex, Zhuo
+* Mon 18 Oct 3:00 - **Lea Schram von Haupt** - Elias, Alex, Zhuo
 * Tues 19 Oct 3:00 - **XXX** - Fenglian, Abdu
 * Thur 21 Oct 1:00 - **Melissa Moy** - Wenbo, Shannon, Nick
 
