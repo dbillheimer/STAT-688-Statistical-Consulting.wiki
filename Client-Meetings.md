@@ -41,7 +41,7 @@
 ***
 
 * Mon 25 Oct 3:00 - **XXX** - Stephen, James, Rao
-* Tues 26 Oct 3:00 - **XXX** - Xi, Habibor, Lang
+* Tues 26 Oct 3:00 - **Denise Holzman** - Xi, Habibor, Lang
 * Thur 28 Oct - 1:00 - **XXX** - Yuefeng, Zhaoying
 
 ***
