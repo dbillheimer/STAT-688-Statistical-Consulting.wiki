@@ -35,7 +35,7 @@
 ***
 
 * Mon 18 Oct 3:00 - **Lea Schram von Haupt** - Elias, Alex, Zhuo
-* Tues 19 Oct 3:00 - **XXX** - Fenglian, Abdu
+* Tues 19 Oct 3:00 - **Renee Wiruth** - Fenglian, Abdu
 * Thur 21 Oct 1:00 - **Melissa Moy** - Wenbo, Shannon, Nick
 
 ***
