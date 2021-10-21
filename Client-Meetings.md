@@ -40,7 +40,7 @@
 
 ***
 
-* Mon 25 Oct 3:00 - **XXX** - Stephen, James, Rao
+* Mon 25 Oct 3:00 - **Dominic Clichee** - Stephen, James, Rao
 * Tues 26 Oct 3:00 - **Denise Holzman** - Xi, Habibor, Lang
 * Thur 28 Oct - 1:00 - **XXX** - Yuefeng, Zhaoying
 
