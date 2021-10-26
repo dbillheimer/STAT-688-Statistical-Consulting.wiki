@@ -48,7 +48,7 @@
 
 * Mon 1 Nov 3:00 - **David Bradford** - Elias, Alex, Zhuo
 * Tues 2 Nov 3:00 - XXX - Fenglian, Abdu
-* Thur 4 Nov 1:00 - **XXX**- Wenbo, Shannon, Nick
+* Thur 4 Nov 1:00 - **Amanda Stark**- Wenbo, Shannon, Nick
 
 ***
 
