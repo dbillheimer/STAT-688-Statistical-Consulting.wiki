@@ -54,8 +54,7 @@
 
 * Mon 8 Nov 3:00 - XXX - Stephen, James, Rao
 * Tues 9 Nov 3:00 - XXX - Xi, Habibor, Lang
-* Thur 11 Nov - 1:00 - XXX - Yuefeng, Zhaoying
-
+* Thur 11 Nov - Veteran's Day, University Holiday
 ***
 
 * Mon 15 Nov 3:00 - **XXX** - Elias, Alex, Zhuo
