@@ -59,7 +59,7 @@
 
 * Mon 15 Nov 3:00 - **XXX** - Elias, Alex, Zhuo
 * Tues 16 Nov 3:00 - **XXX** - Fenglian, Abdu
-* Thur 18 Nov 1:00 - Wenbo, Shannon, Nick
+* Thur 18 Nov 1:00 - **Alejandro Vazquez** - Wenbo, Shannon, Nick
 
 ***
 
