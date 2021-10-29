@@ -64,7 +64,7 @@
 ***
 
 * Mon 22 Nov 3:00 - **XXX** - Stephen, James, Rao
-* Tues 23 Nov 3:00 - Xi, Habibor, Lang
+* Tues 23 Nov 3:00 - **Denise Holzman** - Xi, Habibor, Lang
 * Thur 25 Nov - 1:00 Thanksgiving
 
 ***
