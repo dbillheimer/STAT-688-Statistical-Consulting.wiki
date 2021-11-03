@@ -1,11 +1,11 @@
 
 # Consulting Meetings
-* Thur 9 Sept 1:00 - **Frank vonHippel** - Wenbo, Shannon
+* Thur 9 Sept 1:00 - **Frank vonHippel** - Wenbo, Shannon / Completed
 
 ***
 
-* Mon 13 Sept 3:00 - **Daniel Williamson** - Stephen, James, Rao
-* Tues 14 Sept 3:00 - **Aaron Burket** - Xi, Habibor, Lang
+* Mon 13 Sept 3:00 - **Daniel Williamson** - Stephen, James, Rao / Completed
+* Tues 14 Sept 3:00 - **Aaron Burket** - Xi, Habibor, Lang / Completed
 * Thur 16 Sept 1:00 - **Hasina Shir** - Yuefeng, Zhaoying
 
 ***
@@ -17,8 +17,8 @@
 ***
 
 * Mon 27 Sept 3:00 - **Sarah Pungitore** - Stephen, James, Rao
-* Tues 28 Sept 3:00 - **Maria (MB) Vasquez** - Xi, Habibor, Lang
-* Thur 30 Sept - 1:00 - **Betty Glisky & Matt Grilli** - Yuefeng, Zhaoying
+* Tues 28 Sept 3:00 - **Maria (MB) Vasquez** - Xi, Habibor, Lang  / No client report
+* Thur 30 Sept - 1:00 - **Betty Glisky & Matt Grilli** - Yuefeng, Zhaoying 
 
 ***
 
@@ -35,18 +35,18 @@
 ***
 
 * Mon 18 Oct 3:00 - **Lea Schram von Haupt** - Elias, Alex, Zhuo
-* Tues 19 Oct 3:00 - **Renee Wiruth** - Fenglian, Abdu
+* Tues 19 Oct 3:00 - **Renee Wiruth** - Fenglian, Abdu / No client report
 * Thur 21 Oct 1:00 - **Melissa Moy** - Wenbo, Shannon, Nick
 
 ***
 
-* Mon 25 Oct 3:00 - **Dominic Clichee** - Stephen, James, Rao
-* Tues 26 Oct 3:00 - **Denise Holzman** - Xi, Habibor, Lang
-* Thur 28 Oct - 1:00 - **Jordan Miller** - Yuefeng, Zhaoying
+* Mon 25 Oct 3:00 - **Dominic Clichee** - Stephen, James, Rao / No client report
+* Tues 26 Oct 3:00 - **Denise Holzman** - Xi, Habibor, Lang / No client report
+* Thur 28 Oct - 1:00 - **Jordan Miller** - Yuefeng, Zhaoying / No show
 
 ***
 
-* Mon 1 Nov 3:00 - **David Bradford** - Elias, Alex, Zhuo
+* Mon 1 Nov 3:00 - **David Bradford** - Elias, Alex, Zhuo  / No client report
 * Tues 2 Nov 3:00 - **Maureen Brophy** - Fenglian, Abdu
 * Thur 4 Nov 1:00 - **Amanda Stark**- Wenbo, Shannon, Nick
 
