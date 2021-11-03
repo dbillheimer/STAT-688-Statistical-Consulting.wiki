@@ -53,7 +53,7 @@
 ***
 
 * Mon 8 Nov 3:00 - XXX - Stephen, James, Rao
-* Tues 9 Nov 3:00 - XXX - Xi, Habibor, Lang
+* Tues 9 Nov 3:00 - **Amelia Natoli** - Xi, Habibor, Lang
 * Thur 11 Nov - **Veteran's Day**, University Holiday
 ***
 
