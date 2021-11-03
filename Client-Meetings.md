@@ -6,7 +6,7 @@
 
 * Mon 13 Sept 3:00 - **Daniel Williamson** - Stephen, James, Rao / *Completed*
 * Tues 14 Sept 3:00 - **Aaron Burket** - Xi, Habibor, Lang / *Completed*
-* Thur 16 Sept 1:00 - **Hasina Shir** - Yuefeng, Zhaoying / <span style="color: red;">outstanding</span>
+* Thur 16 Sept 1:00 - **Hasina Shir** - Yuefeng, Zhaoying / **outstanding**
 
 ***
 
