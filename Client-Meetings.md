@@ -57,7 +57,7 @@
 * Thur 11 Nov - **Veteran's Day**, University Holiday
 ***
 
-* Mon 15 Nov 3:00 - **XXX** - Elias, Alex, Zhuo
+* Mon 15 Nov 3:00 - **Danielle Love** - Elias, Alex, Zhuo
 * Tues 16 Nov 3:00 - **XXX** - Fenglian, Abdu
 * Thur 18 Nov 1:00 - **Alejandro Vazquez** - Wenbo, Shannon, Nick
 
