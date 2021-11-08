@@ -58,12 +58,12 @@
 ***
 
 * Mon 15 Nov 3:00 - **Jan Millemann and Martin Reimann** - Elias, Alex, Zhuo
-* Tues 16 Nov 3:00 - ** ** - Fenglian, Abdu 
+* Tues 16 Nov 3:00 **XXX** - Fenglian, Abdu 
 * Thur 18 Nov 1:00 - **Alejandro Vazquez** - Wenbo, Shannon, Nick
 
 ***
 
-* Mon 22 Nov 3:00 - **XXX** - Stephen, James, Rao
+* Mon 22 Nov 3:00 - **Danielle Love** - Stephen, James, Rao
 * Tues 23 Nov 3:00 - **Denise Holzman** - Xi, Habibor, Lang
 * Thur 25 Nov - 1:00 Thanksgiving
 
