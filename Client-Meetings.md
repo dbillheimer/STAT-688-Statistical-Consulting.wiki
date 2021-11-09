@@ -10,26 +10,26 @@
 
 ***
 
-* Mon 20 Sept 3:00 - **Aneta Kielar** - Elias, Alex, Zhuo
+* Mon 20 Sept 3:00 - **Aneta Kielar** - Elias, Alex, Zhuo / *Completed*
 * Tues 21 Sept 3:00 - **XXX** - Fenglian, Abdu
-* Thur 23 Sept 1:00 - **Melissa Moy** - Wenbo, Shannon, Nick
+* Thur 23 Sept 1:00 - **Melissa Moy** - Wenbo, Shannon, Nick / *Completed*
 
 ***
 
-* Mon 27 Sept 3:00 - **Sarah Pungitore** - Stephen, James, Rao
+* Mon 27 Sept 3:00 - **Sarah Pungitore** - Stephen, James, Rao / *No client report*
 * Tues 28 Sept 3:00 - **Maria (MB) Vasquez** - Xi, Habibor, Lang  / *No client report*
-* Thur 30 Sept - 1:00 - **Betty Glisky & Matt Grilli** - Yuefeng, Zhaoying 
+* Thur 30 Sept - 1:00 - **Betty Glisky & Matt Grilli** - Yuefeng, Zhaoying / ***Outstanding***
 
 ***
 
 * Mon 4 Oct 3:00 - **Cherie Nelson** - Elias, Alex, Zhuo
-* Tues 5 Oct 3:00 -  **Rollie Grinder** - Fenglian, Abdu
+* Tues 5 Oct 3:00 -  **Rollie Grinder** - Fenglian, Abdu / ***Outstanding***
 * Thur 7 Oct 1:00 -  **Frank vonHippel** - Wenbo, Shannon, Nick
 
 ***
 
 * Mon 11 Oct 3:00 -  **Heidi Mettler** - Stephen, James, Rao
-* Tues 12 Oct 3:00 -  **Jean-Paul Wiegand** - Xi, Habibor, Lang
+* Tues 12 Oct 3:00 -  **Jean-Paul Wiegand** - Xi, Habibor, Lang / ***Outstanding***
 * Thur 14 Oct 1:00  **Muath Almoslem** - Yuefeng, Zhaoying
 
 ***
