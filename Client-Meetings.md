@@ -22,21 +22,21 @@
 
 ***
 
-* Mon 4 Oct 3:00 - **Cherie Nelson** - Elias, Alex, Zhuo
+* Mon 4 Oct 3:00 - **Cherie Nelson** - Elias, Alex, Zhuo / *Completed*
 * Tues 5 Oct 3:00 -  **Rollie Grinder** - Fenglian, Abdu / ***Outstanding***
-* Thur 7 Oct 1:00 -  **Frank vonHippel** - Wenbo, Shannon, Nick
+* Thur 7 Oct 1:00 -  **Frank vonHippel** - Wenbo, Shannon, Nick / *Completed*
 
 ***
 
-* Mon 11 Oct 3:00 -  **Heidi Mettler** - Stephen, James, Rao
+* Mon 11 Oct 3:00 -  **Heidi Mettler** - Stephen, James, Rao / ***Outstanding***
 * Tues 12 Oct 3:00 -  **Jean-Paul Wiegand** - Xi, Habibor, Lang / ***Outstanding***
-* Thur 14 Oct 1:00  **Muath Almoslem** - Yuefeng, Zhaoying
+* Thur 14 Oct 1:00  **Muath Almoslem** - Yuefeng, Zhaoying / *No client report*
 
 ***
 
-* Mon 18 Oct 3:00 - **Lea Schram von Haupt** - Elias, Alex, Zhuo
+* Mon 18 Oct 3:00 - **Lea Schram von Haupt** - Elias, Alex, Zhuo / ***Outstanding***
 * Tues 19 Oct 3:00 - **Renee Wiruth** - Fenglian, Abdu / *No client report*
-* Thur 21 Oct 1:00 - **Melissa Moy** - Wenbo, Shannon, Nick
+* Thur 21 Oct 1:00 - **Melissa Moy** - Wenbo, Shannon, Nick / *Completed*
 
 ***
 
@@ -47,8 +47,8 @@
 ***
 
 * Mon 1 Nov 3:00 - **David Bradford** - Elias, Alex, Zhuo  / *No client report*
-* Tues 2 Nov 3:00 - **Maureen Brophy** - Fenglian, Abdu
-* Thur 4 Nov 1:00 - **Amanda Stark**- Wenbo, Shannon, Nick
+* Tues 2 Nov 3:00 - **Maureen Brophy** - Fenglian, Abdu / ***Outstanding***
+* Thur 4 Nov 1:00 - **Amanda Stark**- Wenbo, Shannon, Nick / ***Outstanding***
 
 ***
 
