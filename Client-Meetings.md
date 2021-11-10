@@ -58,7 +58,7 @@
 ***
 
 * Mon 15 Nov 3:00 - **Jan Millemann and Martin Reimann** - Elias, Alex, Zhuo
-* Tues 16 Nov 3:00 **XXX** - Fenglian, Abdu 
+* Tues 16 Nov 3:00 **Pablo Hernandez** - Fenglian, Abdu 
 * Thur 18 Nov 1:00 - **Alejandro Vazquez** - Wenbo, Shannon, Nick
 
 ***
