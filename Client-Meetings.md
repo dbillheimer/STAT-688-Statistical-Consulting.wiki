@@ -18,7 +18,7 @@
 
 * Mon 27 Sept 3:00 - **Sarah Pungitore** - Stephen, James, Rao / *No client report*
 * Tues 28 Sept 3:00 - **Maria (MB) Vasquez** - Xi, Habibor, Lang  / *No client report*
-* Thur 30 Sept - 1:00 - **Betty Glisky & Matt Grilli** - Yuefeng, Zhaoying / ***Outstanding***
+* Thur 30 Sept - 1:00 - **Betty Glisky & Matt Grilli** - Yuefeng, Zhaoying / *Completed*
 
 ***
 
@@ -48,7 +48,7 @@
 
 * Mon 1 Nov 3:00 - **David Bradford** - Elias, Alex, Zhuo  / *No client report*
 * Tues 2 Nov 3:00 - **Maureen Brophy** - Fenglian, Abdu / ***Outstanding***
-* Thur 4 Nov 1:00 - **Amanda Stark**- Wenbo, Shannon, Nick / ***Outstanding***
+* Thur 4 Nov 1:00 - **Amanda Stark**- Wenbo, Shannon, Nick / *Completed*
 
 ***
 
