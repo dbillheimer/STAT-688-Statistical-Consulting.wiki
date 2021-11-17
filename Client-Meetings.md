@@ -23,7 +23,7 @@
 ***
 
 * Mon 4 Oct 3:00 - **Cherie Nelson** - Elias, Alex, Zhuo / *Completed*
-* Tues 5 Oct 3:00 -  **Rollie Grinder** - Fenglian, Abdu / ***Outstanding***
+* Tues 5 Oct 3:00 -  **Rollie Grinder** - Fenglian, Abdu / *Completed*
 * Thur 7 Oct 1:00 -  **Frank vonHippel** - Wenbo, Shannon, Nick / *Completed*
 
 ***
