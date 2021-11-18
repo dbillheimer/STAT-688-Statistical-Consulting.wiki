@@ -76,5 +76,5 @@
 ***
 
 * Mon 6 Dec 3:00 - Stephen, James, Rao
-* Tues 7 Dec 3:00 - Xi, Habibor, Lang
+* Tues 7 Dec 3:00 - **Jean-Paul Wiegand follow-up** - Xi, Habibor, Lang
 * Thur 9 Dec - 1:00 - Yuefeng, Zhaoying
