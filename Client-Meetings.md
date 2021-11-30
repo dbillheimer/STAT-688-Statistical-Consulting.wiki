@@ -75,5 +75,5 @@
 
 ***
 
-* Mon 6 Dec 3:00 - **Renee Goldtooth, tentative** - Stephen, James, Rao
+* Mon 6 Dec 3:00 - **Marat Latypov, tentative** - Stephen, James, Rao
 * Tues 7 Dec 3:00 - **Jean-Paul Wiegand follow-up** - Xi, Habibor, Lang
