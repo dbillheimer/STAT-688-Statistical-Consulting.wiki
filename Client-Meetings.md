@@ -52,25 +52,25 @@
 
 ***
 
-* Mon 8 Nov 3:00 - **Jocelyn Rios** - Stephen, James, Rao
+* Mon 8 Nov 3:00 - **Jocelyn Rios** - Stephen, James, Rao / ***Outstanding***
 * Tues 9 Nov 3:00 - **Amelia Natoli** - Xi, Habibor, Lang   / *No client report*
 * Thur 11 Nov - **Veteran's Day**, University Holiday
 ***
 
-* Mon 15 Nov 3:00 - **Jan Millemann and Martin Reimann** - Elias, Alex, Zhuo
-* Tues 16 Nov 3:00 **Pablo Hernandez** - Fenglian, Abdu 
-* Thur 18 Nov 1:00 - **Alejandro Vazquez** - Wenbo, Shannon, Nick
+* Mon 15 Nov 3:00 - **Jan Millemann and Martin Reimann** - Elias, Alex, Zhuo / *Completed*
+* Tues 16 Nov 3:00 **Pablo Hernandez** - Fenglian, Abdu / ***Outstanding***
+* Thur 18 Nov 1:00 - **Alejandro Vazquez** - Wenbo, Shannon, Nick  / *Completed*
 
 ***
 
-* Mon 22 Nov 3:00 - **Danielle Love** - Stephen, James, Rao
-* Tues 23 Nov 3:00 - **Denise Holzman** - Xi, Habibor, Lang
+* Mon 22 Nov 3:00 - **Danielle Love** - Stephen, James, Rao / *No client report*
+* Tues 23 Nov 3:00 - **Denise Holzman** - Xi, Habibor, Lang / *No client report*
 * Thur 25 Nov - 1:00 Thanksgiving
 
 ***
 
-* Mon 29 Nov 3:00 - **Ralph Mohty** - Elias, Alex, Zhuo
-* Tues 30 Nov 3:00 - **Kimberly Peace-Tuskey** - Fenglian, Abdu
+* Mon 29 Nov 3:00 - **Ralph Mohty** - Elias, Alex, Zhuo / *No show*
+* Tues 30 Nov 3:00 - **Kimberly Peace-Tuskey** - Fenglian, Abdu / ***Outstanding***
 * Thur 2 Dec 1:00 - **Katy Phillip** - Wenbo, Shannon, Nick
 
 ***
