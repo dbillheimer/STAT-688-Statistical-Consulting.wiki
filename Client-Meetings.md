@@ -28,7 +28,7 @@
 
 ***
 
-* Mon 11 Oct 3:00 -  **Heidi Mettler** - Stephen, James, Rao / ***Outstanding***
+* Mon 11 Oct 3:00 -  **Heidi Mettler** - Stephen, James, Rao / *Completed*
 * Tues 12 Oct 3:00 -  **Jean-Paul Wiegand** - Xi, Habibor, Lang / *Completed*
 * Thur 14 Oct 1:00  **Muath Almoslem** - Yuefeng, Zhaoying / *No client report*
 
