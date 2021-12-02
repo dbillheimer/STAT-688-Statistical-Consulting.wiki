@@ -47,7 +47,7 @@
 ***
 
 * Mon 1 Nov 3:00 - **David Bradford** - Elias, Alex, Zhuo  / *No client report*
-* Tues 2 Nov 3:00 - **Maureen Brophy** - Fenglian, Abdu / ***Outstanding***
+* Tues 2 Nov 3:00 - **Maureen Brophy** - Fenglian, Abdu / *Completed*
 * Thur 4 Nov 1:00 - **Amanda Stark**- Wenbo, Shannon, Nick / *Completed*
 
 ***
