@@ -52,7 +52,7 @@
 
 ***
 
-* Mon 8 Nov 3:00 - **Jocelyn Rios** - Stephen, James, Rao / ***Outstanding***
+* Mon 8 Nov 3:00 - **Jocelyn Rios** - Stephen, James, Rao / *Completed*
 * Tues 9 Nov 3:00 - **Amelia Natoli** - Xi, Habibor, Lang   / *No client report*
 * Thur 11 Nov - **Veteran's Day**, University Holiday
 ***
