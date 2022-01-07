@@ -58,7 +58,7 @@
 ***
 
 * Mon 15 Nov 3:00 - **Jan Millemann and Martin Reimann** - Elias, Alex, Zhuo / *Completed*
-* Tues 16 Nov 3:00 **Pablo Hernandez** - Fenglian, Abdu / ***Outstanding***
+* Tues 16 Nov 3:00 **Pablo Hernandez** - Fenglian, Abdu / *Completed*
 * Thur 18 Nov 1:00 - **Alejandro Vazquez** - Wenbo, Shannon, Nick  / *Completed*
 
 ***
@@ -70,7 +70,7 @@
 ***
 
 * Mon 29 Nov 3:00 - **Ralph Mohty** - Elias, Alex, Zhuo / *No show*
-* Tues 30 Nov 3:00 - **Kimberly Peace-Tuskey** - Fenglian, Abdu / ***Outstanding***
+* Tues 30 Nov 3:00 - **Kimberly Peace-Tuskey** - Fenglian, Abdu / *Completed*
 * Thur 2 Dec 1:00 - **Katy Phillip** - Wenbo, Shannon, Nick
 
 ***
