@@ -1,5 +1,5 @@
 
-* 2 Aug - Introduction, Ground rules, Consulting process, Ideals
+* 24 Aug - Introduction, Ground rules, Consulting process, Ideals
 * 31 Aug - Reproducible reports, Communications, Meetings 
 * 7 Sept - Anatomy of a Study - [Urquhart, 1981]
 * 14 Sept - Negotiating, Communicating Statistics
