@@ -1,79 +1,79 @@
 
 # Consulting Meetings
-* Thur 9 Sept 1:00 - **Frank vonHippel** - Wenbo, Shannon / *Completed*
+* Thur 8 Sept 1:00 - ** ** - Thursday alpha
 
 ***
 
-* Mon 13 Sept 3:00 - **Daniel Williamson** - Stephen, James, Rao / *Completed*
-* Tues 14 Sept 3:00 - **Aaron Burket** - Xi, Habibor, Lang / *Completed*
-* Thur 16 Sept 1:00 - **Hasina Shir** - Yuefeng, Zhaoying / *Completed*
+* Mon 12 Sept 3:00 - ** ** - Monday alpha
+* Tues 13 Sept 3:00 - ** ** - Tuesday alpha
+* Thur 15 Sept 1:00 - ** ** - Thursday omega
 
 ***
 
-* Mon 20 Sept 3:00 - **Aneta Kielar** - Elias, Alex, Zhuo / *Completed*
-* Tues 21 Sept 3:00 - **XXX** - Fenglian, Abdu
-* Thur 23 Sept 1:00 - **Melissa Moy** - Wenbo, Shannon, Nick / *Completed*
+* Mon 19 Sept 3:00 
+* Tues 20 Sept 3:00 
+* Thur 22 Sept 1:00 
 
 ***
 
-* Mon 27 Sept 3:00 - **Sarah Pungitore** - Stephen, James, Rao / *No client report*
-* Tues 28 Sept 3:00 - **Maria (MB) Vasquez** - Xi, Habibor, Lang  / *No client report*
-* Thur 30 Sept - 1:00 - **Betty Glisky & Matt Grilli** - Yuefeng, Zhaoying / *Completed*
+* Mon 26 Sept 3:00 
+* Tues 27 Sept 3:00 
+* Thur 29 Sept - 1:00 
 
 ***
 
-* Mon 4 Oct 3:00 - **Cherie Nelson** - Elias, Alex, Zhuo / *Completed*
-* Tues 5 Oct 3:00 -  **Rollie Grinder** - Fenglian, Abdu / *Completed*
-* Thur 7 Oct 1:00 -  **Frank vonHippel** - Wenbo, Shannon, Nick / *Completed*
+* Mon 3 Oct 3:00 
+* Tues 4 Oct 3:00 
+* Thur 6 Oct 1:00 
 
 ***
 
-* Mon 11 Oct 3:00 -  **Heidi Mettler** - Stephen, James, Rao / *Completed*
-* Tues 12 Oct 3:00 -  **Jean-Paul Wiegand** - Xi, Habibor, Lang / *Completed*
-* Thur 14 Oct 1:00  **Muath Almoslem** - Yuefeng, Zhaoying / *No client report*
+* Mon 10 Oct 3:00 
+* Tues 11 Oct 3:00 
+* Thur 13 Oct 1:00  
 
 ***
 
-* Mon 18 Oct 3:00 - **Lea Schram von Haupt** - Elias, Alex, Zhuo / ***Outstanding***
-* Tues 19 Oct 3:00 - **Renee Wiruth** - Fenglian, Abdu / *No client report*
-* Thur 21 Oct 1:00 - **Melissa Moy** - Wenbo, Shannon, Nick / *Completed*
+* Mon 17 Oct 3:00 
+* Tues 18 Oct 3:00 
+* Thur 20 Oct 1:00 
 
 ***
 
-* Mon 25 Oct 3:00 - **Dominic Clichee** - Stephen, James, Rao / *No client report*
-* Tues 26 Oct 3:00 - **Denise Holzman** - Xi, Habibor, Lang / *No client report*
-* Thur 28 Oct - 1:00 - **Jordan Miller** - Yuefeng, Zhaoying / *No show*
+* Mon 24 Oct 3:00 
+* Tues 25 Oct 3:00 
+* Thur 27 Oct - 1:00 
+
+
+* Mon 31 Oct 3:00 
+* Tues 1 Nov 3:00 
+* Thur 3 Nov 1:00 
 
 ***
 
-* Mon 1 Nov 3:00 - **David Bradford** - Elias, Alex, Zhuo  / *No client report*
-* Tues 2 Nov 3:00 - **Maureen Brophy** - Fenglian, Abdu / *Completed*
-* Thur 4 Nov 1:00 - **Amanda Stark**- Wenbo, Shannon, Nick / *Completed*
+* Mon 7 Nov 3:00 
+* Tues 8 Nov 3:00 
+* Thur 10 Nov 1:00
 
 ***
 
-* Mon 8 Nov 3:00 - **Jocelyn Rios** - Stephen, James, Rao / *Completed*
-* Tues 9 Nov 3:00 - **Amelia Natoli** - Xi, Habibor, Lang   / *No client report*
-* Thur 11 Nov - **Veteran's Day**, University Holiday
-***
-
-* Mon 15 Nov 3:00 - **Jan Millemann and Martin Reimann** - Elias, Alex, Zhuo / *Completed*
-* Tues 16 Nov 3:00 **Pablo Hernandez** - Fenglian, Abdu / *Completed*
-* Thur 18 Nov 1:00 - **Alejandro Vazquez** - Wenbo, Shannon, Nick  / *Completed*
+* Mon 14 Nov 3:00 
+* Tues 15 Nov 3:00 
+* Thur 17 Nov 1:00 
 
 ***
 
-* Mon 22 Nov 3:00 - **Danielle Love** - Stephen, James, Rao / *No client report*
-* Tues 23 Nov 3:00 - **Denise Holzman** - Xi, Habibor, Lang / *No client report*
-* Thur 25 Nov - 1:00 Thanksgiving
+* Mon 21 Nov 3:00 
+* Tues 22 Nov 3:00 
+* Thur 24 Nov 1:00 
 
 ***
 
-* Mon 29 Nov 3:00 - **Ralph Mohty** - Elias, Alex, Zhuo / *No show*
-* Tues 30 Nov 3:00 - **Kimberly Peace-Tuskey** - Fenglian, Abdu / *Completed*
-* Thur 2 Dec 1:00 - **Katy Phillip** - Wenbo, Shannon, Nick
+* Mon 28 Nov 3:00 
+* Tues 29 Nov 3:00 
+* Thur 1 Dec 1:00 
 
 ***
 
-* Mon 6 Dec 3:00 - **Marat Latypov** - Stephen, James, Rao
-* Tues 7 Dec 3:00 - **Jean-Paul Wiegand follow-up** - Xi, Habibor, Lang
+* Mon 5 Dec 3:00 
+* Tues 6 Dec 3:00 
