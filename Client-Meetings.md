@@ -44,6 +44,7 @@
 * Tues 25 Oct 3:00 
 * Thur 27 Oct - 1:00 
 
+***
 
 * Mon 31 Oct 3:00 
 * Tues 1 Nov 3:00 
@@ -65,7 +66,7 @@
 
 * Mon 21 Nov 3:00 
 * Tues 22 Nov 3:00 
-* Thur 24 Nov 1:00 
+* Thur 24 Thanksgiving
 
 ***
 
