@@ -5,7 +5,7 @@
 ***
 
 * Mon 12 Sept 3:00 - ** ** - Monday alpha
-* Tues 13 Sept 3:00 - ** ** - Tuesday alpha
+* Tues 13 Sept 3:00 - **Dakota Salyer** - Tuesday alpha
 * Thur 15 Sept 1:00 - ** ** - Thursday omega
 
 ***
