@@ -2,36 +2,37 @@
 
 ## Monday 3:00-4:00
 ### Team Alpha
-* Stephen Beecher
-* James Smith
-* Rao Xiong
+* Mark Bayer
+* Lisha Kuang
+* Joseph Gyorkey
 
 ### Team Omega
-* Elias Ramirez-Moreno
-* Alex Winchester
-* Zhou Chen
+* Paul Addison
+* Jose Tamburini
+* Rongrong Tang
 
 ***
 
 ## Tuesday 3:00-4:00
 ### Team Alpha
-* Xi Chen
-* Habibor Rahman
-* Lang Wu
+* Samuel Farrow
+* Ziyang Liu
+* Cody Melcher
 
 ### Team Omega
-* Fenglian Pan
-* Abdu Shair
-* Nick Mercier
+* Anika Ahmad-Post
+* Andrew Marble
+* Zisu Wang
 
 ***
 
 ## Thursday 1:00-2:00
 ### Team Alpha
-* Wenbo Ouyang
-*  Shannon Gutenkunst
+* Sophia Archibeque
+* Zihan Zhu
+* Shudong Sun
 
 ### Team Omega
-* Yufeng Li
-* Zhaoying Lu
-* 
+* Joel Parker
+* Peter Yeh
+* Guangrui Tank
