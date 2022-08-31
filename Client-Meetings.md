@@ -1,18 +1,18 @@
 
 # Consulting Meetings
-* Thur 8 Sept 1:00 - ** ** - Thursday alpha
+* Thur 8 Sept 1:00 - ** ** - Sophia, Zihan, Stone
 
 ***
 
-* Mon 12 Sept 3:00 - ** ** - Monday alpha
-* Tues 13 Sept 3:00 - **Dakota Salyer** - Tuesday alpha
-* Thur 15 Sept 1:00 - **Xiaolong Lu** - Thursday omega
+* Mon 12 Sept 3:00 - ** ** - Mark, Lisha, Joseph
+* Tues 13 Sept 3:00 - **Dakota Salyer** - Samuel, Ziyang, Cody
+* Thur 15 Sept 1:00 - **Xiaolong Lu** - Joel, Peter, GuanGrui
 
 ***
 
-* Mon 19 Sept 3:00 
-* Tues 20 Sept 3:00 
-* Thur 22 Sept 1:00 
+* Mon 19 Sept 3:00 - ** ** - Paul, Jose, Rongrong
+* Tues 20 Sept 3:00 - ** ** - Anika, Andrew, Zisu
+* Thur 22 Sept 1:00 - ** ** - Sophia, Zihan, Stone
 
 ***
 
