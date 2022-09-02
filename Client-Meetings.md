@@ -12,7 +12,7 @@
 
 * Mon 19 Sept 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 20 Sept 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 22 Sept 3:00 - ** ** - - Sophia, Peter, Stone
+* Thur 22 Sept 3:00 - ** ** - Sophia, Peter, Stone
 
 ***
 
@@ -22,57 +22,57 @@
 
 ***
 
-* Mon 3 Oct 3:00  - ** ** - Paul, Jose, Rongrong
+* Mon 3 Oct 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 4 Oct 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 6 Oct 3:00  - ** ** - - Sophia, Peter, Stone
+* Thur 6 Oct 3:00 - ** ** - Sophia, Peter, Stone
 
 ***
 
-* Mon 10 Oct 3:00  - ** ** - Mark, Lisha, Joseph
-* Tues 11 Oct 3:00  - ** ** - Samuel, Ziyang, Cody
-* Thur 13 Oct 1:00   - ** ** - Joel, Zihan, GuanGrui
+* Mon 10 Oct 3:00 - ** ** - Mark, Lisha, Joseph
+* Tues 11 Oct 3:00 - ** ** - Samuel, Ziyang, Cody
+* Thur 13 Oct 1:00  - ** ** - Joel, Zihan, GuanGrui
 
 ***
 
-* Mon 17 Oct 3:00  - ** ** - Paul, Jose, Rongrong
+* Mon 17 Oct 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 18 Oct 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 20 Oct 3:00  - ** ** - - Sophia, Peter, Stone
+* Thur 20 Oct 3:00 - ** ** - - Sophia, Peter, Stone
 
 ***
 
-* Mon 24 Oct 3:00  - ** ** - Mark, Lisha, Joseph
-* Tues 25 Oct 3:00  - ** ** - Samuel, Ziyang, Cody
-* Thur 27 Oct 1:00  - ** ** - Joel, Zihan, GuanGrui
+* Mon 24 Oct 3:00 - ** ** - Mark, Lisha, Joseph
+* Tues 25 Oct 3:00 - ** ** - Samuel, Ziyang, Cody
+* Thur 27 Oct 1:00 - ** ** - Joel, Zihan, GuanGrui
 
 ***
 
-* Mon 31 Oct 3:00  - ** ** - Paul, Jose, Rongrong
+* Mon 31 Oct 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 1 Nov 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 3 Nov 3:00  - ** ** - - Sophia, Peter, Stone
+* Thur 3 Nov 3:00 - ** ** - - Sophia, Peter, Stone
 
 ***
 
-* Mon 7 Nov 3:00  - ** ** - Mark, Lisha, Joseph
-* Tues 8 Nov 3:00  - ** ** - Samuel, Ziyang, Cody
+* Mon 7 Nov 3:00 - ** ** - Mark, Lisha, Joseph
+* Tues 8 Nov 3:00 - ** ** - Samuel, Ziyang, Cody
 * Thur 10 Nov 1:00 - ** ** - Joel, Zihan, GuanGrui
 
 ***
 
-* Mon 14 Nov 3:00  - ** ** - Paul, Jose, Rongrong
+* Mon 14 Nov 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 15 Nov 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 17 Nov 3:00  - ** ** - - Sophia, Peter, Stone
+* Thur 17 Nov 3:00 - ** ** - - Sophia, Peter, Stone
 
 ***
 
-* Mon 21 Nov 3:00  - ** ** - Mark, Lisha, Joseph
-* Tues 22 Nov 3:00  - ** ** - Samuel, Ziyang, Cody
+* Mon 21 Nov 3:00 - ** ** - Mark, Lisha, Joseph
+* Tues 22 Nov 3:00 - ** ** - Samuel, Ziyang, Cody
 * Thur 24 Thanksgiving
 
 ***
 
-* Mon 28 Nov 3:00  - ** ** - Paul, Jose, Rongrong
+* Mon 28 Nov 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 29 Nov 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 1 Dec 1:00  - ** ** - Joel, Zihan, GuanGrui
+* Thur 1 Dec 1:00 - ** ** - Joel, Zihan, GuanGrui
 
 ***
 
