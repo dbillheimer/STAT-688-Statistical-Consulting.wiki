@@ -1,6 +1,6 @@
 
 # Consulting Meetings
-* Thur 8 Sept 3:00 - ** ** - https://arizona.zoom.us/j/89027628257 Sophia, Peter, Stone
+* Thur 8 Sept 3:00 - ** ** - Sophia, Peter, Stone https://arizona.zoom.us/j/89027628257
 
 ***
 
