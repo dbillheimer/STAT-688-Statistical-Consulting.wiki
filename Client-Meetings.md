@@ -1,6 +1,6 @@
 
 # Consulting Meetings
-* Thur 8 Sept 1:00 - ** ** - Sophia, Zihan, Stone
+* Thur 8 Sept 3:00 - ** ** - Sophia, Zihan, Stone
 
 ***
 
@@ -12,7 +12,7 @@
 
 * Mon 19 Sept 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 20 Sept 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 22 Sept 1:00 - ** ** - Sophia, Zihan, Stone
+* Thur 22 Sept 3:00 - ** ** - Sophia, Zihan, Stone
 
 ***
 
@@ -24,7 +24,7 @@
 
 * Mon 3 Oct 3:00 
 * Tues 4 Oct 3:00 
-* Thur 6 Oct 1:00 
+* Thur 6 Oct 3:00 
 
 ***
 
@@ -36,7 +36,7 @@
 
 * Mon 17 Oct 3:00 
 * Tues 18 Oct 3:00 
-* Thur 20 Oct 1:00 
+* Thur 20 Oct 3:00 
 
 ***
 
@@ -48,7 +48,7 @@
 
 * Mon 31 Oct 3:00 
 * Tues 1 Nov 3:00 
-* Thur 3 Nov 1:00 
+* Thur 3 Nov 3:00 
 
 ***
 
@@ -60,7 +60,7 @@
 
 * Mon 14 Nov 3:00 
 * Tues 15 Nov 3:00 
-* Thur 17 Nov 1:00 
+* Thur 17 Nov 3:00 
 
 ***
 
