@@ -26,13 +26,13 @@
 
 ***
 
-## Thursday 1:00-2:00
-### Team Alpha
+## Thursday 1:00-2:00 / 2:30-3:30
+### Team Alpha (2:30-3:30)
 * Sophia Archibeque
-* Zihan Zhu
+* Peter Yeh
 * Shudong Sun
 
-### Team Omega
+### Team Omega (1:00-2:00)
 * Joel Parker
-* Peter Yeh
+* Zihan Zhu
 * Guangrui Tank
