@@ -12,7 +12,7 @@
 
 * Mon 19 Sept 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 20 Sept 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 22 Sept 3:00 - ** ** - Sophia, Peter, Stone
+* Thur 22 Sept 3:00 - ** ** - Sophia, Peter, Stone https://arizona.zoom.us/j/89027628257
 
 ***
 
@@ -24,7 +24,7 @@
 
 * Mon 3 Oct 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 4 Oct 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 6 Oct 3:00 - ** ** - Sophia, Peter, Stone
+* Thur 6 Oct 3:00 - ** ** - Sophia, Peter, Stone https://arizona.zoom.us/j/89027628257
 
 ***
 
@@ -36,7 +36,7 @@
 
 * Mon 17 Oct 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 18 Oct 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 20 Oct 3:00 - ** ** - - Sophia, Peter, Stone
+* Thur 20 Oct 3:00 - ** ** - - Sophia, Peter, Stone https://arizona.zoom.us/j/89027628257
 
 ***
 
@@ -48,7 +48,7 @@
 
 * Mon 31 Oct 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 1 Nov 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 3 Nov 3:00 - ** ** - - Sophia, Peter, Stone
+* Thur 3 Nov 3:00 - ** ** - - Sophia, Peter, Stone https://arizona.zoom.us/j/89027628257
 
 ***
 
@@ -60,7 +60,7 @@
 
 * Mon 14 Nov 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 15 Nov 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 17 Nov 3:00 - ** ** - - Sophia, Peter, Stone
+* Thur 17 Nov 3:00 - ** ** - - Sophia, Peter, Stone https://arizona.zoom.us/j/89027628257
 
 ***
 
