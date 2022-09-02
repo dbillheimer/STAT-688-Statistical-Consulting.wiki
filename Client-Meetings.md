@@ -72,7 +72,7 @@
 
 * Mon 28 Nov 3:00 - ** ** - Paul, Jose, Rongrong
 * Tues 29 Nov 3:00 - ** ** - Anika, Andrew, Zisu
-* Thur 1 Dec 1:00 - ** ** - Joel, Zihan, Guangrui
+* Thur 1 Dec 1:00 - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/82094561147
 
 ***
 
