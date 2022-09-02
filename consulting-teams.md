@@ -26,8 +26,8 @@
 
 ***
 
-## Thursday 1:00-2:00 / 2:30-3:30
-### Team Alpha (2:30-3:30)
+## Thursday 1:00-2:00 / 3:00-4:00
+### Team Alpha (3:00-4:00)
 * Sophia Archibeque
 * Peter Yeh
 * Shudong Sun
