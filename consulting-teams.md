@@ -35,4 +35,4 @@
 ### Team Omega (1:00-2:00)
 * Joel Parker
 * Zihan Zhu
-* Guangrui Tank
+* Guangrui Tang
