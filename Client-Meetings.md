@@ -6,7 +6,7 @@
 
 * Mon 12 Sept 3:00 - ** ** - Mark, Lisha, Joseph
 * Tues 13 Sept 3:00 - **Dakota Salyer** - Samuel, Ziyang, Cody
-* Thur 15 Sept 1:00 - **Xiaolong Lu** - Joel, Zihan, Guangrui
+* Thur 15 Sept 1:00 - **Xiaolong Lu** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
 
@@ -18,7 +18,7 @@
 
 * Mon 26 Sept 3:00  - ** ** - Mark, Lisha, Joseph
 * Tues 27 Sept 3:00 - ** ** - Samuel, Ziyang, Cody
-* Thur 29 Sept 1:00  - ** ** - Joel, Zihan, Guangrui
+* Thur 29 Sept 1:00  - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
 
@@ -30,7 +30,7 @@
 
 * Mon 10 Oct 3:00 - ** ** - Mark, Lisha, Joseph
 * Tues 11 Oct 3:00 - ** ** - Samuel, Ziyang, Cody
-* Thur 13 Oct 1:00  - ** ** - Joel, Zihan, Guangrui
+* Thur 13 Oct 1:00  - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
 
@@ -42,7 +42,7 @@
 
 * Mon 24 Oct 3:00 - ** ** - Mark, Lisha, Joseph
 * Tues 25 Oct 3:00 - ** ** - Samuel, Ziyang, Cody
-* Thur 27 Oct 1:00 - ** ** - Joel, Zihan, Guangrui
+* Thur 27 Oct 1:00 - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
 
@@ -54,7 +54,7 @@
 
 * Mon 7 Nov 3:00 - ** ** - Mark, Lisha, Joseph
 * Tues 8 Nov 3:00 - ** ** - Samuel, Ziyang, Cody
-* Thur 10 Nov 1:00 - ** ** - Joel, Zihan, Guangrui
+* Thur 10 Nov 1:00 - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
 
