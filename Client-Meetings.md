@@ -10,7 +10,7 @@
 
 ***
 
-* Mon 19 Sept 3:00 - ** ** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
+* Mon 19 Sept 3:00 - **Savannah Boyd** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
 * Tues 20 Sept 3:00 - ** ** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 22 Sept 3:00 - ** ** - Sophia, Peter, Stone; https://arizona.zoom.us/j/89027628257
 
