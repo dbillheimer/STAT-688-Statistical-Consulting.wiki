@@ -5,7 +5,7 @@
 ***
 
 * Mon 12 Sept 3:00 - ** ** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
-* Tues 13 Sept 3:00 - **Dakota Salyer** - Samuel, Ziyang, Cody
+* Tues 13 Sept 3:00 - **Dakota Salyer** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 * Thur 15 Sept 1:00 - **Xiaolong Lu** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
@@ -17,7 +17,7 @@
 ***
 
 * Mon 26 Sept 3:00  - ** ** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
-* Tues 27 Sept 3:00 - ** ** - Samuel, Ziyang, Cody
+* Tues 27 Sept 3:00 - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 * Thur 29 Sept 1:00  - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
@@ -29,7 +29,7 @@
 ***
 
 * Mon 10 Oct 3:00 - ** ** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
-* Tues 11 Oct 3:00 - ** ** - Samuel, Ziyang, Cody
+* Tues 11 Oct 3:00 - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 * Thur 13 Oct 1:00  - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
@@ -41,7 +41,7 @@
 ***
 
 * Mon 24 Oct 3:00 - ** ** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
-* Tues 25 Oct 3:00 - ** ** - Samuel, Ziyang, Cody
+* Tues 25 Oct 3:00 - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 * Thur 27 Oct 1:00 - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
@@ -53,7 +53,7 @@
 ***
 
 * Mon 7 Nov 3:00 - ** ** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
-* Tues 8 Nov 3:00 - ** ** - Samuel, Ziyang, Cody
+* Tues 8 Nov 3:00 - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 * Thur 10 Nov 1:00 - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
@@ -65,7 +65,7 @@
 ***
 
 * Mon 21 Nov 3:00 - ** ** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
-* Tues 22 Nov 3:00 - ** ** - Samuel, Ziyang, Cody
+* Tues 22 Nov 3:00 - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 * Thur 24 Thanksgiving
 
 ***
