@@ -77,4 +77,4 @@
 ***
 
 * Mon 5 Dec 3:00  - ** ** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
-* Tues 6 Dec 3:00  - ** ** - Samuel, Ziyang, Cody
+* Tues 6 Dec 3:00  - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
