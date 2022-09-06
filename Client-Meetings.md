@@ -11,7 +11,7 @@
 ***
 
 * Mon 19 Sept 3:00 - ** ** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
-* Tues 20 Sept 3:00 - ** ** - Anika, Andrew, Zisu
+* Tues 20 Sept 3:00 - ** ** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 22 Sept 3:00 - ** ** - Sophia, Peter, Stone; https://arizona.zoom.us/j/89027628257
 
 ***
@@ -23,7 +23,7 @@
 ***
 
 * Mon 3 Oct 3:00 - ** ** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
-* Tues 4 Oct 3:00 - ** ** - Anika, Andrew, Zisu
+* Tues 4 Oct 3:00 - ** ** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 6 Oct 3:00 - ** ** - Sophia, Peter, Stone; https://arizona.zoom.us/j/89027628257
 
 ***
@@ -35,7 +35,7 @@
 ***
 
 * Mon 17 Oct 3:00 - ** ** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
-* Tues 18 Oct 3:00 - ** ** - Anika, Andrew, Zisu
+* Tues 18 Oct 3:00 - ** ** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 20 Oct 3:00 - ** ** - - Sophia, Peter, Stone; https://arizona.zoom.us/j/89027628257
 
 ***
@@ -47,7 +47,7 @@
 ***
 
 * Mon 31 Oct 3:00 - ** ** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
-* Tues 1 Nov 3:00 - ** ** - Anika, Andrew, Zisu
+* Tues 1 Nov 3:00 - ** ** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 3 Nov 3:00 - ** ** - - Sophia, Peter, Stone; https://arizona.zoom.us/j/89027628257
 
 ***
@@ -59,7 +59,7 @@
 ***
 
 * Mon 14 Nov 3:00 - ** ** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
-* Tues 15 Nov 3:00 - ** ** - Anika, Andrew, Zisu
+* Tues 15 Nov 3:00 - ** ** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 17 Nov 3:00 - ** ** - - Sophia, Peter, Stone; https://arizona.zoom.us/j/89027628257
 
 ***
@@ -71,7 +71,7 @@
 ***
 
 * Mon 28 Nov 3:00 - ** ** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
-* Tues 29 Nov 3:00 - ** ** - Anika, Andrew, Zisu
+* Tues 29 Nov 3:00 - ** ** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 1 Dec 1:00 - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/82094561147
 
 ***
