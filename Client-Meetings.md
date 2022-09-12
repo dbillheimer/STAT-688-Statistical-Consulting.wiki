@@ -1,5 +1,5 @@
 
-# Consulting Meetings
+# Consulting Meetings * Passcode for all meetings is: **688**
 * Thur 8 Sept 3:00 - **Rhea DeCoteau** - Sophia, Peter, Stone; https://arizona.zoom.us/j/89027628257
 
 ***
