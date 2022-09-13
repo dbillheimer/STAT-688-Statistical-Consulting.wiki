@@ -9,7 +9,7 @@
 ***
 
 * Mon 12 Sept 3:00 - **Dinah Davison** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
-* Tues 13 Sept 3:00 - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
+* Tues 13 Sept 3:00 - **Teejay Brown** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 * Thur 15 Sept 1:00 - **Xiaolong Lu** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
