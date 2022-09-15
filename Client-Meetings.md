@@ -4,17 +4,17 @@
 **Important!** Zoom passcode for all meetings is: **688**
 ***
 
-* Thur 8 Sept 3:00 - **Rhea DeCoteau** - Sophia, Peter, Stone; https://arizona.zoom.us/j/89027628257
+* Thur 8 Sept 3:00 - **Rhea DeCoteau** - Sophia, Peter, Stone
 
 ***
 
-* Mon 12 Sept 3:00 - **Dinah Davison** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
-* Tues 13 Sept 3:00 - **Teejay Brown** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
+* Mon 12 Sept 3:00 - **Dinah Davison** - Mark, Lisha, Joseph
+* Tues 13 Sept 3:00 - **Teejay Brown** - Samuel, Ziyang, Cody
 * Thur 15 Sept 1:00 - **Xiaolong Lu** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
 
-* Mon 19 Sept 3:00 - *Savannah Boyd* - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
+* Mon 19 Sept 3:00 - **Savannah Boyd** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
 * Tues 20 Sept 3:00 - **Kristen Renner** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 22 Sept 3:00 - **Amy Autret** - Sophia, Peter, Stone; https://arizona.zoom.us/j/89027628257
 
