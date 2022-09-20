@@ -15,7 +15,7 @@
 ***
 
 * Mon 19 Sept 3:00 - **Savannah Boyd** - Paul, Jose, Rongrong
-* Tues 20 Sept 3:00 - **Kristen Renner** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
+* Tues 20 Sept 3:00 - **Kristen Renner** - Anika, Andrew, Zisu
 * Thur 22 Sept 3:00 - **Amy Autret** - Sophia, Peter, Stone; https://arizona.zoom.us/j/89027628257
 
 ***
