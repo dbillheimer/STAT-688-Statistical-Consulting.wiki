@@ -4,7 +4,7 @@
 **Important!** Zoom passcode for all meetings is: **688**
 ***
 
-* Thur 8 Sept 3:00 - **Rhea DeCoteau** - Sophia, Peter, Stone
+* Thur 8 Sept 3:00 - **Rhea DeCoteau** - Sophia, Peter, Stone **Completed**
 
 ***
 
