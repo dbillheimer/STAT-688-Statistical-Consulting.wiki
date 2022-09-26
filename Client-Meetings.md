@@ -20,14 +20,14 @@
 
 ***
 
-* Mon 26 Sept 3:00  - *Marcus Fimbrez* - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
+* Mon 26 Sept 3:00  - Client postponed
 * Tues 27 Sept 3:00 - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 * Thur 29 Sept 1:00  - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
 
 * Mon 3 Oct 3:00 - **Stefan Popp** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
-* Tues 4 Oct 3:00 - ** ** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
+* Tues 4 Oct 3:00 - **Marcus Fimbrez** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 6 Oct 3:00 - ** ** - Sophia, Peter, Stone; https://arizona.zoom.us/j/86706281504
 
 ***
