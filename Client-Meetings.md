@@ -28,7 +28,7 @@
 
 * Mon 3 Oct 3:00 - **Stefan Popp** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
 * Tues 4 Oct 3:00 - **Marcus Fimbrez** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
-* Thur 6 Oct 3:00 - ** ** - Sophia, Peter, Stone; https://arizona.zoom.us/j/86706281504
+* Thur 6 Oct 3:00 - *Sarah Britton* - Sophia, Peter, Stone; https://arizona.zoom.us/j/86706281504
 
 ***
 
