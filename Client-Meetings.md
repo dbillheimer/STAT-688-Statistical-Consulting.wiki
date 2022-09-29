@@ -20,9 +20,9 @@
 
 ***
 
-* Mon 26 Sept 3:00  - Client postponed
-* Tues 27 Sept 3:00 - No client
-* Thur 29 Sept 1:00  - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
+* Mon 26 Sept 3:00  - Mark, Lisha, Joseph; Client postponed
+* Tues 27 Sept 3:00 - Samuel, Ziyang, Cody; No client
+* Thur 29 Sept 1:00  - Joel, Zihan, Guangrui; No client
 
 ***
 
