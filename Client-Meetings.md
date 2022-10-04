@@ -20,7 +20,7 @@
 
 ***
 
-* Mon 26 Sept 3:00  - Mark, Lisha, Joseph; Client postponed
+* Mon 26 Sept 3:00  - Mark, Lisha, Joseph; No client
 * Tues 27 Sept 3:00 - Samuel, Ziyang, Cody; No client
 * Thur 29 Sept 1:00  - Joel, Zihan, Guangrui; No client
 
