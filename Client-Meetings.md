@@ -15,7 +15,7 @@
 ***
 
 * Mon 19 Sept 3:00 - **Savannah Boyd** - Paul, Jose, Rongrong
-* Tues 20 Sept 3:00 - **Kristen Renner** - Anika, Andrew, Zisu
+* Tues 20 Sept 3:00 - **Kristen Renner** - Anika, Andrew, Zisu **Completed**
 * Thur 22 Sept 3:00 - **Amy Autret** - Sophia, Peter, Stone
 
 ***
