@@ -9,7 +9,7 @@
 ***
 
 * Mon 12 Sept 3:00 - **Dinah Davison** - Mark, Lisha, Joseph
-* Tues 13 Sept 3:00 - **Teejay Brown** - Samuel, Ziyang, Cody
+* Tues 13 Sept 3:00 - **Teejay Brown** - Samuel, Ziyang, Cody - **Completed**
 * Thur 15 Sept 1:00 - **Xiaolong Lu** - Joel, Zihan, Guangrui
 
 ***
