@@ -26,13 +26,13 @@
 
 ***
 
-* Mon 3 Oct 3:00 - **Stefan Popp** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
-* Tues 4 Oct 3:00 - **Marcus Fimbrez** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
-* Thur 6 Oct 3:00 - **Sarah Britton** - Sophia, Peter, Stone; https://arizona.zoom.us/j/86706281504
+* Mon 3 Oct 3:00 - **Stefan Popp** - Paul, Jose, Rongrong
+* Tues 4 Oct 3:00 - **Marcus Fimbrez** - Anika, Andrew, Zisu
+* Thur 6 Oct 3:00 - **Sarah Britton** - Sophia, Peter, Stone
 
 ***
 
-* Mon 10 Oct 3:00 - ** ** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
+* Mon 10 Oct 3:00 - ** ** - Mark, Lisha, Joseph; No client
 * Tues 11 Oct 3:00 - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 * Thur 13 Oct 1:00  - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
