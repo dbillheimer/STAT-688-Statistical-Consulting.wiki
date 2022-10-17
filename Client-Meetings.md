@@ -33,12 +33,12 @@
 ***
 
 * Mon 10 Oct 3:00 - ** ** - Mark, Lisha, Joseph; No client
-* Tues 11 Oct 3:00 - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
-* Thur 13 Oct 1:00  - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
+* Tues 11 Oct 3:00 - ** ** - Samuel, Ziyang, Cody; No client
+* Thur 13 Oct 1:00  - ** ** - Joel, Zihan, Guangrui; No client
 
 ***
 
-* Mon 17 Oct 3:00 - ** ** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
+* Mon 17 Oct 3:00 - ** ** - Paul, Jose, Rongrong; no client
 * Tues 18 Oct 3:00 - ** ** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 20 Oct 3:00 - ** ** - - Sophia, Peter, Stone; https://arizona.zoom.us/j/86706281504
 
