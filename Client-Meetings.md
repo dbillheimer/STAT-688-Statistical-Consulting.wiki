@@ -27,7 +27,7 @@
 ***
 
 * Mon 3 Oct 3:00 - **Stefan Popp** - Paul, Jose, Rongrong
-* Tues 4 Oct 3:00 - **Marcus Fimbrez** - Anika, Andrew, Zisu
+* Tues 4 Oct 3:00 - **Marcus Fimbrez** - Anika, Andrew, Zisu - **Completed**
 * Thur 6 Oct 3:00 - **Sarah Britton** - Sophia, Peter, Stone
 
 ***
