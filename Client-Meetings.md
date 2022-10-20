@@ -40,7 +40,7 @@
 
 * Mon 17 Oct 3:00 - ** ** - Paul, Jose, Rongrong; no client
 * Tues 18 Oct 3:00 - ** ** - Anika, Andrew, Zisu; no client
-* Thur 20 Oct 3:00 - ** ** - - Sophia, Peter, Stone; https://arizona.zoom.us/j/86706281504
+* Thur 20 Oct 3:00 - ** ** - - Sophia, Peter, Stone; no client
 
 ***
 
@@ -50,7 +50,7 @@
 
 ***
 
-* Mon 31 Oct 3:00 - ** ** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
+* Mon 31 Oct 3:00 - ** ** - Paul, Jose, Rongrong; **Erika Austhof**
 * Tues 1 Nov 3:00 - ** ** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 3 Nov 3:00 - ** ** - - Sophia, Peter, Stone; https://arizona.zoom.us/j/86706281504
 
