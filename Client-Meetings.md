@@ -46,7 +46,7 @@
 
 * Mon 24 Oct 3:00 - **Bonnie LaFleur** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
 * Tues 25 Oct 3:00 - **Babasola Okusanya** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
-* Thur 27 Oct 1:00 - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
+* Thur 27 Oct 1:00 - **Xue Pan** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
 
