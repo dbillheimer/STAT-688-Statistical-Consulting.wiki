@@ -58,7 +58,7 @@
 
 * Mon 7 Nov 3:00 - ** ** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
 * Tues 8 Nov 3:00 - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
-* Thur 10 Nov 1:00 - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
+* Thur 10 Nov 1:00 - *Lisa Woodson* - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
 
