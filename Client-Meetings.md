@@ -46,12 +46,11 @@
 
 * Mon 24 Oct 3:00 - **Bonnie LaFleur** - Mark, Lisha, Joseph
 * Tues 25 Oct 3:00 - **Babasola Okusanya** - Samuel, Ziyang, Cody
-* Thur 27 Oct 1:00 - **Xue Pan** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
-
+* Thur 27 Oct 1:00 - **Xue Pan** - Joel, Zihan, Guangrui
 ***
 
-* Mon 31 Oct 3:00 - **Erika Austhof** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
-* Tues 1 Nov 3:00 - *Laura Dickenson* - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
+* Mon 31 Oct 3:00 - **Erika Austhof** - Paul, Jose, Rongrong
+* Tues 1 Nov 3:00 - **Laura Dickenson** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 3 Nov 3:00 - **Sona Shahbazian** - Sophia, Peter, Stone; https://arizona.zoom.us/j/86706281504
 
 ***
