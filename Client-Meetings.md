@@ -55,7 +55,7 @@
 
 ***
 
-* Mon 7 Nov 3:00 - *Brian Gill* - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
+* Mon 7 Nov 3:00 - **Brian Gill** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
 * Tues 8 Nov 3:00 - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 * Thur 10 Nov 1:00 - **Lisa Woodson** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
