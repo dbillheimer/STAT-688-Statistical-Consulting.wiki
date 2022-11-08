@@ -44,7 +44,7 @@
 
 ***
 
-* Mon 24 Oct 3:00 - **Bonnie LaFleur** - Mark, Lisha, Joseph
+* Mon 24 Oct 3:00 - **Bonnie LaFleur** - Mark, Lisha, Joseph - **Completed**
 * Tues 25 Oct 3:00 - **Babasola Okusanya** - Samuel, Ziyang, Cody
 * Thur 27 Oct 1:00 - **Xue Pan** - Joel, Zihan, Guangrui
 ***
