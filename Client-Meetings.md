@@ -51,12 +51,12 @@
 
 * Mon 31 Oct 3:00 - **Erika Austhof** - Paul, Jose, Rongrong
 * Tues 1 Nov 3:00 - **Laura Dickenson** - Anika, Andrew, Zisu
-* Thur 3 Nov 3:00 - **Sona Shahbazian** - Sophia, Peter, Stone; https://arizona.zoom.us/j/86706281504
+* Thur 3 Nov 3:00 - **Sona Shahbazian** - Sophia, Peter, Stone
 
 ***
 
-* Mon 7 Nov 3:00 - **Brian Gill** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
-* Tues 8 Nov 3:00 - **David Tafoya** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
+* Mon 7 Nov 3:00 - **Brian Gill** - Mark, Lisha, Joseph
+* Tues 8 Nov 3:00 - **David Tafoya** - Samuel, Ziyang, Cody
 * Thur 10 Nov 1:00 - **Lisa Woodson** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/85903452785
 
 ***
