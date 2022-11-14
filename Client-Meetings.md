@@ -67,7 +67,7 @@
 ***
 
 * Mon 21 Nov 3:00 - ** ** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
-* Tues 22 Nov 3:00 - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
+* Tues 22 Nov 3:00 - *Sarah Eaton* - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 * Thur 24 Thanksgiving
 
 ***
