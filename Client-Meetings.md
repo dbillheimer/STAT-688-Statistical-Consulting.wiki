@@ -60,7 +60,7 @@
 * Thur 10 Nov 1:00 - **Lisa Woodson** - Joel, Zihan, Guangrui
 ***
 
-* Mon 14 Nov 3:00 - *Victoria Cooper* - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
+* Mon 14 Nov 3:00 - **Victoria Cooper** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
 * Tues 15 Nov 3:00 - **Elise Erickson** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
 * Thur 17 Nov 3:00 - ** ** - - Sophia, Peter, Stone; https://arizona.zoom.us/j/86706281504
 
