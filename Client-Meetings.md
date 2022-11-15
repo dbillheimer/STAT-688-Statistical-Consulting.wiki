@@ -66,7 +66,7 @@
 
 ***
 
-* Mon 21 Nov 3:00 - ** ** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
+* Mon 21 Nov 3:00 - *Amar Vedamurthy* - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
 * Tues 22 Nov 3:00 - *Sarah Eaton* - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 * Thur 24 Thanksgiving
 
@@ -74,7 +74,7 @@
 
 * Mon 28 Nov 3:00 - ** ** - Paul, Jose, Rongrong; https://arizona.zoom.us/j/86577999592
 * Tues 29 Nov 3:00 - ** ** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
-* Thur 1 Dec 1:00 - ** ** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/82094561147
+* Thur 1 Dec 1:00 - *Lucas Belury* - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/82094561147
 
 ***
 
