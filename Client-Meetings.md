@@ -51,7 +51,7 @@
 
 * Mon 31 Oct 3:00 - **Erika Austhof** - Paul, Jose, Rongrong
 * Tues 1 Nov 3:00 - **Laura Dickenson** - Anika, Andrew, Zisu
-* Thur 3 Nov 3:00 - **Sona Shahbazian** - Sophia, Peter, Stone
+* Thur 3 Nov 3:00 - **Sona Shahbazian** - Sophia, Peter, Stone - **Completed**
 
 ***
 
