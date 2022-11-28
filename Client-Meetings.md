@@ -56,7 +56,7 @@
 ***
 
 * Mon 7 Nov 3:00 - **Brian Gill** - Mark, Lisha, Joseph
-* Tues 8 Nov 3:00 - **David Tafoya** - Samuel, Ziyang, Cody
+* Tues 8 Nov 3:00 - **David Tafoya** - Samuel, Ziyang, Cody - **Completed**
 * Thur 10 Nov 1:00 - **Lisa Woodson** - Joel, Zihan, Guangrui
 ***
 
