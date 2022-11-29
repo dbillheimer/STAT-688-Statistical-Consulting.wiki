@@ -74,7 +74,7 @@
 
 * Mon 28 Nov 3:00 - **Amar Vedamurthy** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/86577999592
 * Tues 29 Nov 3:00 - ** ** - Anika, Andrew, Zisu; https://arizona.zoom.us/j/85054691676
-* Thur 1 Dec 1:00 - *Lucas Belury* - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/82094561147
+* Thur 1 Dec 1:00 - **Lucas Belury** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/82094561147
 
 ***
 
