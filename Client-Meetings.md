@@ -61,7 +61,7 @@
 ***
 
 * Mon 14 Nov 3:00 - **Victoria Cooper** - Paul, Jose, Rongrong
-* Tues 15 Nov 3:00 - **Elise Erickson** - Anika, Andrew, Zisu
+* Tues 15 Nov 3:00 - **Elise Erickson** - Anika, Andrew, Zisu - **Completed**
 * Thur 17 Nov 3:00 - Sophia, Peter, Stone; No client
 
 ***
