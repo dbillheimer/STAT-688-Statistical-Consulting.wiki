@@ -78,7 +78,7 @@
 
 ***
 
-* Mon 5 Dec 3:00  - ** ** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
+* Mon 5 Dec 3:00  - **Pao-Kang Chen** - Mark, Lisha, Joseph; https://support.enphase.com/s/article/How-do-I-transfer-ownership-of-an-Enphase-system
 * Tues 6 Dec 3:00  - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
 
 ***
