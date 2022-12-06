@@ -79,7 +79,6 @@
 ***
 
 * Mon 5 Dec 3:00  - **Pao-Kang Chen** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
-* Tues 6 Dec 3:00  - ** ** - Samuel, Ziyang, Cody; https://arizona.zoom.us/j/84158352454
-
+* Tues 6 Dec 3:00  - Samuel, Ziyang, Cody; no client
 ***
 *Client name in italics indicates project information has not yet been sent to team*
