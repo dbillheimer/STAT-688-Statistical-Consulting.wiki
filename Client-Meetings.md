@@ -74,11 +74,11 @@
 
 * Mon 28 Nov 3:00 - **Amar Vedamurthy** - Mark, Lisha, Joseph
 * Tues 29 Nov 3:00 - Anika, Andrew, Zisu; No client
-* Thur 1 Dec 1:00 - **Lucas Belury** - Joel, Zihan, Guangrui; https://arizona.zoom.us/j/82094561147
+* Thur 1 Dec 1:00 - **Lucas Belury** - Joel, Zihan, Guangrui
 
 ***
 
-* Mon 5 Dec 3:00  - **Pao-Kang Chen** - Mark, Lisha, Joseph; https://arizona.zoom.us/j/87857425223
+* Mon 5 Dec 3:00  - **Pao-Kang Chen** - Mark, Lisha, Joseph
 * Tues 6 Dec 3:00  - Samuel, Ziyang, Cody; no client
 ***
 *Client name in italics indicates project information has not yet been sent to team*
