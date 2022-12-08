@@ -67,7 +67,7 @@
 ***
 
 * Mon 21 Nov 3:00 - Mark, Lisha, Joseph; no client
-* Tues 22 Nov 3:00 - **Sarah Eaton** - Samuel, Ziyang, Cody
+* Tues 22 Nov 3:00 - **Sarah Eaton** - Samuel, Ziyang, Cody **Completed**
 * Thur 24 Thanksgiving
 
 ***
