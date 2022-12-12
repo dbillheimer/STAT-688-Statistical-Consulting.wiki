@@ -60,7 +60,8 @@
 * Thur 10 Nov 1:00 - **Lisa Woodson** - Joel, Zihan, Guangrui
 ***
 
-* Mon 14 Nov 3:00 - **Victoria Cooper** - Paul, Jose, Rongrong
+* Mon 14 Nov 3:00 - **Victoria Cooper** - Paul, Jose, Rongrong - **Completed**
+
 * Tues 15 Nov 3:00 - **Elise Erickson** - Anika, Andrew, Zisu - **Completed**
 * Thur 17 Nov 3:00 - Sophia, Peter, Stone; No client
 
