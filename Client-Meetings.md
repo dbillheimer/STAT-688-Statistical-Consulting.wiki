@@ -49,7 +49,7 @@
 * Thur 27 Oct 1:00 - **Xue Pan** - Joel, Zihan, Guangrui - **Completed**
 ***
 
-* Mon 31 Oct 3:00 - **Erika Austhof** - Paul, Jose, Rongrong
+* Mon 31 Oct 3:00 - **Erika Austhof** - Paul, Jose, Rongrong - **Completed**
 * Tues 1 Nov 3:00 - **Laura Dickenson** - Anika, Andrew, Zisu - **Completed**
 * Thur 3 Nov 3:00 - **Sona Shahbazian** - Sophia, Peter, Stone - **Completed**
 
