@@ -74,7 +74,7 @@
 
 * Mon 28 Nov 3:00 - **Amar Vedamurthy** - Mark, Lisha, Joseph
 * Tues 29 Nov 3:00 - Anika, Andrew, Zisu; No client
-* Thur 1 Dec 1:00 - **Lucas Belury** - Joel, Zihan, Guangrui
+* Thur 1 Dec 1:00 - **Lucas Belury** - Joel, Zihan, Guangrui - **Completed**
 
 ***
 
