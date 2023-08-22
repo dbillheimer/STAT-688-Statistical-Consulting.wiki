@@ -7,22 +7,32 @@
 * 
 
 ### Team Omega
-
+* 
+* 
+* 
 
 ***
 
 ## Tuesday 3:00-4:00
 ### Team Alpha
 * 
+* 
+* 
 
 ### Team Omega
 * 
+*
+*
 
 ***
 
 ## Thursday 1:00-2:00 
 ### Team Alpha 
 * 
+* 
+* 
 
 ### Team Omega 
+* 
+* 
 * 
