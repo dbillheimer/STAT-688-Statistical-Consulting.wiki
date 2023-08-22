@@ -4,81 +4,81 @@
 **Important!** Zoom passcode for all meetings is: **688**
 ***
 
-* Thur 8 Sept 3:00 - **Rhea DeCoteau** - Sophia, Peter, Stone - **Completed**
+* Thur 7 Sept 1:00 - **  ** - Team alpha
 
 ***
 
-* Mon 12 Sept 3:00 - **Dinah Davison** - Mark, Lisha, Joseph - **Completed**
-* Tues 13 Sept 3:00 - **Teejay Brown** - Samuel, Ziyang, Cody - **Completed**
-* Thur 15 Sept 1:00 - **Xiaolong Lu** - Joel, Zihan, Guangrui - **Completed**
+* Mon 11 Sept 3:00 - **  ** - Team omega
+* Tues 12 Sept 3:00 - **  ** - Team alpha
+* Thur 14 Sept 1:00 - **  ** - Team omega
 
 ***
 
-* Mon 19 Sept 3:00 - **Savannah Boyd** - Paul, Jose, Rongrong - **Completed**
-* Tues 20 Sept 3:00 - **Kristen Renner** - Anika, Andrew, Zisu - **Completed**
-* Thur 22 Sept 3:00 - **Amy Autret** - Sophia, Peter, Stone - **Completed**
+* Mon 18 Sept 3:00 - **  ** - Team omega
+* Tues 19 Sept 3:00 - **  ** - Team omega
+* Thur 21 Sept 1:00 - **  ** - Team alpha
 
 ***
 
-* Mon 26 Sept 3:00  - Mark, Lisha, Joseph; No client
-* Tues 27 Sept 3:00 - Samuel, Ziyang, Cody; No client
-* Thur 29 Sept 1:00  - Joel, Zihan, Guangrui; No client
+* Mon 25 Sept 3:00 - **  ** - Team alpha
+* Tues 26 Sept 3:00 - **  ** - Team alpha
+* Thur 28 Sept 1:00 - **  ** - Team omega
 
 ***
 
-* Mon 3 Oct 3:00 - **Stefan Popp** - Paul, Jose, Rongrong - **Completed**
-* Tues 4 Oct 3:00 - **Marcus Fimbrez** - Anika, Andrew, Zisu - **Completed**
-* Thur 6 Oct 3:00 - **Sarah Britton** - Sophia, Peter, Stone - **Completed**
+* Mon 2 Oct 3:00 - - **  ** - Team omega
+* Tues 3 Oct 3:00 - - **  ** - Team omega
+* Thur 5 Oct 3:00 -
+***
+
+* Mon 9 Oct 3:00 
+* Tues 10 Oct 3:00 
+* Thur 12 Oct 1:00  
 
 ***
 
-* Mon 10 Oct 3:00 - Mark, Lisha, Joseph; No client
-* Tues 11 Oct 3:00 - Samuel, Ziyang, Cody; No client
-* Thur 13 Oct 1:00  - Joel, Zihan, Guangrui; No client
+* Mon 16 Oct 3:00  
+* Tues 17 Oct 3:00 
+* Thur 19 Oct 3:00
 
 ***
 
-* Mon 17 Oct 3:00 -  Paul, Jose, Rongrong; no client
-* Tues 18 Oct 3:00 -  Anika, Andrew, Zisu; no client
-* Thur 20 Oct 3:00 -  Sophia, Peter, Stone; no client
+* Mon 23 Oct 3:00 
+* Tues 24 Oct 3:00 
+* Thur 26 Oct 1:00 
+***
+
+* Mon 30 Oct 3:00 
+* Tues 31 Oct 3:00 
+* Thur 2 Nov 3:00 
 
 ***
 
-* Mon 24 Oct 3:00 - **Bonnie LaFleur** - Mark, Lisha, Joseph - **Completed**
-* Tues 25 Oct 3:00 - **Babasola Okusanya** - Samuel, Ziyang, Cody - **Completed**
-* Thur 27 Oct 1:00 - **Xue Pan** - Joel, Zihan, Guangrui - **Completed**
+* Mon 6 Nov 3:00 
+* Tues 7 Nov 3:00 
+* Thur 9 Nov 1:00 
 ***
 
-* Mon 31 Oct 3:00 - **Erika Austhof** - Paul, Jose, Rongrong - **Completed**
-* Tues 1 Nov 3:00 - **Laura Dickenson** - Anika, Andrew, Zisu - **Completed**
-* Thur 3 Nov 3:00 - **Sona Shahbazian** - Sophia, Peter, Stone - **Completed**
-
-***
-
-* Mon 7 Nov 3:00 - **Brian Gill** - Mark, Lisha, Joseph
-* Tues 8 Nov 3:00 - **David Tafoya** - Samuel, Ziyang, Cody - **Completed**
-* Thur 10 Nov 1:00 - **Lisa Woodson** - Joel, Zihan, Guangrui - **Completed**
-***
-
-* Mon 14 Nov 3:00 - **Victoria Cooper** - Paul, Jose, Rongrong - **Completed**
-* Tues 15 Nov 3:00 - **Elise Erickson** - Anika, Andrew, Zisu - **Completed**
-* Thur 17 Nov 3:00 - Sophia, Peter, Stone; No client
+* Mon 13 Nov 3:00 
+* Tues 14 Nov 3:00
+* Thur 16 Nov 3:00 
 
 ***
 
-* Mon 21 Nov 3:00 - Mark, Lisha, Joseph; no client
-* Tues 22 Nov 3:00 - **Sarah Eaton** - Samuel, Ziyang, Cody - **Completed**
-* Thur 24 Thanksgiving
+* Mon 20 Nov 3:00 
+* Tues 21 Nov 3:00 
+* Thur 23 Thanksgiving
 
 ***
 
-* Mon 28 Nov 3:00 - **Amar Vedamurthy** - Mark, Lisha, Joseph
-* Tues 29 Nov 3:00 - Anika, Andrew, Zisu; No client
-* Thur 1 Dec 1:00 - **Lucas Belury** - Joel, Zihan, Guangrui - **Completed**
+* Mon 27 Nov 3:00 
+* Tues 28 Nov 3:00 
+* Thur 30 Nov 1:00 
 
 ***
 
-* Mon 5 Dec 3:00  - **Pao-Kang Chen** - Mark, Lisha, Joseph
-* Tues 6 Dec 3:00  - Samuel, Ziyang, Cody; no client
+* Mon 4 Dec 3:00  
+* Tues 5 Dec 3:00  
+
 ***
 *Client name in italics indicates project information has not yet been sent to team*
