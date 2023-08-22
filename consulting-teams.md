@@ -20,9 +20,9 @@
 
 ***
 
-## Thursday 1:00-2:00 / 3:00-4:00
-### Team Alpha (3:00-4:00)
+## Thursday 1:00-2:00 
+### Team Alpha 
 * 
 
-### Team Omega (1:00-2:00)
+### Team Omega 
 * 
