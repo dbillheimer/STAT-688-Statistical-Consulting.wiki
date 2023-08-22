@@ -11,8 +11,6 @@
 * 
 * 
 
-
-
 ## Tuesday 3:00-4:00
 ### Team Alpha
 * 
@@ -23,8 +21,6 @@
 * 
 *
 *
-
-***
 
 ## Thursday 1:00-2:00 
 ### Team Alpha 
