@@ -13,14 +13,14 @@
 
 ## Tuesday 3:00-4:00
 ### Team Alpha
-* 
-* 
-* 
+* Elliot Kennedy (elliotkennedy@arizona.edu)
+* Kiana Thatcher (thatcherk@arizona.edu)
+* Daniel Bish (danielbish@arizona.edu)
 
 ### Team Omega
-* 
-*
-*
+* Jeff Mei (jmei@arizona.edu)
+* Carson Barningham (carsonbarningham@arizona.edu)
+* Maheedhar Koli (kolli@arizona.edu)
 
 ## Thursday 1:00-2:00 
 ### Team Alpha 
