@@ -24,11 +24,11 @@
 
 ## Thursday 1:00-2:00 
 ### Team Alpha 
-* 
-* 
-* 
+* Shrey Arora (shreyarora@arizona.edu)
+* Kamal Singh (kamaljeetsingh@arizona.edu)
+* Sasha Berliner (aiberliner@arizona.edu)
 
 ### Team Omega 
-* 
-* 
-* 
+* Taryn Laird (tarynl@arizona.edu)
+* Katie Herder (keherder@arizona.edu)
+* Yalcin Udun (yudun@arizona.edu)
