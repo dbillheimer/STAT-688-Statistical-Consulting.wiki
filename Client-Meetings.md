@@ -9,7 +9,7 @@
 
 * Mon 11 Sept 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo
 * Tues 12 Sept 3:00, BSRL 153 - *Walter Betancourt* - Elliot, Kiana, Daniel
-* Thur 14 Sept 3:00, BSRL 100 - **  ** - Taryn, Katie, Yalcin
+* Thur 14 Sept 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
 
 ***
 
@@ -20,7 +20,7 @@
 
 * Mon 25 Sept 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo
 * Tues 26 Sept 3:00, BSRL 153 - **  ** - Elliot, Kiana, Daniel
-* Thur 28 Sept 3:00, BSRL 100 - **  ** - Taryn, Katie, Yalcin
+* Thur 28 Sept 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
 
 ***
 
@@ -32,7 +32,7 @@
 
 * Mon 9 Oct 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo
 * Tues 10 Oct 3:00, BSRL 153 - **  ** - Elliot, Kiana, Daniel 
-* Thur 12 Oct 3:00, BSRL 100 - **  ** - Taryn, Katie, Yalcin
+* Thur 12 Oct 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
  
 
 ***
@@ -45,7 +45,7 @@
 
 * Mon 23 Oct 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo
 * Tues 24 Oct 3:00, BSRL 153 - **  ** - Elliot, Kiana, Daniel 
-* Thur 26 Oct 3:00, BSRL 100 - **  ** - Taryn, Katie, Yalcin
+* Thur 26 Oct 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
  
 ***
 
@@ -57,7 +57,7 @@
 
 * Mon 6 Nov 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo
 * Tues 7 Nov 3:00, BSRL 153 - **  ** - Elliot, Kiana, Daniel 
-* Thur 9 Nov 3:00, BSRL 100 - **  ** - Taryn, Katie, Yalcin
+* Thur 9 Nov 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
  
 ***
 
@@ -75,7 +75,7 @@
 
 * Mon 27 Nov 4:00, BSRL 153 - **  ** - Morteza, Zelin, Sean 
 * Tues 28 Nov 3:00, BSRL 153 - **  ** - Jeff, Carson, Maheedha 
-* Thur 30 Nov 3:00, BSRL 100 - **  ** - Taryn, Katie, Yalcin
+* Thur 30 Nov 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
 
 ***
 
