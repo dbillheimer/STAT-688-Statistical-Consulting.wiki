@@ -8,7 +8,7 @@
 ***
 
 * Mon 11 Sept 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo
-* Tues 12 Sept 3:00, BSRL 153 - **Walter Betancourt** - Elliot, Kiana, Daniel
+* Tues 12 Sept 3:00, BSRL 153 - *Walter Betancourt* - Elliot, Kiana, Daniel
 * Thur 14 Sept 3:00, BSRL 100 - **  ** - Taryn, Katie, Yalcin
 
 ***
