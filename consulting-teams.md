@@ -31,4 +31,6 @@
 ### Team Omega 
 * Taryn Laird (tarynl@arizona.edu)
 * Katie Herder (keherder@arizona.edu)
-* Yalcin Udun (yudun@arizona.edu)
+* Xuan Xie (xuanxie2@arizona.edu)
+
+
