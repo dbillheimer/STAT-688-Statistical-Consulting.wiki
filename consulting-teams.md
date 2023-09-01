@@ -1,6 +1,6 @@
 # Consulting Teams
 
-## Monday 4:00-5:00
+## Monday 4:00-5:00, BSRL 153
 ### Team Alpha
 * Nathan Cunicelli (ncunicelli@arizona.edu)
 * Mohammed Ahmadi (ahmadi@arizona.edu)
@@ -11,7 +11,7 @@
 * Zelin Wang (zelinwang6@arizona.edu)
 * Sean Doyle (seanmdoyle@arizona.edu)
 
-## Tuesday 3:00-4:00
+## Tuesday 3:00-4:00, BSRL 153
 ### Team Alpha
 * Elliot Kennedy (elliotkennedy@arizona.edu)
 * Kiana Thatcher (thatcherk@arizona.edu)
@@ -22,7 +22,7 @@
 * Carson Barningham (carsonbarningham@arizona.edu)
 * Maheedhar Koli (kolli@arizona.edu)
 
-## Thursday 3:00-4:00 
+## Thursday 3:00-4:00, BSRL 100 
 ### Team Alpha 
 * Shrey Arora (shreyarora@arizona.edu)
 * Kamal Singh (kamaljeetsingh@arizona.edu)
