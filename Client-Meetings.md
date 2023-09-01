@@ -3,17 +3,17 @@
 
 ***
 
-* Thur 7 Sept 3:00, BSRL 100 - **  ** - Shrey, Kamal, Sasha
+* Thur 7 Sept 3:00, BSRL 100 - *Mourad Abdennebi* - Shrey, Kamal, Sasha
 
 ***
 
-* Mon 11 Sept 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo
-* Tues 12 Sept 3:00, BSRL 153 - *Walter Betancourt* - Elliot, Kiana, Daniel
+* Mon 11 Sept 4:00, BSRL 153 - *Erica Goto* - Nathan, Mohammed, Chenbo
+* Tues 12 Sept 3:00, BSRL 153 - **Walter Betancourt** - Elliot, Kiana, Daniel
 * Thur 14 Sept 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
 
 ***
 
-* Mon 18 Sept 4:00, BSRL 153 - **  ** - Morteza, Zelin, Sean
+* Mon 18 Sept 4:00, BSRL 153 - *Lori Merrill* - Morteza, Zelin, Sean
 * Tues 19 Sept 3:00, BSRL 153 - **  ** - Jeff, Carson, Maheedhar
 * Thur 21 Sept 3:00, BSRL 100 - **  ** - Shrey, Kamal, Sasha
 ***
