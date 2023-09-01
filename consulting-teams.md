@@ -22,7 +22,7 @@
 * Carson Barningham (carsonbarningham@arizona.edu)
 * Maheedhar Koli (kolli@arizona.edu)
 
-## Thursday 3:00-4:00, BSRL 100 
+## Thursday 3:00-4:00, BSRL 100A 
 ### Team Alpha 
 * Shrey Arora (shreyarora@arizona.edu)
 * Kamal Singh (kamaljeetsingh@arizona.edu)
