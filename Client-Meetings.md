@@ -1,7 +1,6 @@
 
 # Consulting Meetings 
-## Zoom link when needed by client: https://arizona.app.box.com/folder/222774265483
-## Passcode: 688
+* Zoom link when needed by client: https://arizona.app.box.com/folder/222774265483 (Passcode: 688)
 ***
 
 * Thur 7 Sept 3:00, BSRL 100 - *Mourad Abdennebi* - Shrey, Kamal, Sasha
