@@ -9,7 +9,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 * Mon 11 Sept 4:00, Zoom (use link above) - **Erica Goto** - Nathan, Mohammed, Chenbo
 * Tues 12 Sept 3:00, BSRL 153 - **Walter Betancourt** - Elliot, Kiana, Daniel
-* Thur 14 Sept 3:00, BSRL 100 - *Sriram Iyengar* - Taryn, Katie, Xuan
+* Thur 14 Sept 3:00, Zoom (use link above) - *Sriram Iyengar* - Taryn, Katie, Xuan
 
 ***
 
