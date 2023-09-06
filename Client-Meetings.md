@@ -7,7 +7,7 @@ Zoom link when needed by client: https://arizona.app.box.com/folder/222774265483
 
 ***
 
-* Mon 11 Sept 4:00, Zoom (use link above) - *Erica Goto* - Nathan, Mohammed, Chenbo
+* Mon 11 Sept 4:00, Zoom (use link above) - **Erica Goto** - Nathan, Mohammed, Chenbo
 * Tues 12 Sept 3:00, BSRL 153 - **Walter Betancourt** - Elliot, Kiana, Daniel
 * Thur 14 Sept 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
 
