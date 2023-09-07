@@ -18,7 +18,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 * Thur 21 Sept 3:00, BSRL 100 - **  ** - Shrey, Kamal, Sasha
 ***
 
-* Mon 25 Sept 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo
+* Mon 25 Sept 4:00, BSRL 153 - *Allison Newton* - Nathan, Mohammed, Chenbo
 * Tues 26 Sept 3:00, BSRL 153 - **  ** - Elliot, Kiana, Daniel
 * Thur 28 Sept 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
 
