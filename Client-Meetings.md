@@ -14,8 +14,8 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 ***
 
 * Mon 18 Sept 4:00, BSRL 153 - *Lori Merrill* - Morteza, Zelin, Sean
-* Tues 19 Sept 3:00, BSRL 153 - *Wojtek Gornicki* - Jeff, Carson, Maheedhar
-* Thur 21 Sept 3:00, BSRL 100 - **  ** - Shrey, Kamal, Sasha
+* Tues 19 Sept 3:00, BSRL 153 - ** ** - Jeff, Carson, Maheedhar
+* Thur 21 Sept 3:00, BSRL 100 - *Wojtek Gornicki* - Shrey, Kamal, Sasha
 ***
 
 * Mon 25 Sept 4:00, BSRL 153 - *Allison Newton* - Nathan, Mohammed, Chenbo
