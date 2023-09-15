@@ -24,7 +24,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 ***
 
-* Mon 2 Oct 4:00, BSRL 153 - **  ** - Morteza, Zelin, Sean
+* Mon 2 Oct 4:00, BSRL 153 - *Courtney Comrie* - Morteza, Zelin, Sean
 * Tues 3 Oct 3:00, Zoom (use link above)  - *Frederic Zenhausern* - Jeff, Carson, Maheedha
 * Thur 5 Oct 3:00, BSRL 100 - **  **  - Shrey, Kamal, Sasha
 
