@@ -30,7 +30,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 ***
 
-* Mon 9 Oct 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo
+* Mon 9 Oct 4:00, BSRL 153 - *Steve Dudick* - Nathan, Mohammed, Chenbo
 * Tues 10 Oct 3:00, BSRL 153 - **  ** - Elliot, Kiana, Daniel 
 * Thur 12 Oct 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
  
