@@ -7,7 +7,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 ***
 
-* Mon 11 Sept 4:00, Zoom (use link above) - **Erica Goto** - Nathan, Mohammed, Chenbo
+* Mon 11 Sept 4:00, Zoom (use link above) - **Erica Goto** - Nathan, Mohammad, Chenbo
 * Tues 12 Sept 3:00, BSRL 153 - **Walter Betancourt** - Elliot, Kiana, Daniel
 * Thur 14 Sept 3:00, Zoom (use link above) - **Sriram Iyengar** - Taryn, Katie, Xuan
 
@@ -18,7 +18,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 * Thur 21 Sept 3:00, Zoom (use link above) - **Wojtek Gornicki** - Shrey, Kamal, Sasha
 ***
 
-* Mon 25 Sept 4:00, BSRL 153 - **Allison Newton** - Nathan, Mohammed, Chenbo
+* Mon 25 Sept 4:00, BSRL 153 - **Allison Newton** - Nathan, Mohammad, Chenbo
 * Tues 26 Sept 3:00, Zoom (use link above) - **Sadaf Raoufi, Daphne Wilhelm-Demekas & Travis Wheeler** - Elliot, Kiana, Daniel
 * Thur 28 Sept 3:00, BSRL 100 - **Teri Suzuki** - Taryn, Katie, Xuan
 
@@ -30,7 +30,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 ***
 
-* Mon 9 Oct 4:00, BSRL 153 - **Steve Dudick** - Nathan, Mohammed, Chenbo
+* Mon 9 Oct 4:00, BSRL 153 - **Steve Dudick** - Nathan, Mohammad, Chenbo
 * Tues 10 Oct 3:00, Zoom (use link above) - **Mónica Ramírez-Andreotta and Kunal Palawat** - Elliot, Kiana, Daniel 
 * Thur 12 Oct 3:00, BSRL 100 - *Deb Nelson* - Taryn, Katie, Xuan
  
@@ -43,7 +43,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 ***
 
-* Mon 23 Oct 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo
+* Mon 23 Oct 4:00, BSRL 153 - **  ** - Nathan, Mohammad, Chenbo
 * Tues 24 Oct 3:00, Zoom (use link above) - **Vanessa da Silva** - Elliot, Kiana, Daniel 
 * Thur 26 Oct 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
  
@@ -55,7 +55,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 ***
 
-* Mon 6 Nov 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo
+* Mon 6 Nov 4:00, BSRL 153 - **  ** - Nathan, Mohammad, Chenbo
 * Tues 7 Nov 3:00, BSRL 153 - **  ** - Elliot, Kiana, Daniel 
 * Thur 9 Nov 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
  
@@ -67,7 +67,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 ***
 
-* Mon 20 Nov 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo 
+* Mon 20 Nov 4:00, BSRL 153 - **  ** - Nathan, Mohammad, Chenbo 
 * Tues 21 Nov 3:00, BSRL 153 - **  ** - Elliot, Kiana, Daniel 
 * Thur 23 Thanksgiving
 
@@ -79,7 +79,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 ***
 
-* Mon 4 Dec 4:00, BSRL 153 - **  ** - Nathan, Mohammed, Chenbo  
+* Mon 4 Dec 4:00, BSRL 153 - **  ** - Nathan, Mohammad, Chenbo  
 * Tues 5 Dec 3:00, BSRL 153 - **  ** - Elliot, Kiana, Daniel  
 
 ***
