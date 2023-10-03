@@ -39,7 +39,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 * Mon 16 Oct 4:00, BSRL 153 - *Harrison Friedman* - Morteza, Zelin, Sean  
 * Tues 17 Oct 3:00, BSRL 153 - **  ** - Jeff, Carson, Maheedha 
-* Thur 19 Oct 3:00, BSRL 100 - **  **  -Shrey, Kamal, Sasha
+* Thur 19 Oct 3:00, BSRL 100 - *Mariam Hovhannisyan*  -Shrey, Kamal, Sasha
 
 ***
 
