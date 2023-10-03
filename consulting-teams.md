@@ -3,7 +3,7 @@
 ## Monday 4:00-5:00, BSRL 153
 ### Team Alpha
 * Nathan Cunicelli (ncunicelli@arizona.edu)
-* Mohammed Ahmadi (ahmadi@arizona.edu)
+* Mohammad Ahmadi (ahmadi@arizona.edu)
 * Chenbo Sun (csun1@arizona.edu)
 
 ### Team Omega
