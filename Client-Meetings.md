@@ -26,11 +26,11 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 * Mon 2 Oct 4:00, BSRL 153 - **Courtney Comrie** - Morteza, Zelin, Sean
 * Tues 3 Oct 3:00, Zoom (use link above)  - *Frederic Zenhausern* - Jeff, Carson, Maheedha
-* Thur 5 Oct 3:00, BSRL 100 - *Laurel Dieckhaus*  - Shrey, Kamal, Sasha
+* Thur 5 Oct 3:00, BSRL 100 - **Laurel Dieckhaus**  - Shrey, Kamal, Sasha
 
 ***
 
-* Mon 9 Oct 4:00, BSRL 153 - *Steve Dudick* - Nathan, Mohammed, Chenbo
+* Mon 9 Oct 4:00, BSRL 153 - **Steve Dudick** - Nathan, Mohammed, Chenbo
 * Tues 10 Oct 3:00, Zoom (use link above) - **Mónica Ramírez-Andreotta and Kunal Palawat** - Elliot, Kiana, Daniel 
 * Thur 12 Oct 3:00, BSRL 100 - *Deb Nelson* - Taryn, Katie, Xuan
  
