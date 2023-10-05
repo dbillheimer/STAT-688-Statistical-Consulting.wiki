@@ -45,7 +45,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 * Mon 23 Oct 4:00, BSRL 153 - *Marshall Ledford* - Nathan, Mohammad, Chenbo
 * Tues 24 Oct 3:00, Zoom (use link above) - **Vanessa da Silva** - Elliot, Kiana, Daniel 
-* Thur 26 Oct 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
+* Thur 26 Oct 3:00, BSRL 100 - **Jana U'Ren** - Taryn, Katie, Xuan
  
 ***
 
