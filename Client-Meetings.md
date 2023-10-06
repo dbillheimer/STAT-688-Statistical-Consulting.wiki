@@ -3,7 +3,7 @@
 Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode: 688)
 ***
 
-* Thur 7 Sept 3:00, BSRL 100 - **Mourad Abdennebi** - Shrey, Kamal, Sasha
+* Thur 7 Sept 3:00, BSRL 100 - **Mourad Abdennebi** - Shrey, Kamal, Sasha - **Completed**
 
 ***
 
