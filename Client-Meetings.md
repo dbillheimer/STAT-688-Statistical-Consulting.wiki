@@ -32,7 +32,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 * Mon 9 Oct 4:00, BSRL 153 - **Steven Dudick** - Nathan, Mohammad, Chenbo
 * Tues 10 Oct 3:00, Zoom (use link above) - **Mónica Ramírez-Andreotta and Kunal Palawat** - Elliot, Kiana, Daniel 
-* Thur 12 Oct 3:00, BSRL 100 - *Deb Nelson* - Taryn, Katie, Xuan
+* Thur 12 Oct 3:00, BSRL 100 - **Deb Nelson** - Taryn, Katie, Xuan
  
 
 ***
