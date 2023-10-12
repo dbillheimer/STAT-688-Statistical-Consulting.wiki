@@ -57,7 +57,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 * Mon 6 Nov 4:00, BSRL 153/zoom hybrid - *Dana Lapides* - Nathan, Mohammad, Chenbo
 * Tues 7 Nov 3:00, BSRL 153 - **Jack Picton** - Elliot, Kiana, Daniel 
-* Thur 9 Nov 3:00, BSRL 100 - **  ** - Taryn, Katie, Xuan
+* Thur 9 Nov 3:00, BSRL TBD - **Teri Suzuki** - Taryn, Katie, Xuan
  
 ***
 
