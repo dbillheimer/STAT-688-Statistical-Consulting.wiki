@@ -67,8 +67,8 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 ***
 
-* Mon 20 Nov 4:00, BSRL 153 - **  ** - Nathan, Mohammad, Chenbo 
-* Tues 21 Nov 3:00, BSRL 153 - **  ** - Elliot, Kiana, Daniel 
+* Mon 20 Nov 4:00, BSRL 153 - *Hanyu Jia* - Nathan, Mohammad, Chenbo 
+* Tues 21 Nov 3:00, BSRL 153 - **Olusola Ogunseye** - Elliot, Kiana, Daniel 
 * Thur 23 Thanksgiving
 
 ***
