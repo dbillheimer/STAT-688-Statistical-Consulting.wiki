@@ -20,7 +20,8 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 * Mon 25 Sept 4:00, BSRL 153 - **Allison Newton** - Nathan, Mohammad, Chenbo
 * Tues 26 Sept 3:00, Zoom (use link above) - **Sadaf Raoufi, Daphne Wilhelm-Demekas & Travis Wheeler** - Elliot, Kiana, Daniel
-* Thur 28 Sept 3:00, BSRL 100 - **Teri Suzuki** - Taryn, Katie, Xuan
+* Thur 28 Sept 3:00, BSRL 100 - **Teri Suzuki** - Taryn, Katie, Xuan - **Completed**
+
 
 ***
 
