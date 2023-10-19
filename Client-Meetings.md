@@ -64,7 +64,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 * Mon 13 Nov 4:00, BSRL 153 - **Emily Burke** - Morteza, Zelin, Sean 
 * Tues 14 Nov 3:00, Zoom (use link above) - **Alma Anides Morales** - Jeff, Carson, Maheedha
-* Thur 16 Nov 3:00, BSRL 100 - **  **  -Shrey, Kamal, Sasha
+* Thur 16 Nov 3:00, BSRL 100 - *Christian Ayala-Ortiz*  -Shrey, Kamal, Sasha
 
 ***
 
