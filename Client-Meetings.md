@@ -26,7 +26,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 ***
 
 * Mon 2 Oct 4:00, BSRL 153 - **Courtney Comrie** - Morteza, Zelin, Sean
-* Tues 3 Oct 3:00, Zoom (use link above)  - **Frederic Zenhausern** - Jeff, Carson, Maheedha
+* Tues 3 Oct 3:00, Zoom (use link above)  - **Frederic Zenhausern** - Jeff, Carson, Maheedhar
 * Thur 5 Oct 3:00, BSRL 100 - **Laurel Dieckhaus**  - Shrey, Kamal, Sasha
 
 ***
@@ -39,7 +39,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 ***
 
 * Mon 16 Oct 4:00, Zoom (use link above) - **Harrison Friedman** - Morteza, Zelin, Sean  
-* Tues 17 Oct 3:00, BSRL 153 - **Emily Waggoner** - Jeff, Carson, Maheedha 
+* Tues 17 Oct 3:00, BSRL 153 - **Emily Waggoner** - Jeff, Carson, Maheedhar 
 * Thur 19 Oct 3:00, Zoom (use link above) - **Mariam Hovhannisyan**  -Shrey, Kamal, Sasha
 
 ***
@@ -51,7 +51,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 ***
 
 * Mon 30 Oct 4:00, BSRL 153 - **Sara Honey** - Morteza, Zelin, Sean3 
-* Tues 31 Oct 3:00, BSRL 153 - *Richelle Thomas* - Jeff, Carson, Maheedha
+* Tues 31 Oct 3:00, BSRL 153 - *Richelle Thomas* - Jeff, Carson, Maheedhar
 * Thur 2 Nov 3:00, BSRL 100 - **Dimitrios Filioglou**  -Shrey, Kamal, Sasha 
 
 ***
@@ -63,7 +63,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 ***
 
 * Mon 13 Nov 4:00, BSRL 153 - **Emily Burke** - Morteza, Zelin, Sean 
-* Tues 14 Nov 3:00, Zoom (use link above) - **Alma Anides Morales** - Jeff, Carson, Maheedha
+* Tues 14 Nov 3:00, Zoom (use link above) - **Alma Anides Morales** - Jeff, Carson, Maheedhar
 * Thur 16 Nov 3:00,  Zoom (use link above) - *Christian Ayala-Ortiz*  -Shrey, Kamal, Sasha
 
 ***
@@ -75,7 +75,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 ***
 
 * Mon 27 Nov 4:00, BSRL 153 - **  ** - Morteza, Zelin, Sean 
-* Tues 28 Nov 3:00, BSRL 153 - **  ** - Jeff, Carson, Maheedha 
+* Tues 28 Nov 3:00, BSRL 153 - **  ** - Jeff, Carson, Maheedhar 
 * Thur 30 Nov 3:00, Zoom (use link above) - **Deb Nelson** - Taryn, Katie, Xuan
 
 ***
