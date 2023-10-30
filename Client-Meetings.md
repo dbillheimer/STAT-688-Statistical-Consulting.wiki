@@ -50,7 +50,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
  
 ***
 
-* Mon 30 Oct 4:00, BSRL 153 - **Sara Honey** - Morteza, Zelin, Sean3 
+* Mon 30 Oct 4:00, BSRL 153 - **Sara Honey** - Morteza, Zelin, Sean
 * Tues 31 Oct 3:00, BSRL 153 - **Richelle Thomas** - Jeff, Carson, Maheedhar
 * Thur 2 Nov 3:00, BSRL 100 - **Dimitrios Filioglou**  -Shrey, Kamal, Sasha 
 
