@@ -75,12 +75,12 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 ***
 
 * Mon 27 Nov 4:00, BSRL 153 - **  ** - Morteza, Zelin, Sean 
-* Tues 28 Nov 3:00, BSRL 153 - *Shane Rainey* - Jeff, Carson, Maheedhar 
+* Tues 28 Nov 3:00, Zoom (use link above) - *Shane Rainey* - Jeff, Carson, Maheedhar 
 * Thur 30 Nov 3:00, Zoom (use link above) - **Deb Nelson** - Taryn, Katie, Xuan
 
 ***
 
-* Mon 4 Dec 4:00, BSRL 153 - **  ** - Nathan, Mohammad, Chenbo  
+* Mon 4 Dec 4:00, Zoom (use link above) - *Ghassan (Gus) Mouneimne* - Nathan, Mohammad, Chenbo  
 * Tues 5 Dec 3:00, BSRL 153 - **  ** - Elliot, Kiana, Daniel  
 
 ***
