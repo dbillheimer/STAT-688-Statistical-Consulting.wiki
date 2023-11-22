@@ -81,7 +81,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 ***
 
 * Mon 4 Dec 4:00, Zoom (use link above) - **Ghassan (Gus) Mouneimne** - Nathan, Mohammad, Chenbo  
-* Tues 5 Dec 3:00, BSRL 153 - **  ** - Elliot, Kiana, Daniel  
+* Tues 5 Dec 3:00, BSRL 153 - *SoRi La** - Elliot, Kiana, Daniel  
 
 ***
 *Client name in italics indicates project information has not yet been sent to team*
