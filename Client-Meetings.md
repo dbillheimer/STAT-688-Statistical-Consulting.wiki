@@ -74,14 +74,14 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 ***
 
-* Mon 27 Nov 4:00, BSRL 153 - **  ** - Morteza, Zelin, Sean 
+* Mon 27 Nov 4:00, BSRL 153 - *No client* - Morteza, Zelin, Sean 
 * Tues 28 Nov 3:00, Zoom (use link above) - **Shane Rainey** - Jeff, Carson, Maheedhar 
 * Thur 30 Nov 3:00, Zoom (use link above) - **Deb Nelson** - Taryn, Katie, Xuan
 
 ***
 
 * Mon 4 Dec 4:00, Zoom (use link above) - **Ghassan (Gus) Mouneimne** - Nathan, Mohammad, Chenbo  
-* Tues 5 Dec 3:00, BSRL 153 - *SoRi La** - Elliot, Kiana, Daniel  
+* Tues 5 Dec 3:00, BSRL 153 - **SoRi La** - Elliot, Kiana, Daniel  
 
 ***
 *Client name in italics indicates project information has not yet been sent to team*
