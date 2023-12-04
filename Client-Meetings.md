@@ -80,7 +80,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 
 ***
 
-* Mon 4 Dec 4:00, Zoom (use link above) - **Ghassan (Gus) Mouneimne** - Nathan, Mohammad, Chenbo  
+* Mon 4 Dec 4:00, Zoom (use link above) - *Client cancelled* - Nathan, Mohammad, Chenbo  
 * Tues 5 Dec 3:00, BSRL 153 - **SoRi La** - Elliot, Kiana, Daniel  
 
 ***
