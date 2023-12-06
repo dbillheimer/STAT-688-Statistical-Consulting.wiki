@@ -39,7 +39,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 ***
 
 * Mon 16 Oct 4:00, Zoom (use link above) - **Harrison Friedman** - Morteza, Zelin, Sean - **Completed**  
-* Tues 17 Oct 3:00, BSRL 153 - **Emily Waggoner** - Jeff, Carson, Maheedhar 
+* Tues 17 Oct 3:00, BSRL 153 - **Emily Waggoner** - Jeff, Carson, Maheedhar - **Completed**
 * Thur 19 Oct 3:00, Zoom (use link above) - **Mariam Hovhannisyan**  -Shrey, Kamal, Sasha - **No Report**
 
 ***
@@ -62,7 +62,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
  
 ***
 
-* Mon 13 Nov 4:00, BSRL 153 - **Emily Burke** - Morteza, Zelin, Sean 
+* Mon 13 Nov 4:00, BSRL 153 - **Emily Burke** - Morteza, Zelin, Sean - **Emily Burke** - **Completed**
 * Tues 14 Nov 3:00, Zoom (use link above) - **Alma Anides Morales** - Jeff, Carson, Maheedhar
 * Thur 16 Nov 3:00,  Zoom (use link above) - **Christian Ayala-Ortiz**  -Shrey, Kamal, Sasha
 
@@ -75,7 +75,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 ***
 
 * Mon 27 Nov 4:00, BSRL 153 - *No client* - Morteza, Zelin, Sean 
-* Tues 28 Nov 3:00, Zoom (use link above) - **Shane Rainey** - Jeff, Carson, Maheedhar 
+* Tues 28 Nov 3:00, Zoom (use link above) - **Shane Rainey** - Jeff, Carson, Maheedhar - **Completed**
 * Thur 30 Nov 3:00, Zoom (use link above) - *No Client* - Taryn, Katie, Xuan
 
 ***
