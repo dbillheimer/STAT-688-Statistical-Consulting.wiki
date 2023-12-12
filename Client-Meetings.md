@@ -50,7 +50,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
  
 ***
 
-* Mon 30 Oct 4:00, BSRL 153 - **Sara Honey** - Morteza, Zelin, Sean
+* Mon 30 Oct 4:00, BSRL 153 - **Sara Honey** - Morteza, Zelin, Sean - **Completed**
 * Tues 31 Oct 3:00, BSRL 153 - **Richelle Thomas** - Jeff, Carson, Maheedhar - **Completed**
 * Thur 2 Nov 3:00, BSRL 100 - **Dimitrios Filioglou**  -Shrey, Kamal, Sasha - **Completed**
 
@@ -63,7 +63,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89368254926 (Passcode
 ***
 
 * Mon 13 Nov 4:00, BSRL 153 - **Emily Burke** - Morteza, Zelin, Sean - **Emily Burke** - **Completed**
-* Tues 14 Nov 3:00, Zoom (use link above) - **Alma Anides Morales** - Jeff, Carson, Maheedhar
+* Tues 14 Nov 3:00, Zoom (use link above) - **Alma Anides Morales** - Jeff, Carson, Maheedhar - **Completed**
 * Thur 16 Nov 3:00,  Zoom (use link above) - **Christian Ayala-Ortiz**  -Shrey, Kamal, Sasha - **Completed**
 
 ***
