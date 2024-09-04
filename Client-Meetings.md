@@ -20,7 +20,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 * Mon 30 Sept 4:00, TBD - * * - Matthew, Jincheng 
 * Tues 1 Oct 3:00, TBD - * * - Ruidong, Josephine, Yulong
-* Thur 3 Oct 3:00, TBD - **Heidi Kosanke** - John, Apurba
+* Thur 3 Oct 3:00, Zoom - **Heidi Kosanke** - John, Apurba
 
 ***
 
