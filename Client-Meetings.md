@@ -12,74 +12,74 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 23 Sept 4:00, BSRL TBD - **Hayley Bartel** - Amy, Fiona
+* Mon 23 Sept 4:00, BSRL 100 - **Hayley Bartel** - Amy, Fiona
 * Tues 24 Sept 3:00, No client meeting
-* Thur 26 Sept 3:00, TBD - * * - Huashi, Alex
+* Thur 26 Sept 3:00, BSRL 153 - * * - Huashi, Alex
 
 ***
 
-* Mon 30 Sept 4:00, TBD - * * - Matthew, Jincheng 
-* Tues 1 Oct 3:00, TBD - * * - Ruidong, Josephine, Yulong
+* Mon 30 Sept 4:00, BSRL 153 - * * - Matthew, Jincheng 
+* Tues 1 Oct 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
 * Thur 3 Oct 3:00, Zoom - **Heidi Kosanke** - John, Apurba
 
 ***
 
-* Mon 7 Oct 4:00, TBD - * * - Amy, Fiona
+* Mon 7 Oct 4:00, BSRL 153 - * * - Amy, Fiona
 * Tues 8 Oct 3:00, No client meeting
-* Thur 10 Oct 3:00, TBD - * * - Huashi, Alex
+* Thur 10 Oct 3:00, BSRL 153 - * * - Huashi, Alex
 
 ***
 
-* Mon 14 Oct 4:00, TBD - * * - Matthew, Jincheng 
-* Tues 15 Oct 3:00, TBD - * * - Ruidong, Josephine, Yulong
-* Thur 17 Oct 3:00, TBD - * * - John, Apurba
+* Mon 14 Oct 4:00, BSRL 153 - * * - Matthew, Jincheng 
+* Tues 15 Oct 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
+* Thur 17 Oct 3:00, BSRL 153 - * * - John, Apurba
  
 ***
 
-* Mon 21 Oct 4:00 , TBD - * * - Amy, Fiona
+* Mon 21 Oct 4:00 , BSRL 153 - * * - Amy, Fiona
 * Tues 22 Oct 3:00, No client meeting
-* Thur 24 Oct 3:00, TBD - * * - Huashi, Alex
+* Thur 24 Oct 3:00, BSRL 153 - * * - Huashi, Alex
 
 ***
 
-* Mon 28 Oct 4:00, TBD - * * - Matthew, Jincheng 
-* Tues 29 Oct 3:00, TBD - * * - Ruidong, Josephine, Yulong
-* Thur 31 Oct 3:00, TBD - * * - John, Apurba
+* Mon 28 Oct 4:00, BSRL 153 - * * - Matthew, Jincheng 
+* Tues 29 Oct 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
+* Thur 31 Oct 3:00, BSRL 153 - * * - John, Apurba
  
 ***
 
-* Mon 4 Nov 4:00, TBD - * * - Amy, Fiona
+* Mon 4 Nov 4:00, BSRL 153 - * * - Amy, Fiona
 * Tues 5 Nov  3:00, No client meeting
-* Thur 7 Nov 3:00, TBD - * * - Huashi, Alex
+* Thur 7 Nov 3:00, BSRL 153 - * * - Huashi, Alex
 
 ***
 
 * Mon 11 Nov Veterans Day
-* Tues 12 Nov 3:00, TBD - * * - Ruidong, Josephine, Yulong
-* Thur 14 Nov 3:00, TBD - * * - John, Apurba
+* Tues 12 Nov 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
+* Thur 14 Nov 3:00, BSRL 153 - * * - John, Apurba
 
 ***
 
-* Mon 18 Nov 4:00, TBD - * * - Matthew, Jincheng 
+* Mon 18 Nov 4:00, BSRL 153 - * * - Matthew, Jincheng 
 * Tues 19 Nov 3:00, No client meeting
-* Thur 21 Nov 3:00, TBD - * * - Huashi, Alex
+* Thur 21 Nov 3:00, BSRL 153 - * * - Huashi, Alex
 
 ***
 
-* Mon 25 Nov 4:00, TBD - * * - Amy, Fiona
-* Tues 26 Nov 3:00, TBD - * * - Ruidong, Josephine, Yulong
+* Mon 25 Nov 4:00, BSRL 153 - * * - Amy, Fiona
+* Tues 26 Nov 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
 * Thur 28 Nov Thanksgiving
 
 ***
 
-* Mon 2 Dec 4:00, TBD - * * - Matthew, Jincheng 
+* Mon 2 Dec 4:00, BSRL 153 - * * - Matthew, Jincheng 
 * Tues 3 Dec 3:00, No client meeting
-* Thur 5 Dec 3:00, TBD - * * - John, Apurba
+* Thur 5 Dec 3:00, BSRL 153 - * * - John, Apurba
 
 ***
 
-* Mon 9 Dec 4:00, TBD - * * - Amy, Fiona
-* Tues 10 Dec 3:00, TBD - * * - Ruidong, Josephine, Yulong
+* Mon 9 Dec 4:00, BSRL 153 - * * - Amy, Fiona
+* Tues 10 Dec 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
 
 ***
 *Client name in italics indicates project information has not yet been sent to team*
