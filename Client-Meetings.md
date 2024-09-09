@@ -2,7 +2,7 @@
 Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode: 688)
 ***
 
-* Thur 12 Sept 3:00, BSRL TBD - **Bradford Hull** - Huashi, Alex
+* Thur 12 Sept 3:00, BSRL 153 - **Bradford Hull** - Huashi, Alex
 
 ***
 
