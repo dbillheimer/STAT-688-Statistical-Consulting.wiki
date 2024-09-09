@@ -8,7 +8,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 * Mon 16 Sept 4:00, Zoom - **Jacob Melcer** - Matthew, Jincheng 
 * Tues 17 Sept 3:00, TBD - * * - Ruidong, Josephine, Yulong
-* Thur 19 Sept 3:00, TBD - * * - John, Apurba
+* Thur 19 Sept 3:00, BSRL TBD - **Leila Bighash** - John, Apurba
 
 ***
 
