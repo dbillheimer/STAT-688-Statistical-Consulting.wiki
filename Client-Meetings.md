@@ -18,7 +18,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 30 Sept 4:00, BSRL 153 - * * - Matthew, Jincheng 
+* Mon 30 Sept 4:00, BSRL 153 - **Laura Baiocco** - Matthew, Jincheng 
 * Tues 1 Oct 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
 * Thur 3 Oct 3:00, Zoom - **Heidi Kosanke** - John, Apurba
 
