@@ -12,7 +12,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 23 Sept 4:00, BSRL TBD - **Hayley Bartel* - Amy, Fiona
+* Mon 23 Sept 4:00, BSRL TBD - **Hayley Bartel** - Amy, Fiona
 * Tues 24 Sept 3:00, No client meeting
 * Thur 26 Sept 3:00, TBD - * * - Huashi, Alex
 
