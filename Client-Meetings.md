@@ -32,7 +32,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 * Mon 14 Oct 4:00, Zoom - *Christina Hoyer-Kimura* - Matthew, Jincheng 
 * Tues 15 Oct 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
-* Thur 17 Oct 3:00, BSRL 153 - *Susan Perez* - John, Apurba
+* Thur 17 Oct 3:00, BSRL 153 - **Susan Perez** - John, Apurba
  
 ***
 
