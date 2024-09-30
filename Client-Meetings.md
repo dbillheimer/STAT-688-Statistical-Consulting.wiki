@@ -26,7 +26,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 * Mon 7 Oct 4:00, BSRL 153 - * * - Amy, Fiona
 * Tues 8 Oct 3:00, No client meeting
-* Thur 10 Oct 3:00, Zoom - *Sarah Carotenuto* - Huashi, Alex
+* Thur 10 Oct 3:00, Zoom - **Sarah Carotenuto** - Huashi, Alex
 
 ***
 
