@@ -12,14 +12,14 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 23 Sept 4:00, BSRL 100 - **Hayley Bartel** - Amy, Fiona
+* Mon 23 Sept 4:00, BSRL 100 - **C-Hayley Bartel** - Amy, Fiona
 * Tues 24 Sept 3:00, No client meeting
-* Thur 26 Sept 3:00, BSRL 153 - **Desiree Jones** - Huashi, Alex
+* Thur 26 Sept 3:00, BSRL 153 - **C-Desiree Jones** - Huashi, Alex
 
 ***
 
 * Mon 30 Sept 4:00, BSRL 153 - **Laura Baiocco** - Matthew, Jincheng 
-* Tues 1 Oct 3:00, Zoom - **Wanjiru Kamau-Devers** (no report) - Ruidong, Josephine, Yulong
+* Tues 1 Oct 3:00, Zoom - **C-Wanjiru Kamau-Devers** (no report) - Ruidong, Josephine, Yulong
 * Thur 3 Oct 3:00, Zoom - **Heidi Kosanke** - John, Apurba
 
 ***
