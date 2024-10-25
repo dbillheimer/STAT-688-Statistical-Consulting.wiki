@@ -42,7 +42,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 28 Oct 4:00, BSRL 153 - *Rina Fox* - Matthew, Jincheng 
+* Mon 28 Oct 4:00, BSRL 153 - **Rina Fox** - Matthew, Jincheng 
 * Tues 29 Oct 3:00, Zoom - **Mourad Abdennebi follow-up** - Ruidong, Josephine, Yulong
 * Thur 31 Oct 3:00, BSRL 153 - * * - John, Apurba
  
