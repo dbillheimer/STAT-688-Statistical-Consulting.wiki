@@ -18,9 +18,9 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 30 Sept 4:00, BSRL 153 - **Laura Baiocco** - Matthew, Jincheng 
+* Mon 30 Sept 4:00, BSRL 153 - **C-Laura Baiocco** - Matthew, Jincheng 
 * Tues 1 Oct 3:00, Zoom - **C-Wanjiru Kamau-Devers** (no report) - Ruidong, Josephine, Yulong
-* Thur 3 Oct 3:00, Zoom - **Heidi Kosanke** - John, Apurba
+* Thur 3 Oct 3:00, Zoom - **C-Heidi Kosanke** - John, Apurba
 
 ***
 
@@ -42,9 +42,9 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 28 Oct 4:00, BSRL 153 - **Rina Fox** - Matthew, Jincheng 
+* Mon 28 Oct 4:00, BSRL 153 - **Rina Fox** - Amy, Fiona 
 * Tues 29 Oct 3:00, Zoom - **Mourad Abdennebi follow-up** - Ruidong, Josephine, Yulong
-* Thur 31 Oct 3:00, BSRL 153 - *Vanessa da Silva* - John, Apurba
+* Thur 31 Oct 3:00, BSRL 153 - **Vanessa da Silva** - John, Apurba
  
 ***
 
