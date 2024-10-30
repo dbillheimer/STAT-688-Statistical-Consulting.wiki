@@ -44,7 +44,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 * Mon 28 Oct 4:00, BSRL 153 - **Rina Fox** - Amy, Fiona 
 * Tues 29 Oct 3:00, Zoom - **Mourad Abdennebi follow-up** - Ruidong, Josephine, Yulong
-* Thur 31 Oct 3:00, BSRL 153 - **Vanessa da Silva** - John, Apurba
+* Thur 31 Oct 3:00, Zoom - **Vanessa da Silva** - John, Apurba
  
 ***
 
