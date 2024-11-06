@@ -50,7 +50,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 * Mon 4 Nov 4:00, BSRL 153 - * * - Amy, Fiona
 * Tues 5 Nov  3:00, No client meeting
-* Thur 7 Nov 3:00, BSRL 153 - *Binmei Liu* - Huashi, Alex
+* Thur 7 Nov 3:00, Zoom - *Binmei Liu* - Huashi, Alex
 
 ***
 
