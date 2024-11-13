@@ -56,7 +56,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 * Mon 11 Nov Veterans Day
 * Tues 12 Nov 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
-* Thur 14 Nov 3:00, BSRL 153 - * * - John, Apurba
+* Thur 14 Nov 3:00, Zoom - **Lindsay Krebs** - John, Apurba
 
 ***
 
