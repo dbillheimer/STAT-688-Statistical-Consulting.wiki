@@ -26,13 +26,13 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 * Mon 7 Oct 4:00, BSRL 153 - * * - Amy, Fiona
 * Tues 8 Oct 3:00, No client meeting
-* Thur 10 Oct 3:00, Zoom - **Sarah Carotenuto** - Huashi, Alex
+* Thur 10 Oct 3:00, Zoom - **C-Sarah Carotenuto** - Huashi, Alex
 
 ***
 
 * Mon 14 Oct 4:00, Zoom - *Christina Hoyer-Kimura* - Matthew, Jincheng 
 * Tues 15 Oct 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
-* Thur 17 Oct 3:00, BSRL 153 - **Susan Perez** - John, Apurba
+* Thur 17 Oct 3:00, BSRL 153 - **C-Susan Perez** - John, Apurba
  
 ***
 
@@ -73,7 +73,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 ***
 
 * Mon 2 Dec 4:00, BSRL 153 - * * - Matthew, Jincheng 
-* Tues 3 Dec 3:00, No client meeting
+* Tues 3 Dec 3:00, No client meeting - Lindsay Krebs??
 * Thur 5 Dec 3:00, BSRL 153 - * * - John, Apurba
 
 ***
