@@ -66,7 +66,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 25 Nov 4:00, BSRL 153 - *David Manford* - Amy, Fiona
+* Mon 25 Nov 4:00, Zoom - **David Manford** - Amy, Fiona
 * Tues 26 Nov 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
 * Thur 28 Nov Thanksgiving
 
