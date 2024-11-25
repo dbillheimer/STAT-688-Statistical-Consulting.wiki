@@ -66,13 +66,13 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 25 Nov 4:00, BSRL 153 - * * - Amy, Fiona
+* Mon 25 Nov 4:00, BSRL 153 - *David Manford* - Amy, Fiona
 * Tues 26 Nov 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
 * Thur 28 Nov Thanksgiving
 
 ***
 
-* Mon 2 Dec 4:00, BSRL 153 - * * - Matthew, Jincheng 
+* Mon 2 Dec 4:00, BSRL 153 - *Zak Webber* - Matthew, Jincheng 
 * Tues 3 Dec 3:00, No client meeting - Lindsay Krebs??
 * Thur 5 Dec 3:00, BSRL 153 - * * - John, Apurba
 
