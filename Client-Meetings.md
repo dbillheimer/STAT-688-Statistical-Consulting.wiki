@@ -78,7 +78,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 9 Dec 4:00, BSRL 153 - * * - Amy, Fiona
+* Mon 9 Dec 4:00, BSRL 153 - **Hayley Bartel** - Amy, Fiona
 * Tues 10 Dec 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
 
 ***
