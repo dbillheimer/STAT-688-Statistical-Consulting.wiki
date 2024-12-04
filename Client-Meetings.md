@@ -42,9 +42,9 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 28 Oct 4:00, BSRL 153 - **Rina Fox** - Amy, Fiona 
-* Tues 29 Oct 3:00, Zoom - **Mourad Abdennebi follow-up** - Ruidong, Josephine, Yulong
-* Thur 31 Oct 3:00, Zoom - **Vanessa da Silva** - John, Apurba
+* Mon 28 Oct 4:00, BSRL 153 - **C-Rina Fox** - Amy, Fiona 
+* Tues 29 Oct 3:00, Zoom - **C-Mourad Abdennebi follow-up** - Ruidong, Josephine, Yulong
+* Thur 31 Oct 3:00, Zoom - **C-Vanessa da Silva** - John, Apurba
  
 ***
 
@@ -55,8 +55,8 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 ***
 
 * Mon 11 Nov Veterans Day
-* Tues 12 Nov 3:00, BSRL 153 - * * - Ruidong, Josephine, Yulong
-* Thur 14 Nov 3:00, Zoom - **Lindsay Krebs** - John, Apurba
+* Tues 12 Nov 3:00, BSRL 153 - * * - XXX
+* Thur 14 Nov 3:00, Zoom - **Lindsay Krebs** - Ruidong, Josephine, Yulong
 
 ***
 
@@ -73,7 +73,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 ***
 
 * Mon 2 Dec 4:00, BSRL 153 - *Zak Webber* - Matthew, Jincheng 
-* Tues 3 Dec 3:00, No client meeting - Lindsay Krebs??
+* Tues 3 Dec 3:00, **Lindsay Krebs** - Ruidong, Josephine, Yulong
 * Thur 5 Dec 3:00, BSRL 153 - * * - John, Apurba
 
 ***
