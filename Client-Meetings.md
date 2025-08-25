@@ -6,7 +6,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 15 Sept 4:00, Zoom - **Abigail Schmoe**
+* Mon 15 Sept 4:00, Zoom - **_Abigail Schmoe_**
 * Tues 17 Sept 3:00, BSRL 153 - 
 * Thur 18 Sept 3:00, Zoom - 
 
