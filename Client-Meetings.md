@@ -2,11 +2,11 @@
 Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode: 688)
 ***
 
-* Thur 11 Sept 3:00, BSRL 153 - 
+* Thur 11 Sept 3:00, BSRL 153 - **C - Joe Schmoe, Psychology**
 
 ***
 
-* Mon 15 Sept 4:00, Zoom - 
+* Mon 15 Sept 4:00, Zoom - **Abigail Schmoe**
 * Tues 17 Sept 3:00, BSRL 153 - 
 * Thur 18 Sept 3:00, Zoom - 
 
