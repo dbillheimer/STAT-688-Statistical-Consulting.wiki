@@ -12,7 +12,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89756879963 (Passcode
 
 ***
 
-* Mon 22 Sept 4:00, BSRL 100 - 
+* Mon 22 Sept 4:00, BSRL 100 - Macarena Llamas Molina, PhD student, Department of Spanish and Portuguese
 * Tues 23 Sept 3:00, 
 * Thur 25 Sept 3:00, BSRL 153 - 
 
