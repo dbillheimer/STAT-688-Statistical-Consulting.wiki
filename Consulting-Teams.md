@@ -24,15 +24,10 @@
 
 ## 
 ## Thursday 1:00-2:00 (online) 
-### Team Alpha 
+### Team Omega
 * Vlada Poladyan
 * Amy Esplain
 * James Clissett
-
-Friday
-### Team Alpha
-* 
-* 
 
 ## Loosies
 Yu Jung Chen
