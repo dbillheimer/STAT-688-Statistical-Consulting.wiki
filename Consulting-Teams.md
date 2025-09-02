@@ -2,29 +2,41 @@
 
 ## Monday 4:00-5:00
 ### Team Alpha
-* Matthew Wallace <matthewdwallace@arizona.edu>
-* Jincheng Yu <jinchengyu@arizona.edu>
+* Uday Talwar
+* Paige Cooper
+* Aiqing Li
 
 ### Team Omega 
-* Amy Fan <fana@arizona.edu>
-* Fiona Li <shiyinli@arizona.edu>
+* Sungmin Ji
+* Chia-Lin Ko
+* Salma Khatoon
 
 ## 
 ## Tuesday 3:00-4:00
-### Team Alpha & Omega
-* Ruidong Chen <ruidongchen@arizona.edu>
-* Josephine Ward <josephineward@arizona.edu>
-* Yulong Zhao <ylzhao@arizona.edu>
-
-## 
-## Thursday 3:00-4:00 
-### Team Alpha 
-* Huashi Li <lihuashi1@arizona.edu>
-* Alex Salce <asalce@arizona.edu>
+### Team Alpha
+* Kinsey Clyne
+* Henry Wang
+* 
 
 ### Team Omega
-* John Park <johnjpark@arizona.edu>
-* Apurba Saha <apurbasaha@arizona.edu>
+* Qin Xu
+* Owen Crandall
+
+## 
+## Thursday 1:00-2:00 (online) 
+### Team Alpha 
+* Vlada Poladyan
+* Amy Esplain
+* James Clissett
+
+Friday
+### Team Alpha
+* 
+* 
+
+## Loosies
+Yu Jung Chen
+Chaobo Yan
 
 
 
