@@ -30,8 +30,8 @@
 * James Clissett
 
 ## Loosies
-Yu Jung Chen
-Chaobo Yan
+* Yu Jung Chen
+* Chaobo Yan
 
 
 
