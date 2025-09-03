@@ -23,7 +23,7 @@
 * Owen Crandall
 
 ## 
-## Thursday 1:00-2:00 (online) 
+## Thursday 1:00-2:00 
 ### Team Omega
 * Vlada Poladyan
 * Amy Esplain
