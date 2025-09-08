@@ -13,7 +13,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 * Mon 22 Sept 4:00, BSRL 100 - **_Macarena Llamas Molina_**, PhD student, Department of Spanish and Portuguese -- Sungmin, Chai-Lin, Salma
 * Tues 23 Sept 3:00,  -- Qin, Owen
-* Thur 25 Sept 1:00, Zoom - ** ** -- Amy, Vlada, James
+* Thur 25 Sept 1:00, Zoom - **Diane Hong, Medical Student,** Medical Student, Surgical Oncology-- Amy, Vlada, James
 
 ***
 
