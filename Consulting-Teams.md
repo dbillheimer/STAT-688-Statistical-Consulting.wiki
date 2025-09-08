@@ -16,22 +16,20 @@
 ### Team Alpha
 * Kinsey Clyne
 * Henry Wang
-* 
+* Bulun Te
 
 ### Team Omega
 * Qin Xu
 * Owen Crandall
+* James Clissett
 
 ## 
 ## Thursday 1:00-2:00 
 ### Team Omega
 * Vlada Poladyan
 * Amy Esplain
-* James Clissett
-
-## Loosies
-* Yu Jung Chen
 * Chaobo Yan
+
 
 
 
