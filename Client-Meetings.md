@@ -11,7 +11,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 22 Sept 4:00, BSRL 100 - **_Macarena Llamas Molina_**, PhD student, Department of Spanish and Portuguese - Sungmin, Chai-Lin, Salma
+* Mon 22 Sept 4:00, BSRL 100 - **_Macarena Llamas Molina_**, PhD student, Department of Spanish and Portuguese - Sungmin, Chia-Lin, Salma
 * Tues 23 Sept 3:00,  - Qin, Owen, James
 * Thur 25 Sept 1:00, Zoom - **Diane Hong, Medical Student,** Medical Student, Surgical Oncology- Amy, Vlada, Chaobo
 
@@ -23,7 +23,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 6 Oct 4:00,  - Sungmin, Chai-Lin, Salma
+* Mon 6 Oct 4:00,  - Sungmin, Chia-Lin, Salma
 * Tues 7 Oct 3:00, - Qin, Owen, James
 * Thur 9 Oct 1:00, Zoom - - Amy, Vlada, Chaobo
 
@@ -35,7 +35,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
  
 ***
 
-* Mon 20 Oct 4:00 , - * * Sungmin, Chai-Lin, Salma
+* Mon 20 Oct 4:00 , - * * Sungmin, Chia-Lin, Salma
 * Tues 21 Oct 3:00, - Qin, Owen, James
 * Thur 23 Oct 1:00, Zoom - Amy, Vlada, Chaobo
 
@@ -46,7 +46,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
  
 ***
 
-* Mon 3 Nov 4:00,  - Sungmin, Chai-Lin, Salma
+* Mon 3 Nov 4:00,  - Sungmin, Chia-Lin, Salma
 * Tues 4 Nov  3:00, - Qin, Owen, James
 * Thur 6 Nov 1:00, Zoom - - Amy, Vlada, Chaobo
 
@@ -63,7 +63,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 24 Nov 4:00, Sungmin, Chai-Lin, Salma
+* Mon 24 Nov 4:00, Sungmin, Chia-Lin, Salma
 * Tues 25 Nov 3:00, - Kinsey, Henry, Bulun
 * Thur 27 Nov Thanksgiving
 
@@ -75,7 +75,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 8 Dec 4:00, Sungmin, Chai-Lin, Salma
+* Mon 8 Dec 4:00, Sungmin, Chia-Lin, Salma
 * Tues 9 Dec 3:00, - Kinsey, Henry, Bulun
 
 ***
