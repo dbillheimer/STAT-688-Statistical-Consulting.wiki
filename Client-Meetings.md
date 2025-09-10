@@ -7,7 +7,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 ***
 
 * Mon 15 Sept 4:00, BSRL 153 - **_Troy Weinstein_**, Medical Student, Dept of Surgery - Uday, Paige, Aiqing
-* Tues 16 Sept 3:00, BSRL 153 -**_Hiren Patel_**, Pharmacy    - Kinsey, Henry, Bulun
+* Tues 16 Sept 3:00, Zoom -**_Hiren Patel_**, Pharmacy (Phoenix)    - Kinsey, Henry, Bulun
 
 ***
 
