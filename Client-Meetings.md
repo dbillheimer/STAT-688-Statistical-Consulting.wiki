@@ -12,7 +12,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 ***
 
 * Mon 22 Sept 4:00, BSRL 153 - **_Macarena Llamas Molina_**, PhD student, Department of Spanish and Portuguese - Sungmin, Chia-Lin, Salma
-* Tues 23 Sept 3:00, BSRL 153 - Qin, Owen, James
+* Tues 23 Sept 3:00, BSRL 153 **_James Newell_**, Medical Student, Pediatric Infectious Disease - Qin, Owen, James
 * Thur 25 Sept 1:00, Zoom - **Diane Hong, Medical Student,** Medical Student, Surgical Oncology- Amy, Vlada, Chaobo
 
 ***
