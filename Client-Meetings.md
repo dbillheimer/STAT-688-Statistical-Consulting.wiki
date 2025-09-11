@@ -7,13 +7,13 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 ***
 
 * Mon 15 Sept 4:00, BSRL 153 - **Troy Weinstein**, Medical Student, Dept of Surgery - Uday, Paige, Aiqing
-* Tues 16 Sept 3:00, Zoom -**_Hiren Patel_**, Pharmacy (Phoenix)    - Kinsey, Henry, Bulun
+* Tues 16 Sept 3:00, Zoom -**Hiren Patel**, Pharmacy (Phoenix)    - Kinsey, Henry, Bulun
 
 ***
 
-* Mon 22 Sept 4:00, BSRL 153 - **_Macarena Llamas Molina_**, PhD student, Department of Spanish and Portuguese - Sungmin, Chia-Lin, Salma
-* Tues 23 Sept 3:00, BSRL 153 **_James Newell_**, Medical Student, Pediatric Infectious Disease - Qin, Owen, James
-* Thur 25 Sept 1:00, Zoom - **_Diane Hong_**, Medical Student, Surgical Oncology- Amy, Vlada, Chaobo
+* Mon 22 Sept 4:00, BSRL 153 - **Macarena Llamas Molina**, PhD student, Department of Spanish and Portuguese - Sungmin, Chia-Lin, Salma
+* Tues 23 Sept 3:00, BSRL 153 **James Newell**, Medical Student, Pediatric Infectious Disease - Qin, Owen, James
+* Thur 25 Sept 1:00, Zoom - **Diane Hong**, Medical Student, Surgical Oncology- Amy, Vlada, Chaobo
 
 ***
 
