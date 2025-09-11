@@ -2,7 +2,7 @@
 Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 ***
 
-* Thur 11 Sept 1:00, Zoom - **_Grace Gorman-Davis_**, Sarver Heart Center - Amy, Vlada, Chaobo
+* Thur 11 Sept 1:00, Zoom - **Grace Gorman-Davis**, Sarver Heart Center - Amy, Vlada, Chaobo
 
 ***
 
