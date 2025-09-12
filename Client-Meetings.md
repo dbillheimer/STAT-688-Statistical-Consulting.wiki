@@ -17,7 +17,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 29 Sept 4:00, Zoom - **_Kamila Murawska-Wlodarczyk_**, Postdoc, Environmental Science - Uday, Paige, Aiqing
+* Mon 29 Sept 4:00, Zoom - **Kamila Murawska-Wlodarczyk**, Postdoc, Environmental Science - Uday, Paige, Aiqing
 * Tues 30 Sept 3:00, BSRL 153 - - Kinsey, Henry, Bulun
  
 
