@@ -37,7 +37,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 * Mon 20 Oct 4:00 , BSRL 153 - * * Sungmin, Chia-Lin, Salma
 * Tues 21 Oct 3:00, BSRL 153 - Qin, Owen, James
-* Thur 23 Oct 1:00, Zoom - Amy, Vlada, Chaobo
+* Thur 23 Oct 1:00, Zoom -**Josh Ambrister**, PhD candidate in Entomology & Insect Science  - Amy, Vlada, Chaobo
 
 ***
 
