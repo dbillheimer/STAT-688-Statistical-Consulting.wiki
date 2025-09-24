@@ -25,7 +25,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 * Mon 6 Oct 4:00, BSRL 153 - Sungmin, Chia-Lin, Salma
 * Tues 7 Oct 3:00, BSRL 153 - Qin, Owen, James
-* Thur 9 Oct 1:00, Zoom - - Amy, Vlada, Chaobo
+* Thur 9 Oct 1:00, Zoom -**Sahar Mohsenzadeh Karimi**, PhD student, Hydrology & Atmospheric Sciences - Amy, Vlada, Chaobo
 
 ***
 
