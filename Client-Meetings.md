@@ -18,7 +18,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 ***
 
 * Mon 29 Sept 4:00, Zoom - **Kamila Murawska-Wlodarczyk**, Postdoc, Environmental Science - Uday, Paige, Aiqing
-* Tues 30 Sept 3:00, Zoom - **   **,  - Kinsey, Henry, Bulun
+* Tues 30 Sept 3:00, Zoom - **Erwin Lam**, Clinical Pharmacy Specialist - Kinsey, Henry, Bulun
  
 
 ***
