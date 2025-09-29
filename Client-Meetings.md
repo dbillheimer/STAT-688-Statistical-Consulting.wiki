@@ -24,7 +24,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 ***
 
 * Mon 6 Oct 4:00, BSRL 153 - **Maryela Celaya Rosas**, MSc Student, Ecology & Evolutionary Biology - Sungmin, Chia-Lin, Salma
-* Tues 7 Oct 3:00, BSRL 153 - Qin, Owen, James
+* Tues 7 Oct 3:00, BSRL 153 -**Justin Lamb**, MSc Student, Natural Resources  - Qin, Owen, James
 * Thur 9 Oct 1:00, Zoom - **Sahar Mohsenzadeh Karimi**, PhD student, Hydrology & Atmospheric Sciences - Amy, Vlada, Chaobo
 
 ***
