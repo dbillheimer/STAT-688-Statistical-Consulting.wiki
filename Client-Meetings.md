@@ -29,7 +29,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 13 Oct 4:00, BSRL 153 - - Uday, Paige, Aiqing
+* Mon 13 Oct 4:00, BSRL 153 -**Nila Kusumawait**, PhD student, Health Behavior, Health Promotion - Uday, Paige, Aiqing
 * Tues 14 Oct 3:00, BSRL 153 -**Fern Bromley**, PhD student Watershed Management - Kinsey, Henry, Bulun
 
  
