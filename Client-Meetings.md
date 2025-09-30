@@ -52,8 +52,8 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 10 Nov Veterans Day
-* Tues 11 Nov 3:00, BSRL 153 - Kinsey, Henry, Bulun
+* Mon 10 Nov, BSRL 153 -**  ** - 
+* Tues 11 Nov Veterans Day - Kinsey, Henry, Bulun
 
 ***
 
