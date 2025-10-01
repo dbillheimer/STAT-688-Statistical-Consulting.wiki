@@ -42,7 +42,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 ***
 
 * Mon 27 Oct 4:00, BSRL 153 - - Uday, Paige, Aiqing
-* Tues 28 Oct 3:00, BSRL 153 -**Erwin Lam**, Clinical Pharmacy Specialist - Kinsey, Henry, Bulun
+* Tues 28 Oct 3:00, Zoom -**Erwin Lam**, Clinical Pharmacy Specialist - Kinsey, Henry, Bulun
  
 ***
 
