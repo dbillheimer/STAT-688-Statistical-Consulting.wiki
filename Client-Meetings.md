@@ -52,31 +52,32 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 10 Nov, BSRL 153 -**  ** - 
-* Tues 11 Nov Veterans Day - Kinsey, Henry, Bulun
+* Mon 10 Nov, BSRL 153 -**  ** - Uday, Paige, Aiqing
+* Tues 11 Nov Veterans Day 
 
 ***
 
-* Mon 17 Nov 4:00, BSRL 153 - - Uday, Paige, Aiqing
-* Tues 18 Nov 3:00, BSRL 153 - Qin, Owen, James
+* Mon 17 Nov 4:00, BSRL 153 - - Sungmin, Chia-Lin, Salma
+* Tues 18 Nov 3:00, BSRL 153 - Kinsey, Henry, Bulun
+
 * Thur 20 Nov 1:00, Zoom  - Amy, Vlada, Chaobo
 
 ***
 
-* Mon 24 Nov 4:00, BSRL 153 - - Sungmin, Chia-Lin, Salma
-* Tues 25 Nov 3:00, BSRL 153 - Kinsey, Henry, Bulun
+* Mon 24 Nov 4:00, BSRL 153 - - Uday, Paige, Aiqing
+* Tues 25 Nov 3:00, BSRL 153 - Qin, Owen, James
 * Thur 27 Nov Thanksgiving
 
 ***
 
-* Mon 1 Dec 4:00, BSRL 153 - Uday, Paige, Aiqing
-* Tues 2 Dec 3:00, BSRL 153 - Qin, Owen, James
+* Mon 1 Dec 4:00, BSRL 153 - Sungmin, Chia-Lin, Salma
+* Tues 2 Dec 3:00, BSRL 153 - Kinsey, Henry, Bulun
 * Thur 4 Dec 1:00, Zoom - Amy, Vlada, Chaobo
 
 ***
 
-* Mon 8 Dec 4:00, BSRL 153 Sungmin, Chia-Lin, Salma
-* Tues 9 Dec 3:00, BSRL 153 - Kinsey, Henry, Bulun
+* Mon 8 Dec 4:00, BSRL 153 Uday, Paige, Aiqing
+* Tues 9 Dec 3:00, BSRL 153 - Qin, Owen, James
 
 ***
 *Client name in italics indicates project information has not yet been sent to team*
