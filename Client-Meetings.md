@@ -46,7 +46,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
  
 ***
 
-* Mon 3 Nov 4:00, BSRL 153 - Sungmin, Chia-Lin, Salma
+* Mon 3 Nov 4:00, BSRL 153 -**Scott Boitano**, Professor, Physiology Department, Sungmin, Chia-Lin, Salma
 * Tues 4 Nov  3:00, BSRL 153 -**Alec Martin**, PhD student, Geosciences - Qin, Owen, James
 * Thur 6 Nov 1:00, Zoom - - Amy, Vlada, Chaobo
 
