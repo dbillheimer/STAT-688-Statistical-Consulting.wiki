@@ -52,7 +52,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 10 Nov, BSRL 153 -**  ** - Uday, Paige, Aiqing
+* Mon 10 Nov, BSRL 153 -**Luisa Ikner**, Assistant Prof, Water & Energy Sustainable Technology Center - Uday, Paige, Aiqing
 * Tues 11 Nov Veterans Day 
 
 ***
