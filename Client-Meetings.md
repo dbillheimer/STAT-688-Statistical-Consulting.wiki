@@ -2,18 +2,18 @@
 Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 ***
 
-* Thur 11 Sept 1:00, Zoom - **Grace Gorman-Davis**, Sarver Heart Center - Amy, Vlada, Chaobo
+* Thur 11 Sept 1:00, Zoom - **!Grace Gorman-Davis**, Sarver Heart Center - Amy, Vlada, Chaobo
 
 ***
 
-* Mon 15 Sept 4:00, BSRL 153 - **Troy Weinstein**, Medical Student, Dept of Surgery - Uday, Paige, Aiqing
-* Tues 16 Sept 3:00, Zoom -**Hiren Patel**, Pharmacy (Phoenix)    - Kinsey, Henry, Bulun
+* Mon 15 Sept 4:00, BSRL 153 - **!Troy Weinstein**, Medical Student, Dept of Surgery - Uday, Paige, Aiqing
+* Tues 16 Sept 3:00, Zoom -**!Hiren Patel**, Pharmacy (Phoenix)    - Kinsey, Henry, Bulun
 
 ***
 
 * Mon 22 Sept 4:00, BSRL 153 - **Macarena Llamas Molina**, PhD student, Department of Spanish and Portuguese - Sungmin, Chia-Lin, Salma
 * Tues 23 Sept 3:00, BSRL 153 **James Newell**, Medical Student, Pediatric Infectious Disease - Qin, Owen, James
-* Thur 25 Sept 1:00, Zoom - **Diane Hong**, Medical Student, Surgical Oncology- Amy, Vlada, Chaobo
+* Thur 25 Sept 1:00, Zoom - **!Diane Hong**, Medical Student, Surgical Oncology- Amy, Vlada, Chaobo
 
 ***
 
@@ -35,8 +35,8 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
  
 ***
 
-* Mon 20 Oct 4:00 , BSRL 153 - **Luisa Ikner**, Assistant Prof, Water & Energy Sustainable Technology Center - Sungmin, Chia-Lin, Salma
-* Tues 21 Oct 3:00, BSRL 153 - **Manzeal Khanal**, ENVS graduate student, Qin, Owen, James
+* Mon 20 Oct 4:00 , BSRL 153 - **XXX**, Assistant Prof, Water & Energy Sustainable Technology Center - Sungmin, Chia-Lin, Salma
+* Tues 21 Oct 3:00, BSRL 153 - **XXX**, ENVS graduate student, Qin, Owen, James
 * Thur 23 Oct 1:00, Zoom -**Josh Arnbrister**, PhD candidate in Entomology & Insect Science  - Amy, Vlada, Chaobo
 
 ***
