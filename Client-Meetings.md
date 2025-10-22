@@ -52,13 +52,13 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 10 Nov, BSRL 153 -**Luisa Ikner**, Assistant Prof, Water & Energy Sustainable Technology Center - Uday, Paige, Aiqing
+* Mon 10 Nov 4:00, BSRL 153 -**Luisa Ikner**, Assistant Prof, Water & Energy Sustainable Technology Center - Uday, Paige, Aiqing
 * Tues 11 Nov Veterans Day 
 
 ***
 
 * Mon 17 Nov 4:00, BSRL 153 - - Sungmin, Chia-Lin, Salma
-* Tues 18 Nov 3:00, BSRL 153 - Kinsey, Henry, Bulun
+* Tues 18 Nov 3:00, BSRL 153 **Manzeal Khanal**, ENVS graduate student- Kinsey, Henry, Bulun
 
 * Thur 20 Nov 1:00, Zoom  - Amy, Vlada, Chaobo
 
