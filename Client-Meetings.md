@@ -57,7 +57,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 17 Nov 4:00, BSRL 153 - - Sungmin, Chia-Lin, Salma
+* Mon 17 Nov 4:00, BSRL 153 -**Fernando Amitrano**, Associate Professor, Veterinary Medicine - Sungmin, Chia-Lin, Salma
 * Tues 18 Nov 3:00, BSRL 153 **Manzeal Khanal**, ENVS graduate student- Kinsey, Henry, Bulun
 
 * Thur 20 Nov 1:00, Zoom  - Amy, Vlada, Chaobo
