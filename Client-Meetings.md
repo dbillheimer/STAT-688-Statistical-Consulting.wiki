@@ -65,7 +65,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 ***
 
 * Mon 24 Nov 4:00, Zoom -**Jacob Shaner**, MD Resident, Pathology - Uday, Paige, Aiqing
-* Tues 25 Nov 3:00, BSRL 153 - Qin, Owen, James
+* Tues 25 Nov Thanksgiving week
 * Thur 27 Nov Thanksgiving
 
 ***
