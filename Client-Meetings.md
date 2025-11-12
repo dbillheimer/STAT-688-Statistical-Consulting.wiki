@@ -70,7 +70,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 1 Dec 4:00, BSRL 153 - Sungmin, Chia-Lin, Salma
+* Mon 1 Dec 4:00, BSRL 153 - **Jessica Warffuel**, MFM Fellow - Sungmin, Chia-Lin, Salma
 * Tues 2 Dec 3:00, BSRL 153 - **Kelsey Bernard**, post-doc Neurology -  Kinsey, Henry, Bulun
 * Thur 4 Dec 1:00, Zoom - Amy, Vlada, Chaobo
 
