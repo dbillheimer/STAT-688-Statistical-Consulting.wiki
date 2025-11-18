@@ -11,25 +11,25 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 22 Sept 4:00, BSRL 153 - **Macarena Llamas Molina**, PhD student, Department of Spanish and Portuguese - Sungmin, Chia-Lin, Salma
+* Mon 22 Sept 4:00, BSRL 153 - **!Macarena Llamas Molina**, PhD student, Department of Spanish and Portuguese - Sungmin, Chia-Lin, Salma
 * Tues 23 Sept 3:00, BSRL 153 **James Newell**, Medical Student, Pediatric Infectious Disease - Qin, Owen, James
 * Thur 25 Sept 1:00, Zoom - **!Diane Hong**, Medical Student, Surgical Oncology- Amy, Vlada, Chaobo
 
 ***
 
-* Mon 29 Sept 4:00, Zoom - **Kamila Murawska-Wlodarczyk**, Postdoc, Environmental Science - Uday, Paige, Aiqing
-* Tues 30 Sept 3:00, Zoom - **Erwin Lam**, Clinical Pharmacy Specialist - Kinsey, Henry, Bulun
+* Mon 29 Sept 4:00, Zoom - **!Kamila Murawska-Wlodarczyk**, Postdoc, Environmental Science - Uday, Paige, Aiqing
+* Tues 30 Sept 3:00, Zoom - **!Erwin Lam**, Clinical Pharmacy Specialist - Kinsey, Henry, Bulun
  
 
 ***
 
-* Mon 6 Oct 4:00, BSRL 153 - **Maryela Celaya Rosas**, MSc Student, Ecology & Evolutionary Biology - Sungmin, Chia-Lin, Salma
-* Tues 7 Oct 3:00, BSRL 153 -**Justin Lamb**, MSc Student, Natural Resources  - Qin, Owen, James
-* Thur 9 Oct 1:00, Zoom - **Sahar Mohsenzadeh Karimi**, PhD student, Hydrology & Atmospheric Sciences - Amy, Vlada, Chaobo
+* Mon 6 Oct 4:00, BSRL 153 - **!Maryela Celaya Rosas**, MSc Student, Ecology & Evolutionary Biology - Sungmin, Chia-Lin, Salma
+* Tues 7 Oct 3:00, BSRL 153 -**!Justin Lamb**, MSc Student, Natural Resources  - Qin, Owen, James
+* Thur 9 Oct 1:00, Zoom - **!Sahar Mohsenzadeh Karimi**, PhD student, Hydrology & Atmospheric Sciences - Amy, Vlada, Chaobo
 
 ***
 
-* Mon 13 Oct 4:00, BSRL 153 -**Nila Kusumawait**, PhD student, Health Behavior, Health Promotion - Uday, Paige, Aiqing
+* Mon 13 Oct 4:00, BSRL 153 -**No Show** Nila Kusumawait, PhD student, Health Behavior, Health Promotion - Uday, Paige, Aiqing
 * Tues 14 Oct 3:00, BSRL 153 -**Fern Bromley**, PhD student Watershed Management - Kinsey, Henry, Bulun
 
  
@@ -37,12 +37,12 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 * Mon 20 Oct 4:00 , BSRL 153 - **XXX**, Assistant Prof, Water & Energy Sustainable Technology Center - Sungmin, Chia-Lin, Salma
 * Tues 21 Oct 3:00, BSRL 153 - **XXX**, ENVS graduate student, Qin, Owen, James
-* Thur 23 Oct 1:00, Zoom -**Josh Arnbrister**, PhD candidate in Entomology & Insect Science  - Amy, Vlada, Chaobo
+* Thur 23 Oct 1:00, Zoom -**!Josh Arnbrister**, PhD candidate in Entomology & Insect Science  - Amy, Vlada, Chaobo
 
 ***
 
 * Mon 27 Oct 4:00, Zoom -**Simran Singh**, PhD student, Environmental Science - Uday, Paige, Aiqing
-* Tues 28 Oct 3:00, Zoom -**Erwin Lam**, Clinical Pharmacy Specialist - Kinsey, Henry, Bulun
+* Tues 28 Oct 3:00, Zoom -**!Erwin Lam**, Clinical Pharmacy Specialist - Kinsey, Henry, Bulun
  
 ***
 
