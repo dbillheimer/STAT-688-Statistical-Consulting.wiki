@@ -30,7 +30,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 ***
 
 * Mon 13 Oct 4:00, BSRL 153 -**No Show** Nila Kusumawait, PhD student, Health Behavior, Health Promotion - Uday, Paige, Aiqing
-* Tues 14 Oct 3:00, BSRL 153 -**Fern Bromley**, PhD student Watershed Management - Kinsey, Henry, Bulun
+* Tues 14 Oct 3:00, BSRL 153 -**!Fern Bromley**, PhD student Watershed Management - Kinsey, Henry, Bulun
 
  
 ***
@@ -41,13 +41,13 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 
 ***
 
-* Mon 27 Oct 4:00, Zoom -**Simran Singh**, PhD student, Environmental Science - Uday, Paige, Aiqing
+* Mon 27 Oct 4:00, Zoom -**!Simran Singh**, PhD student, Environmental Science - Uday, Paige, Aiqing
 * Tues 28 Oct 3:00, Zoom -**!Erwin Lam**, Clinical Pharmacy Specialist - Kinsey, Henry, Bulun
  
 ***
 
 * Mon 3 Nov 4:00, BSRL 153 -**Scott Boitano**, Professor, Physiology Department, Sungmin, Chia-Lin, Salma
-* Tues 4 Nov  3:00, BSRL 153 -**Alec Martin**, PhD student, Geosciences - Qin, Owen, James
+* Tues 4 Nov  3:00, BSRL 153 -**!Alec Martin**, PhD student, Geosciences - Qin, Owen, James
 * Thur 6 Nov 1:00, Zoom - - **Catherine Ellis**, PhD student, Physiological Sciences - Amy, Vlada, Chaobo
 
 ***
@@ -58,7 +58,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89056135908
 ***
 
 * Mon 17 Nov 4:00, Zoom -**Fernando Amitrano**, Associate Professor, Veterinary Medicine - Sungmin, Chia-Lin, Salma
-* Tues 18 Nov 3:00, BSRL 153 **Manzeal Khanal**, ENVS graduate student- Kinsey, Henry, Bulun
+* Tues 18 Nov 3:00, BSRL 153 **!Manzeal Khanal**, ENVS graduate student- Kinsey, Henry, Bulun
 
 * Thur 20 Nov 1:00, Zoom -**Priscilla Valenzuela**, PhD student, Community Environment & Policy - Amy, Vlada, Chaobo
 
