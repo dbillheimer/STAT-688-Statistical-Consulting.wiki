@@ -20,8 +20,6 @@
 
 ### Team Omega
 * 
-* 
-* 
 
 ## 
 ## Thursday 1:00-2:00 
