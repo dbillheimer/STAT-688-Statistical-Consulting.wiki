@@ -1,5 +1,5 @@
 # Consulting Meetings 
-Zoom link when needed by client: https://arizona.zoom.us/j/xxxxxxxxxx  **fix this for Fall 2026**
+Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 ***
 
 * Thur 17 Sept 1:00, BSRL 153 - **Client 1**, Client Affiliation - Zoe, Heonmi, Melissa
