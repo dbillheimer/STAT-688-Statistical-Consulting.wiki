@@ -8,9 +8,9 @@
 * 7 Oct - Visual Data Analysis and Graphics - [Vandemeulebroecke et al 2019; Zhang et al, 2023]
 * 14 Oct - Statistical Analysis Plans and Sample Size - [Julious 2004]
 * 21 Oct - Statistical Rules of Thumb - [Van Belle - STRUTS]
-* 28 Oct - Reproducible Research 
-* 4 Nov - Design of Observational Studies - [Rubin, 2007] 
-* 11 Nov - Likelihood Principle and Interim Analysis - [Berry, 1987]
+* 28 Oct - Design of Observational Studies - [Rubin, 2007] 
+* 4 Nov - Likelihood Principle and Interim Analysis - [Berry, 1987]
+* 11 Nov - Veteran's Day - no class
 * 18 Nov - Bayesian Adaptive Designs - [Berry, 2006]
 * 25 Nov - Special Catch-up session
 * 2 Dec - Introduction to Decision Analysis
