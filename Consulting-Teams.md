@@ -2,33 +2,33 @@
 
 ## Monday 4:00-5:00
 ### Team Alpha
-* Uday Talwar
-* Paige Cooper
-* Aiqing Li
+* Angelina Allen
+* Caroline Schwengler
+* Gongzheng Yao
 
 ### Team Omega 
-* Sungmin Ji
-* Chia-Lin Ko
-* Salma Khatoon
+* Chloe Florence
+* Peter Goodman
+* Jason Leff
 
 ## 
 ## Tuesday 3:00-4:00
 ### Team Alpha
-* Kinsey Clyne
-* Henry Wang
-* Bulun Te
+* Enock Adu Bonsu
+* Qingyuan Fan
+* Tiffany Le
 
 ### Team Omega
-* Qin Xu
-* Owen Crandall
-* James Clissett
+* 
+* 
+* 
 
 ## 
 ## Thursday 1:00-2:00 
 ### Team Omega
-* Vlada Poladyan
-* Amy Esplain
-* Chaobo Yan
+* Zoe Guan
+* Heonmi Kim
+* Melissa Webber
 
 
 
