@@ -57,13 +57,13 @@ Zoom link when needed by client: https://arizona.zoom.us/j/xxxxxxxxxx  **fix thi
 
 ***
 
-* Mon 30 Nov 4:00, BSRL 153 - **Client**, Affiliation - Angelina, Caroline, Gongzheng
-* Thur 3 Dec 1:00, Zoom - **Client**, Affiliation - Zoe, Heonmi, Melissa
+* Mon 30 Nov 4:00, BSRL 153 - **follow-up client** - Angelina, Caroline, Gongzheng
+* Thur 3 Dec 1:00, Zoom - **follow-up client** - Zoe, Heonmi, Melissa
 
 ***
 
-* Mon 7 Dec 4:00, BSRL 153 - follow-up clients
-* Tues 8 Dec 3:00, BSRL 153 - follow-up clients
+* Mon 7 Dec 4:00, BSRL 153 - **follow-up client** - Chloe, Peter, Jason
+* Tues 8 Dec 3:00, BSRL 153 - **follow-up client** - Enock, Fan, Tiffany
 
 ***
 *Client name in italics indicates project information has not yet been sent to team*
