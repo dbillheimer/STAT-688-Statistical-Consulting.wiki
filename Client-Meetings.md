@@ -7,12 +7,12 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 ***
 
 * Mon 21 Sept 4:00, BSRL 153 - **Client 2**, Affiliation - Angelina, Caroline, Gongzheng
-* Tues 22 Sept 3:00, BSRL 153 **_Melisa Kafali_**, Graduate Student - Enock, Fan, Tiffany
+* Tues 22 Sept 3:00, BSRL 153 **_Melisa Kafali_**, Graduate Student, Biomedical Engineering - Enock, Fan, Tiffany
 
 
 ***
 
-* Mon 28 Sept 4:00, Zoom - **Client 4**, Affiliation - Chloe, Peter, Jason
+* Mon 28 Sept 4:00, Zoom - **_Erwin Lam_**, Faculty-Associate, R. Ken Coit College of Pharmacy - Chloe, Peter, Jason
 * Thur 1 Oct 1:00, Zoom - **Client 5**, Affiliation - Zoe, Heonmi, Melissa
 
 ***
