@@ -7,7 +7,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 ***
 
 * Mon 21 Sept 4:00, BSRL 153 - **Client 2**, Affiliation - Angelina, Caroline, Gongzheng
-* Tues 22 Sept 3:00, BSRL 153 **Melisa Kafali**, Graduate Student - Enock, Fan, Tiffany
+* Tues 22 Sept 3:00, BSRL 153 **_Melisa Kafali_**, Graduate Student - Enock, Fan, Tiffany
 
 
 ***
