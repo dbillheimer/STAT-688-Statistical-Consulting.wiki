@@ -18,7 +18,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 ***
 
 * Mon 5 Oct 4:00, BSRL 153 - **Client**, Affiliation - Angelina, Caroline, Gongzheng
-* Tues 6 Oct 3:00, BSRL 153 - **Client**, Affiliation - Enock, Fan, Tiffany
+* Tues 6 Oct 3:00, BSRL 153 - **_Justin Kim_**, Faculty-Assistant, Eller College of Management - Enock, Fan, Tiffany
 
 ***
 
