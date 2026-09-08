@@ -2,7 +2,7 @@
 Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 ***
 
-* Thur 17 Sept 1:00, BSRL 153 - **Dakota Salyer**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Zoe, Heonmi, Melissa
+* Thur 17 Sept 1:00, BSRL 153 - **_Dakota Salyer_**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Zoe, Heonmi, Melissa
 
 ***
 
