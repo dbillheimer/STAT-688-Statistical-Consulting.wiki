@@ -2,12 +2,12 @@
 Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 ***
 
-* Thur 17 Sept 1:00, BSRL 153 - **_Dakota Salyer_**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Zoe, Heonmi, Melissa
+* Thur 17 Sept 1:00, Zoom - **_Dakota Salyer_**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Zoe, Heonmi, Melissa
 
 ***
 
-* Mon 21 Sept 4:00, BSRL 153 - **_Cameron Crowder_**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Angelina, Caroline, Gongzheng
-* Tues 22 Sept 3:00, BSRL 153 **_Melisa Kafali_**, Graduate Student, Biomedical Engineering - Enock, Fan, Tiffany
+* Mon 21 Sept 4:00, Zoom - **_Cameron Crowder_**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Angelina, Caroline, Gongzheng
+* Tues 22 Sept 3:00, Zoom **_Melisa Kafali_**, Graduate Student, Biomedical Engineering - Enock, Fan, Tiffany
 
 
 ***
