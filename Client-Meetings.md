@@ -6,7 +6,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 
 ***
 
-* Mon 21 Sept 4:00, Zoom - **Cameron Crowde_**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Angelina, Caroline, Gongzheng
+* Mon 21 Sept 4:00, Zoom - **Cameron Crowder**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Angelina, Caroline, Gongzheng
 * Tues 22 Sept 3:00, Zoom **_Melisa Kafali_**, Graduate Student, Biomedical Engineering - Enock, Fan, Tiffany
 
 
