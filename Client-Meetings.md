@@ -13,7 +13,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 ***
 
 * Mon 28 Sept 4:00, Zoom - **Erwin Lam**, Faculty-Associate, R. Ken Coit College of Pharmacy - Chloe, Peter, Jason
-* Thur 1 Oct 1:00, Zoom - **Client 5**, Affiliation - Zoe, Heonmi, Melissa
+* Thur 1 Oct 1:00, Zoom - **_Munthir Almoslem_**, Graduate Student, Mel & Enid Zuckerman College of Public Health- Zoe, Heonmi, Melissa
 
 ***
 
