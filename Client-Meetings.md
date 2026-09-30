@@ -22,8 +22,8 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 
 ***
 
-* Mon 12 Oct 4:00, BSRL 153 - **_Meghana Warrier_**, Medical student,  College of Medicine - Tucson- Chloe, Peter, Jason
-* Thur 15 Oct 1:00, BSRL 153 - **_Victoria Sarinana_**, Graduate Student, College of Nursing- Zoe, Heonmi, Melissa
+* Mon 12 Oct 4:00, BSRL 153 - **Meghana Warrier**, Medical student,  College of Medicine - Tucson- Chloe, Peter, Jason
+* Thur 15 Oct 1:00, Zoom - **_Victoria Sarinana_**, Graduate Student, College of Nursing- Zoe, Heonmi, Melissa
 
 ***
 
