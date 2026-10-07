@@ -17,7 +17,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 
 ***
 
-* Mon 5 Oct 4:00, BSRL 153 - **Ian Trushell**, Pediatric Pulmonology - Angelina, Caroline, Gongzheng
+* Mon 5 Oct 4:00, BSRL 153 - **Ian Trushell**, Pediatric Pulmonology - Angelina, Caroline, Gongzheng - Cancelled
 * Tues 6 Oct 3:00, BSRL 153 - **Justin Kim**, Faculty-Assistant, Eller College of Management - Enock, Fan, Tiffany
 
 ***
