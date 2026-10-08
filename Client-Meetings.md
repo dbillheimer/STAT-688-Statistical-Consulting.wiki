@@ -32,7 +32,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 
 ***
 
-* Mon 26 Oct 4:00, Zoom - **Client**, Affiliation - Chloe, Peter, Jason
+* Mon 26 Oct 4:00, Zoom - Hyun Kim, Medical Resident, College of Medicine - Tucson - Chloe, Peter, Jason
 * Thur 29 Oct 1:00, Zoom - **Client**, Affiliation - Zoe, Heonmi, Melissa
  
 ***
