@@ -6,19 +6,19 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 
 ***
 
-* Mon 21 Sept 4:00, Zoom - **Cameron Crowder**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Angelina, Caroline, Gongzheng
-* Tues 22 Sept 3:00, Zoom **Melisa Kafali**, Graduate Student, Biomedical Engineering - Enock, Fan, Tiffany
+* Mon 21 Sept 4:00, Zoom - **!Cameron Crowder**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Angelina, Caroline, Gongzheng
+* Tues 22 Sept 3:00, Zoom **!Melisa Kafali**, Graduate Student, Biomedical Engineering - Enock, Fan, Tiffany
 
 
 ***
 
 * Mon 28 Sept 4:00, Zoom - **Erwin Lam**, Faculty-Associate, R. Ken Coit College of Pharmacy - Chloe, Peter, Jason
-* Thur 1 Oct 1:00, Zoom - **_Munthir Almoslem_**, Graduate Student, Mel & Enid Zuckerman College of Public Health- Zoe, Heonmi, Melissa
+* Thur 1 Oct 1:00, Zoom - **_Munthir Almoslem_**, (No Report?) Graduate Student, Mel & Enid Zuckerman College of Public Health- Zoe, Heonmi, Melissa
 
 ***
 
-* Mon 5 Oct 4:00, BSRL 153 - **Ian Trushell**, Pediatric Pulmonology - Angelina, Caroline, Gongzheng - Cancelled
-* Tues 6 Oct 3:00, BSRL 153 - **Justin Kim**, Faculty-Assistant, Eller College of Management - Enock, Fan, Tiffany
+* Mon 5 Oct 4:00, BSRL 153 - **Cancel**, Ian Trushell, Pediatric Pulmonology - Angelina, Caroline, Gongzheng - Cancelled
+* Tues 6 Oct 3:00, BSRL 153 - **!Justin Kim**, Faculty-Assistant, Eller College of Management - Enock, Fan, Tiffany
 
 ***
 
