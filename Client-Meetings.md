@@ -38,11 +38,11 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 ***
 
 * Mon 2 Nov 4:00, BSRL 153 - **Client**, Affiliation - Angelina, Caroline, Gongzheng
-* Tues 3 Nov  3:00, BSRL 153 - **Client**, Affiliation - Enock, Fan, Tiffany
+* Tues 3 Nov  3:00, BSRL 153 - **_Jamie Turner_**, Graduate Student, College of Science - Enock, Fan, Tiffany
 
 ***
 
-* Mon 9 Nov 4:00, BSRL 153 - **Client**, Affiliation - Chloe, Peter, Jason
+* Mon 9 Nov 4:00, BSRL 153 - **_Mara Short_**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Chloe, Peter, Jason
 * Thurs 12 Nov 1:00, BSRJ 153 - **Client**, Affiliation - Zoe, Heonmi, Melissa
 
 ***
