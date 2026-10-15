@@ -27,7 +27,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 
 ***
 
-* Mon 19 Oct 4:00 , Zoom - **_Allison Thoeny_**, Residency Program Director, Department of Anesthesiology- Angelina, Caroline, Gongzheng
+* Mon 19 Oct 4:00 , Zoom - **Allison Thoeny**, Residency Program Director, Department of Anesthesiology- Angelina, Caroline, Gongzheng
 * Tues 20 Oct 3:00, Zoom - **Victoria Sarinana**, Graduate Student, College of Nursing- Enock, Fan, Tiffany
 
 ***
