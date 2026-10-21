@@ -2,7 +2,7 @@
 Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 ***
 
-* Thur 17 Sept 1:00, Zoom - **Dakota Salyer**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Zoe, Heonmi, Melissa
+* Thur 17 Sept 1:00, Zoom - **!Dakota Salyer**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Zoe, Heonmi, Melissa
 
 ***
 
@@ -12,8 +12,8 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 
 ***
 
-* Mon 28 Sept 4:00, Zoom - **Erwin Lam**, Faculty-Associate, R. Ken Coit College of Pharmacy - Chloe, Peter, Jason
-* Thur 1 Oct 1:00, Zoom - **_Munthir Almoslem_**, (No Report?) Graduate Student, Mel & Enid Zuckerman College of Public Health- Zoe, Heonmi, Melissa
+* Mon 28 Sept 4:00, Zoom - **!Erwin Lam**, Faculty-Associate, R. Ken Coit College of Pharmacy - Chloe, Peter, Jason
+* Thur 1 Oct 1:00, Zoom - **_!Munthir Almoslem_**, (No Report?) Graduate Student, Mel & Enid Zuckerman College of Public Health- Zoe, Heonmi, Melissa
 
 ***
 
