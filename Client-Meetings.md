@@ -37,7 +37,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
  
 ***
 
-* Mon 2 Nov 4:00, BSRL 153 - **Client**, Affiliation - Angelina, Caroline, Gongzheng
+* Mon 2 Nov 4:00, BSRL 153 - **_Gerrie Farman_**, Staff Scientist/Researcher, College of Medicine - Tucson - Angelina, Caroline, Gongzheng
 * Tues 3 Nov  3:00, BSRL 153 - **_Jamie Turner_**, Graduate Student, College of Science - Enock, Fan, Tiffany
 
 ***
