@@ -43,7 +43,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 ***
 
 * Mon 9 Nov 4:00, BSRL 153 - **_Mara Short_**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Chloe, Peter, Jason
-* Thurs 12 Nov 1:00, BSRJ 153 - **Client**, Affiliation - Zoe, Heonmi, Melissa
+* Thurs 12 Nov 1:00, BSRJ 153 - **_Emily Rockey_**, Affiliation - Zoe, Heonmi, Melissa
 
 ***
 
