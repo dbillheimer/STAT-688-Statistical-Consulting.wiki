@@ -37,18 +37,18 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
  
 ***
 
-* Mon 2 Nov 4:00, BSRL 153 - **_Gerrie Farman_**, Staff Scientist/Researcher, College of Medicine - Tucson - Angelina, Caroline, Gongzheng
+* Mon 2 Nov 4:00, BSRL 153 - **Gerrie Farman**, Staff Scientist/Researcher, College of Medicine - Tucson - Angelina, Caroline, Gongzheng
 * Tues 3 Nov  3:00, BSRL 153 - **Jamie Turner**, Graduate Student, College of Science - Enock, Fan, Tiffany
 
 ***
 
-* Mon 9 Nov 4:00, BSRL 153 - **_Mara Short_**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Chloe, Peter, Jason
-* Thurs 12 Nov 1:00, BSRJ 153 - **_Emily Rockey_**, Affiliation - Zoe, Heonmi, Melissa
+* Mon 9 Nov 4:00, Zoom - **Mara Short**, Graduate Student, College of Agriculture, Life & Environmental Sciences - Chloe, Peter, Jason
+* Thurs 12 Nov 1:00, BSRJ 153 - **_Emily Rockey_**, Graduate Student, College of Agriculture, Life & Environmental Sciences- Zoe, Heonmi, Melissa
 
 ***
 
 * Mon 16 Nov 4:00, Zoom - **Client**, Affiliation - Angelina, Caroline, Gongzheng
-* Tues 17 Nov 3:00, Zoom - **Client**, Affiliation - Enock, Fan, Tiffany
+* Tues 17 Nov 3:00, BSRJ 153 - **_Stefanie Herrmann_**, Staff Scientist/Researcher, Office of Research and Partnerships - Enock, Fan, Tiffany
 
 ***
 
