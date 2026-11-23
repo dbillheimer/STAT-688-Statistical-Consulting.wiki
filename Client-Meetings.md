@@ -52,7 +52,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 
 ***
 
-* Mon 23 Nov 4:00, Zoom - **_Noelle Diagle_**, Graduate Student, College of Optical Sciences- Chloe, Peter, Jason
+* Mon 23 Nov 4:00, BSRL-153- **Noelle Diagle**, Graduate Student, College of Optical Sciences- Chloe, Peter, Jason
 * Thur 26 Nov Thanksgiving week
 
 ***
