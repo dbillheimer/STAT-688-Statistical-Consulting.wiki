@@ -57,7 +57,7 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 
 ***
 
-* Mon 30 Nov 4:00, BSRL 153 - **Chloe Bell** Medical Student, College of Medicine,Tucson- Angelina, Caroline, Gongzheng
+* Mon 30 Nov 4:00, Zoom - **Chloe Bell** Medical Student, College of Medicine,Tucson- Angelina, Caroline, Gongzheng
 * Thur 3 Dec 1:00, Zoom - **follow-up client** - Zoe, Heonmi, Melissa
 
 ***
