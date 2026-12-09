@@ -32,13 +32,13 @@ Zoom link when needed by client: https://arizona.zoom.us/j/89613534587
 
 ***
 
-* Mon 26 Oct 4:00, BSRL 153 - **Hyun Kim**, Medical Resident, College of Medicine - Tucson - Chloe, Peter, Jason
+* Mon 26 Oct 4:00, BSRL 153 - **!Hyun Kim**, Medical Resident, College of Medicine - Tucson - Chloe, Peter, Jason
 * Thur 29 Oct 1:00, Zoom - **Elizabeth Carter**, Graduate Student, College of Humanities - Zoe, Heonmi, Melissa
  
 ***
 
-* Mon 2 Nov 4:00, BSRL 153 - **Gerrie Farman**, Staff Scientist/Researcher, College of Medicine - Tucson - Angelina, Caroline, Gongzheng
-* Tues 3 Nov  3:00, BSRL 153 - **Jamie Turner**, Graduate Student, College of Science - Enock, Fan, Tiffany
+* Mon 2 Nov 4:00, BSRL 153 - **!Gerrie Farman**, Staff Scientist/Researcher, College of Medicine - Tucson - Angelina, Caroline, Gongzheng
+* Tues 3 Nov  3:00, BSRL 153 - **!Jamie Turner**, Graduate Student, College of Science - Enock, Fan, Tiffany
 
 ***
 
